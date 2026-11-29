@@ -2,21 +2,21 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-11-29 03:32:32（北京时间）
-! Total count: 17299
+! Last Updated: 2026-11-29 13:39:40（北京时间）
+! Total count: 17292
 
 ! ────────────── 来源汇总 ──────────────
 !      8114 条  补充(Who520)
 !      3003 条  大萌主
 !      2190 条  本地补充(data/rules/adblock.txt)
 !       412 条  茯苓
-!      2599 条  5460
+!      2590 条  5460
 !        83 条  mphin
 !       474 条  秋风规则
 !        55 条  周木木
-!        50 条  晴雅
+!        51 条  晴雅
 !       171 条  DD
-!       146 条  AdRules DNS Filter
+!       147 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
 
@@ -13766,7 +13766,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：2599 条
+! 📊 本区规则：2590 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||0i.metalnews.cn^
@@ -14262,7 +14262,6 @@
 ||api.juliangcili.com^
 ||api.liumingye.cn^
 ||api.luckyorange.com^
-||api.megvii.com^
 ||api.mouseflow.com^
 ||api.myadsget.com^
 ||api.open.adsaide.cn^
@@ -14275,14 +14274,12 @@
 ||api.th.wanzjhb.com^
 ||api.us.hismarttv.com^
 ||api.userstyles.org^
-||api.verify.mob.com^
 ||api.vip.ptqy.gitv.tv^
 ||api.wqycq.com^
 ||api.wtzw.com^
 ||api.x8zs.com^
 ||api.xahc971.com^
 ||api.yfanads.com^
-||api.youtu.qq.com^
 ||api01pbmp.zhuishushenqi.com^
 ||api02u58f.zhuishushenqi.com^
 ||api1.kwaixiaodian.com^
@@ -14391,7 +14388,6 @@
 ||bdlog.tanx.com^
 ||bds.snssdk.com^
 ||bdsp.x.jd.com^
-||bdxiguaimg.com^
 ||bdyingxiaocms.cdn.bcebos.com^
 ||beacon.qq.com^
 ||beacons.gvt2.com^
@@ -14947,7 +14943,6 @@
 ||image.uczzd.cn^
 ||image2.printstation8.com^
 ||imagecloub.com^
-||images.pinduoduo.com^
 ||imapi2.snssdk.com^
 ||imapi5-oth-lq.zijieapi.com^
 ||imc.l.qq.com^
@@ -14982,7 +14977,6 @@
 ||iqid.iqiyi.com^
 ||iqiyi-mipdx.cn.miaozhen.com^
 ||iqiyim.adtrack.enlightent.cn^
-||ir-sdk.dun.163.com^
 ||irs03.com^
 ||is-lq.snssdk.com^
 ||is.snssdk.com.queniukw.com^
@@ -15417,7 +15411,6 @@
 ||openmsf.3g.qq.com^
 ||oplustrust.com^
 ||oppoer.me^
-||oppopay.com^
 ||opportunarch.iqiyi.com^
 ||opt5588.nvqiucq.com^
 ||optimus-ads-ykx.amap.com^
@@ -15491,7 +15484,6 @@
 ||partner.uc.cn^
 ||partnerads-test.ysm.yahoo.net^
 ||partnerads.ysm.yahoo.com^
-||passport.kuaishou.com^
 ||pcbrowser.dd.qq.com^
 ||pcdn-tracker.baidu.com^
 ||pcm-img.zhls.qq.com^
@@ -15922,7 +15914,6 @@
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
 ||tracktp.sigmob.cn^
-||trade.taobao.com^
 ||tradplusad.com^
 ||trc.adsage.com^
 ||trezorsafe.academy^
@@ -17001,7 +16992,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：50 条
+! 📊 本区规则：51 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
@@ -17021,6 +17012,7 @@
 ||https-apple.com^
 ||huaweicdncmnet.inter.iqiyi.com^
 ||iadworkbench-soak.iad.apple.com^
+||ir-sdk.dun.163.com^
 ||iris.iad.apple.com^
 ||itjcqlp.icu^
 ||lalabaos1026.top^
@@ -17234,7 +17226,7 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：146 条
+! 📊 本区规则：147 条
 ! ==============================================
 ||ad.10010.com^
 ||ad.163.com^
@@ -17307,6 +17299,7 @@
 ||h-adashx.ut.uc.cn^
 ||hkrpg-log-upload.mihoyo.com^
 ||iadworkbench.apple.com^
+||images.pinduoduo.com^
 ||install2.kugou.com^
 ||invitemedia.com^
 ||jomodns.cn^

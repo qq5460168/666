@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-11-29 03:32:32（北京时间）
-# Quantumult X规则数量: 17299
-# Total count: 17299
+# Last Updated: 2026-11-29 13:39:40（北京时间）
+# Quantumult X规则数量: 17292
+# Total count: 17292
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -2593,7 +2593,6 @@ HOST-SUFFIX,api.koudaikj.com,REJECT
 HOST-SUFFIX,api.leadbolt.net,REJECT
 HOST-SUFFIX,api.liumingye.cn,REJECT
 HOST-SUFFIX,api.luckyorange.com,REJECT
-HOST-SUFFIX,api.megvii.com,REJECT
 HOST-SUFFIX,api.mixpanel.com,REJECT
 HOST-SUFFIX,api.mobgi.com,REJECT
 HOST-SUFFIX,api.mobula.sdk.duapps.com,REJECT
@@ -2643,7 +2642,6 @@ HOST-SUFFIX,api.uniplayad.com,REJECT
 HOST-SUFFIX,api.us.hismarttv.com,REJECT
 HOST-SUFFIX,api.usercentrics.eu,REJECT
 HOST-SUFFIX,api.userstyles.org,REJECT
-HOST-SUFFIX,api.verify.mob.com,REJECT
 HOST-SUFFIX,api.viglink.com,REJECT
 HOST-SUFFIX,api.vip.ptqy.gitv.tv,REJECT
 HOST-SUFFIX,api.voiceads.cn,REJECT
@@ -2659,7 +2657,6 @@ HOST-SUFFIX,api.xyhx.cc,REJECT
 HOST-SUFFIX,api.xyhx.org,REJECT
 HOST-SUFFIX,api.y.igexin.com,REJECT
 HOST-SUFFIX,api.yfanads.com,REJECT
-HOST-SUFFIX,api.youtu.qq.com,REJECT
 HOST-SUFFIX,api.youxiaoad.com,REJECT
 HOST-SUFFIX,api.yunxish.com,REJECT
 HOST-SUFFIX,api.zol.com,REJECT
@@ -3288,7 +3285,6 @@ HOST-SUFFIX,bds.soarfi.cn,REJECT
 HOST-SUFFIX,bdsp.x.jd.com,REJECT
 HOST-SUFFIX,bdtongfei.cn,REJECT
 HOST-SUFFIX,bduserlog.eastmoney.com,REJECT
-HOST-SUFFIX,bdxiguaimg.com,REJECT
 HOST-SUFFIX,bdyingxiaocms.cdn.bcebos.com,REJECT
 HOST-SUFFIX,bea-s.dinghuoche.com,REJECT
 HOST-SUFFIX,beacon-us-sjc1.rubiconproject.com,REJECT
@@ -11255,7 +11251,6 @@ HOST-SUFFIX,opjnbmk.com,REJECT
 HOST-SUFFIX,opkkjh.xyz,REJECT
 HOST-SUFFIX,oplustrust.com,REJECT
 HOST-SUFFIX,oppoer.me,REJECT
-HOST-SUFFIX,oppopay.com,REJECT
 HOST-SUFFIX,opportunarch.iqiyi.com,REJECT
 HOST-SUFFIX,opt5588.nvqiucq.com,REJECT
 HOST-SUFFIX,optaim.com,REJECT
@@ -11528,7 +11523,6 @@ HOST-SUFFIX,pasco.cc,REJECT
 HOST-SUFFIX,pass1.soogif.com,REJECT
 HOST-SUFFIX,pass2.soogif.com,REJECT
 HOST-SUFFIX,passport-log.youku.com,REJECT
-HOST-SUFFIX,passport.kuaishou.com,REJECT
 HOST-SUFFIX,passwordrecovery.cn,REJECT
 HOST-SUFFIX,passwz.com,REJECT
 HOST-SUFFIX,paster-cmp.hismarttv.com,REJECT
@@ -14473,7 +14467,6 @@ HOST-SUFFIX,trackingio.com,REJECT
 HOST-SUFFIX,trackjs.com,REJECT
 HOST-SUFFIX,tracklog.58.com,REJECT
 HOST-SUFFIX,tracktp.sigmob.cn,REJECT
-HOST-SUFFIX,trade.taobao.com,REJECT
 HOST-SUFFIX,tradeadexchange.com,REJECT
 HOST-SUFFIX,tradeccl.com,REJECT
 HOST-SUFFIX,tradplus.cn,REJECT

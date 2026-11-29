@@ -1,9 +1,9 @@
 # Title: Clash Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-11-29 03:32:32（北京时间）
-# Clash规则数量: 17299
-! Total count: 17299
+# Last Updated: 2026-11-29 13:39:40（北京时间）
+# Clash规则数量: 17292
+! Total count: 17292
 rules:
   - DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
   - DOMAIN-SUFFIX,0.r.msn.com,REJECT
@@ -2594,7 +2594,6 @@ rules:
   - DOMAIN-SUFFIX,api.leadbolt.net,REJECT
   - DOMAIN-SUFFIX,api.liumingye.cn,REJECT
   - DOMAIN-SUFFIX,api.luckyorange.com,REJECT
-  - DOMAIN-SUFFIX,api.megvii.com,REJECT
   - DOMAIN-SUFFIX,api.mixpanel.com,REJECT
   - DOMAIN-SUFFIX,api.mobgi.com,REJECT
   - DOMAIN-SUFFIX,api.mobula.sdk.duapps.com,REJECT
@@ -2644,7 +2643,6 @@ rules:
   - DOMAIN-SUFFIX,api.us.hismarttv.com,REJECT
   - DOMAIN-SUFFIX,api.usercentrics.eu,REJECT
   - DOMAIN-SUFFIX,api.userstyles.org,REJECT
-  - DOMAIN-SUFFIX,api.verify.mob.com,REJECT
   - DOMAIN-SUFFIX,api.viglink.com,REJECT
   - DOMAIN-SUFFIX,api.vip.ptqy.gitv.tv,REJECT
   - DOMAIN-SUFFIX,api.voiceads.cn,REJECT
@@ -2660,7 +2658,6 @@ rules:
   - DOMAIN-SUFFIX,api.xyhx.org,REJECT
   - DOMAIN-SUFFIX,api.y.igexin.com,REJECT
   - DOMAIN-SUFFIX,api.yfanads.com,REJECT
-  - DOMAIN-SUFFIX,api.youtu.qq.com,REJECT
   - DOMAIN-SUFFIX,api.youxiaoad.com,REJECT
   - DOMAIN-SUFFIX,api.yunxish.com,REJECT
   - DOMAIN-SUFFIX,api.zol.com,REJECT
@@ -3289,7 +3286,6 @@ rules:
   - DOMAIN-SUFFIX,bdsp.x.jd.com,REJECT
   - DOMAIN-SUFFIX,bdtongfei.cn,REJECT
   - DOMAIN-SUFFIX,bduserlog.eastmoney.com,REJECT
-  - DOMAIN-SUFFIX,bdxiguaimg.com,REJECT
   - DOMAIN-SUFFIX,bdyingxiaocms.cdn.bcebos.com,REJECT
   - DOMAIN-SUFFIX,bea-s.dinghuoche.com,REJECT
   - DOMAIN-SUFFIX,beacon-us-sjc1.rubiconproject.com,REJECT
@@ -11256,7 +11252,6 @@ rules:
   - DOMAIN-SUFFIX,opkkjh.xyz,REJECT
   - DOMAIN-SUFFIX,oplustrust.com,REJECT
   - DOMAIN-SUFFIX,oppoer.me,REJECT
-  - DOMAIN-SUFFIX,oppopay.com,REJECT
   - DOMAIN-SUFFIX,opportunarch.iqiyi.com,REJECT
   - DOMAIN-SUFFIX,opt5588.nvqiucq.com,REJECT
   - DOMAIN-SUFFIX,optaim.com,REJECT
@@ -11529,7 +11524,6 @@ rules:
   - DOMAIN-SUFFIX,pass1.soogif.com,REJECT
   - DOMAIN-SUFFIX,pass2.soogif.com,REJECT
   - DOMAIN-SUFFIX,passport-log.youku.com,REJECT
-  - DOMAIN-SUFFIX,passport.kuaishou.com,REJECT
   - DOMAIN-SUFFIX,passwordrecovery.cn,REJECT
   - DOMAIN-SUFFIX,passwz.com,REJECT
   - DOMAIN-SUFFIX,paster-cmp.hismarttv.com,REJECT
@@ -14474,7 +14468,6 @@ rules:
   - DOMAIN-SUFFIX,trackjs.com,REJECT
   - DOMAIN-SUFFIX,tracklog.58.com,REJECT
   - DOMAIN-SUFFIX,tracktp.sigmob.cn,REJECT
-  - DOMAIN-SUFFIX,trade.taobao.com,REJECT
   - DOMAIN-SUFFIX,tradeadexchange.com,REJECT
   - DOMAIN-SUFFIX,tradeccl.com,REJECT
   - DOMAIN-SUFFIX,tradplus.cn,REJECT
