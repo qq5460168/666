@@ -1,7 +1,7 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-01 09:03:01（北京时间）
+! Last Updated: 2026-12-02 18:06:40（北京时间）
 ! Total count: 31375
 ! ==============================================
 ! 📋 规则来源：5460
@@ -8420,13 +8420,13 @@
 ||90mh.com/mip/qdbao77.js
 ||manmanju.com/mg/show*.js
 ||sodu2020.com/js/ppc.js
+projectinfinity-x.com#@#[class$="ads-container"]
+play.google.com#@#a[href^="intent://"]
 @@||developer.apple.com$generichide
 baidu.com##.detail-banner-new
 baidu.com###page-copyright.se-page-copyright
-tieba.baidu.com##.wake-app-btn
 120ask.com##IFRAME[width='400']
 118pan.com##.card.mt-2:nth-child(2)
-play.google.com#@#a[href^="intent://"]
 5dm.app##[src*="sinaimg.cn"]
 52movieba.com,acglala.me,acglala.net,awaker.cn,bimiacg4.net,bimiacg5.net,ccav1.com,cdsoso.me,cgown.com,cn163.net,comicat.org,cosersuki.org,dzbhdm.net,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmoe11.net,idanmu.ee,ifenpaidy.com,jitapu.com,jitashe.org,jiyingw.vip,kelatv.com,kisssub.org,languang.co,llss.bz,mtrend.cn,mydrivers.com,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com,xxshe.info,xxshe.xyz##a[href*=".taobao.com"]
 ! ==============================================
@@ -8876,7 +8876,6 @@ play.google.com#@#a[href^="intent://"]
 ||p2pupdate.gamedl.qq.com^
 ||p2pupgrade.gamedl.qq.com^
 ||p3-lm.adkwai.com^
-||p3-tt.byteimg.com^
 ||p4-be-pack-sign.pglstatp-toutiao.com^
 ||p5-be-pack-sign.pglstatp-toutiao.com^
 ||paster-cmp.hismarttv.com^
@@ -16744,6 +16743,7 @@ play.google.com#@#a[href^="intent://"]
 ||log5-misc-lf.amemv.com^
 ||log5-misc-lq.amemv.com^
 ||p*-ad-sign.byteimg.com^
+||p3-tt.byteimg.com^
 ||pangolin-dsp-toutiao-b.com^
 ||pangolin-sdk-toutiao*.com^
 ||pangolin16.isnssdk.com^
