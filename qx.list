@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-10 10:24:03（北京时间）
-# Quantumult X规则数量: 17382
-# Total count: 17382
+# Last Updated: 2026-12-11 13:17:34（北京时间）
+# Quantumult X规则数量: 17389
+# Total count: 17389
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -311,6 +311,7 @@ HOST-SUFFIX,22c.in,REJECT
 HOST-SUFFIX,22cdocker402.com,REJECT
 HOST-SUFFIX,22lm.cc,REJECT
 HOST-SUFFIX,22wap.jiezibook.cn,REJECT
+HOST-SUFFIX,230b2a2545cfa773.queniuck.com,REJECT
 HOST-SUFFIX,233wo.com,REJECT
 HOST-SUFFIX,2345.cn,REJECT
 HOST-SUFFIX,2345api.dftoutiao.com,REJECT
@@ -375,6 +376,7 @@ HOST-SUFFIX,3.bdvwityy.cc,REJECT
 HOST-SUFFIX,3.cjcp.cn,REJECT
 HOST-SUFFIX,3.guidaye.com,REJECT
 HOST-SUFFIX,3.hlg102a.cc,REJECT
+HOST-SUFFIX,3.se2208hu.cc,REJECT
 HOST-SUFFIX,3.ssqzj.com,REJECT
 HOST-SUFFIX,30350f.com,REJECT
 HOST-SUFFIX,30407799.com,REJECT
@@ -684,6 +686,7 @@ HOST-SUFFIX,6dvip.com,REJECT
 HOST-SUFFIX,6functf.com,REJECT
 HOST-SUFFIX,6gukaitu.xyz,REJECT
 HOST-SUFFIX,6hejing.cn,REJECT
+HOST-SUFFIX,6hqp8y5w.idtad523.top,REJECT
 HOST-SUFFIX,6huu.com,REJECT
 HOST-SUFFIX,6iwoif.com,REJECT
 HOST-SUFFIX,6kwan.com,REJECT
@@ -2638,7 +2641,6 @@ HOST-SUFFIX,api.privacy-center.org,REJECT
 HOST-SUFFIX,api.push.daoyoudao.com,REJECT
 HOST-SUFFIX,api.push.le.com,REJECT
 HOST-SUFFIX,api.qcmm07.com,REJECT
-HOST-SUFFIX,api.qishui.com.230b2a2545cfa773.queniuck.com,REJECT
 HOST-SUFFIX,api.qttunion.com,REJECT
 HOST-SUFFIX,api.qvpublish.com,REJECT
 HOST-SUFFIX,api.ra2.xlmc.sec.miui.com,REJECT
@@ -4085,6 +4087,7 @@ HOST-SUFFIX,cdns.mbxt.net,REJECT
 HOST-SUFFIX,cdntest.a8tiyu.com,REJECT
 HOST-SUFFIX,cdocker401.com,REJECT
 HOST-SUFFIX,cdocker402.com,REJECT
+HOST-SUFFIX,cdppdgwrq.mcapxr.cn,REJECT
 HOST-SUFFIX,cdrhjt.com,REJECT
 HOST-SUFFIX,cds.51y5.net,REJECT
 HOST-SUFFIX,cdvsd9.com,REJECT
@@ -6657,6 +6660,7 @@ HOST-SUFFIX,gateways.s3.amazonaws.com,REJECT
 HOST-SUFFIX,gather.colorfulclouds.net,REJECT
 HOST-SUFFIX,gb.corp.163.com,REJECT
 HOST-SUFFIX,gbcnvip15.com,REJECT
+HOST-SUFFIX,gbe29fb.cdn.zjedge.xopo11ek.com,REJECT
 HOST-SUFFIX,gbjluf.cn,REJECT
 HOST-SUFFIX,gbrtyhnsc.xyz,REJECT
 HOST-SUFFIX,gbsp002.com,REJECT
@@ -8671,6 +8675,7 @@ HOST-SUFFIX,jsnywl.kfi8.com,REJECT
 HOST-SUFFIX,json.gewuwen.com,REJECT
 HOST-SUFFIX,jsonatm-wss.broker.tplay.qq.com,REJECT
 HOST-SUFFIX,jspg.cc,REJECT
+HOST-SUFFIX,jsppfqzqv.mcapxr.cn,REJECT
 HOST-SUFFIX,jssav4hk.xyz,REJECT
 HOST-SUFFIX,jssav6hk.club,REJECT
 HOST-SUFFIX,jssd.uumeitu.com,REJECT
@@ -10075,6 +10080,7 @@ HOST-SUFFIX,m1.baidu.com,REJECT
 HOST-SUFFIX,m1.daumcdn.net,REJECT
 HOST-SUFFIX,m1.mgogo.com,REJECT
 HOST-SUFFIX,m1.xcy8.com,REJECT
+HOST-SUFFIX,m1e3hifb.wbzr100.com,REJECT
 HOST-SUFFIX,m2.qinsx.cn,REJECT
 HOST-SUFFIX,m2k3j7x8.com,REJECT
 HOST-SUFFIX,m3.mmsp062.top,REJECT
@@ -12915,6 +12921,7 @@ HOST-SUFFIX,s1.s8tu.com,REJECT
 HOST-SUFFIX,s1.ssl.qhres.com,REJECT
 HOST-SUFFIX,s1.tansuotv.com,REJECT
 HOST-SUFFIX,s10.histats.com,REJECT
+HOST-SUFFIX,s1dxptru.boey2012.com,REJECT
 HOST-SUFFIX,s1m.mediav.com,REJECT
 HOST-SUFFIX,s2.dnaxddnc.com,REJECT
 HOST-SUFFIX,s2.hiapk.com,REJECT
@@ -14214,7 +14221,6 @@ HOST-SUFFIX,tdayi.com,REJECT
 HOST-SUFFIX,tdc.qq.com,REJECT
 HOST-SUFFIX,tdcv3.talkingdata.net,REJECT
 HOST-SUFFIX,tdigcw.com,REJECT
-HOST-SUFFIX,tdnsstic1.cn,REJECT
 HOST-SUFFIX,tdrec.youku.com,REJECT
 HOST-SUFFIX,tdsdk.cpatrk.net,REJECT
 HOST-SUFFIX,tdsdk.xdrig.com,REJECT
@@ -16863,6 +16869,7 @@ HOST-SUFFIX,yqjxzw.com,REJECT
 HOST-SUFFIX,yqs66.82098999.com,REJECT
 HOST-SUFFIX,yquqoj.com,REJECT
 HOST-SUFFIX,yqw88.com,REJECT
+HOST-SUFFIX,yrdgycacwd18.com,REJECT
 HOST-SUFFIX,yrqwnc.cn,REJECT
 HOST-SUFFIX,yrt7dgkf.exashare.com,REJECT
 HOST-SUFFIX,yruws6.com,REJECT
