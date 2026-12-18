@@ -36,19 +36,19 @@
 <h2 id="a">🎯 规则订阅</h2>
 
 ```
-更新时间: 2026-12-18 11:57:26 （北京时间） 
+更新时间: 2026-12-19 01:22:57 （北京时间） 
 
-拦截规则数量: 31686 
-DNS拦截规则数量: 17393 
+拦截规则数量: 31923 
+DNS拦截规则数量: 17620 
 白名单规则数量: 4615 
-Hosts规则数量: 17393 
-Quantumult X规则数量: 17393 
-Clash规则数量: 17393 
-Clash Meta规则数量: 17393 
-Shadowrocket规则数量: 17393 
-Singbox规则数量: 17393 
-Invizible Pro规则数量: 17393 
-AdClose规则数量: 17393 
+Hosts规则数量: 17620 
+Quantumult X规则数量: 17620 
+Clash规则数量: 17620 
+Clash Meta规则数量: 17620 
+Shadowrocket规则数量: 17620 
+Singbox规则数量: 17620 
+Invizible Pro规则数量: 17620 
+AdClose规则数量: 17620 
 ```
 
 <details open>
