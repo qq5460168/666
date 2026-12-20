@@ -2,28 +2,28 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-20 00:31:29（北京时间）
-! Total count: 17620
+! Last Updated: 2026-12-20 11:41:10（北京时间）
+! Total count: 17599
 
 ! ────────────── 来源汇总 ──────────────
-!      8068 条  补充(Who520)
+!      8066 条  补充(Who520)
 !      2999 条  大萌主
-!      2175 条  本地补充(data/rules/adblock.txt)
-!      3044 条  5460
+!      2172 条  本地补充(data/rules/adblock.txt)
+!      3029 条  5460
 !       412 条  茯苓
 !        83 条  mphin
-!       430 条  秋风规则
+!       432 条  秋风规则
 !        55 条  周木木
-!        50 条  晴雅
-!       166 条  DD
-!       136 条  AdRules DNS Filter
+!        51 条  晴雅
+!       161 条  DD
+!       137 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
 
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：8068 条
+! 📊 本区规则：8066 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -3160,7 +3160,6 @@
 ||fccxgjg.com^
 ||fcsass.org.cn^
 ||fd.anzhi.com^
-||fd.qchannel03.cn^
 ||fd7c.com^
 ||fds.api.moji.com^
 ||fe-au.imrworldwide.com^
@@ -6997,7 +6996,6 @@
 ||tracker.sns.iqiyi.com^
 ||trackersimulator.org^
 ||tracking-server-prod-1.zenmxapps.com^
-||tracking.intl.miui.com^
 ||tracklog.58.com^
 ||tradeadexchange.com^
 ||tradeccl.com^
@@ -11102,7 +11100,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2175 条
+! 📊 本区规则：2172 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -11209,7 +11207,6 @@
 ||ackcdn.net^
 ||acscdn.com^
 ||ad-display.wikawika.xyz^
-||ad-drs.52qumao.com^
 ||ad-sh-sz-zb.wagbridge.tanx.alimama.com^
 ||ad-sh-sz-zb.wagbridge.tanx.alimama.com.gds.alibabadns.com^
 ||ad-survey.com^
@@ -11475,7 +11472,6 @@
 ||c.autohome.com.cn^
 ||c.betrad.com^
 ||c.clarity.ms^
-||c.etoolads.cn^
 ||c.leankun.com^
 ||c0.ifengimg.com^
 ||c4d4.cn^
@@ -12880,7 +12876,6 @@
 ||trackcmp.net^
 ||tracker.yfanads.com^
 ||tracking-adnet.vivo.com.cn^
-||tracking.india.miui.com^
 ||tracking.kdnet.net^
 ||trackjs.com^
 ||trafficjunky.com^
@@ -13283,7 +13278,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：3044 条
+! 📊 本区规则：3029 条
 ! ==============================================
 ||0046fgek.gg^
 ||04101115zzqzzq.metalnews.cn^
@@ -13401,6 +13396,7 @@
 ||a-remad.qm989.com^
 ||a.8916a.xyz^
 ||a.ac.qq.com^
+||a.qchannel03.cn^
 ||a.realsrv.com^
 ||a.ssl.msdk.qq.com^
 ||a.tikotkn.com^
@@ -13424,6 +13420,7 @@
 ||abtest-ch.snssdk.com^
 ||abtest-z.qtfm.cn^
 ||abtest.alibaba.com^
+||abtest.volceapplog.com^
 ||abtest3-misc-hl.zijieapi.com^
 ||abtest3-misc-lq.zijieapi.com^
 ||ac.o2.qq.com^
@@ -13442,12 +13439,15 @@
 ||actlog.dftoutiao.com^
 ||ad-api.morefreegame.com^
 ||ad-audit-provider.soulapp.cn^
+||ad-brand-activity.soulapp.cn^
 ||ad-cdn.qtfm.cn^
 ||ad-channel.diwodiwo.xyz^
 ||ad-cmp.hismarttv.com^
 ||ad-download.hismarttv.com^
+||ad-drs.52qumao.com^
 ||ad-ggtg-api.37.com.cn^
 ||ad-h5-cdn.soulapp.cn^
+||ad-h5-fe.soulapp-inc.cn^
 ||ad-h5-station-cdn.soulapp.cn^
 ||ad-imp.hismarttv.com^
 ||ad-log-upload-os.hoyoverse.com^
@@ -13499,6 +13499,7 @@
 ||ad.shunchangzhixing.com^
 ||ad.sina.com.cn^
 ||ad.sohu.com^
+||ad.soulapp.cn^
 ||ad.t.qq.com^
 ||ad.tencentmusic.com^
 ||ad.tianmu.mobi^
@@ -13741,6 +13742,7 @@
 ||adxlog.vivo.com.cn^
 ||adxst.vivo.com.cn^
 ||adxstatic.vivo.com.cn^
+||adxtool.sigmob.cn^
 ||ae.bdstatic.com^
 ||aedns.weixin.qq.com^
 ||aexception.bugly.qq.com^
@@ -13768,6 +13770,8 @@
 ||ali-p2p.pull.yximgs.com^
 ||ali-stats.jpush.cn^
 ||ali.push.yximgs.com.queniulf.com^
+||alink.volceapplog.com^
+||alliance.jinritemai.com^
 ||alog-default.umeng.com^
 ||alog.umeng.com^
 ||alogs.umeng.com^
@@ -13824,31 +13828,18 @@
 ||api-access.pangolin-sdk-toutiao5.com^
 ||api-ad-product.huxiu.com^
 ||api-adservices.apple.com^
-||api-cloudfalcon.hismarttv.com^
-||api-cn.open.heytapmobi.com^
 ||api-dc-prod-008.cyou^
 ||api-dc2-prod-02.cyou^
 ||api-dc2-prod-08.cyou^
-||api-dynhost.hismarttv.com^
-||api-e189.21cn.com^
 ||api-fc.dutils.com^
 ||api-flow.flyme.cn^
 ||api-fp-retry-bj.fengkongcloud.com^
-||api-gps.hismarttv.com^
-||api-gw.wtzw.com^
 ||api-htp.beizi.biz^
 ||api-p1.yksdks.com^
 ||api-p4.yksdks.com^
 ||api-push.in.meizu.com^
-||api-sc.wtzw.com^
-||api-share.mob.com^
-||api-shoppingguider.hismarttv.com^
 ||api-t.iqiyi.com^
-||api-ucc.soulapp.cn^
-||api-unisearch.hismarttv.com^
-||api-vidaaasst.hismarttv.com^
 ||api-yuedu.iqiyi.com^
-||api-zhibo.qtfm.cn^
 ||api.72.chat^
 ||api.ad.xiaomi.com^
 ||api.admange.com^
@@ -13858,39 +13849,23 @@
 ||api.anythinktech.com^
 ||api.bugly.qq.com^
 ||api.bugsnag.com^
-||api.chcatv.hismarttv.com^
 ||api.e.kuaishou.cn^
 ||api.e.kuaishou.com^
-||api.eu.hismarttv.com^
-||api.euro.hismarttv.com^
-||api.fanqiesdk.com^
-||api.fqnovel.com^
-||api.globalphone.hismarttv.com^
-||api.higame.hismarttv.com^
-||api.hismarttv.com^
 ||api.htp.hubcloud.com.cn^
 ||api.hzsanjiaomao.com^
 ||api.iegadp.qq.com^
 ||api.jietuhb.com^
 ||api.juliangcili.com^
-||api.liumingye.cn^
 ||api.luckyorange.com^
 ||api.mouseflow.com^
 ||api.myadsget.com^
 ||api.open.adsaide.cn^
 ||api.packmusicpro.fun^
-||api.playlet.qq.com^
 ||api.qttunion.com^
 ||api.revenuads.com^
-||api.sa.hismarttv.com^
-||api.share.mob.com^
-||api.sm.cn^
-||api.th.wanzjhb.com^
-||api.us.hismarttv.com^
 ||api.userstyles.org^
 ||api.vip.ptqy.gitv.tv^
 ||api.wqycq.com^
-||api.wtzw.com^
 ||api.x8zs.com^
 ||api.xahc971.com^
 ||api.yfanads.com^
@@ -13900,12 +13875,6 @@
 ||api2.e.kuaishou.com^
 ||api2.kwaixiaodian.com^
 ||api3-normal-c.amemv.com^
-||api3-normal-hl.fqnovel.com^
-||api3-normal-lf.fqnovel.com^
-||api3-normal-lq.fqnovel.com^
-||api5-normal-hl.fqnovel.com^
-||api5-normal-lf.fqnovel.com^
-||api5-normal-lq.fqnovel.com^
 ||api7.tuisong.baidu.com^
 ||apidns-js.kwd.inkuai.com^
 ||apidns.kwd.inkuai.com^
@@ -13916,6 +13885,7 @@
 ||apisix-test.iqiyi.com^
 ||apiv4.anythinktech.com^
 ||apk2.jingpengpeixun.xyz^
+||apmplus.hybrid.cn^
 ||apmplus.volces.com^
 ||apollo.map.qq.com^
 ||app-advertise.zhihuishu.com^
@@ -13965,6 +13935,7 @@
 ||as2.dcloud.net.cn^
 ||asdqfdfb.www71685a.com^
 ||asimov-win.settings.data.microsoft.com.akadns.net^
+||aspect-upush.umeng.com^
 ||asr-server.soulapp.cn^
 ||assets.salesmartly.com^
 ||assets.zhutile.com^
@@ -14040,6 +14011,7 @@
 ||bootpreload.uve.weibo.com^
 ||bootrealtime.uve.weibo.com^
 ||boss.qzone.qq.com^
+||brand.oceanengine.com^
 ||brandadsstatic.vivo.com.cn^
 ||breenomeet.cc^
 ||broker.tips2.gz.tencent.com^
@@ -14070,6 +14042,7 @@
 ||c.adtest.cn^
 ||c.bidtoolads.com^
 ||c.didi.cn^
+||c.etoolads.cn^
 ||c.gdt.qq.com^
 ||c.l.qq.com^
 ||c.sayhi.360.cn^
@@ -14110,7 +14083,6 @@
 ||cdn-asp.yiye.ai^
 ||cdn-fusion.imgcdn.store^
 ||cdn-new-ad.wtzw.com^
-||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cdn-test.mouseflow.com^
 ||cdn-tos-cn.bytedance.net^
 ||cdn.004999.xyz^
@@ -14135,6 +14107,7 @@
 ||cf.iadsdk.apple.com^
 ||cfgc.flysleep.cn^
 ||cftcredit.com^
+||cg.oceanengine.com^
 ||cgcr.wtzw.com^
 ||cgi.connect.qq.com^
 ||cgi.pub.qq.com^
@@ -14277,7 +14250,6 @@
 ||default.cn.sz.wagbridge.ad.alibabacorp.com^
 ||default.cn.wagbridge.ad.alibabacorp.com^
 ||detail-adsapi.vivo.com.cn^
-||detect.hismarttv.com^
 ||detect.mb.qq.com^
 ||developer.toutiao.com^
 ||device-provisioning.googleapis.com^
@@ -14325,11 +14297,10 @@
 ||domob.net^
 ||dotserver.douyucdn.cn^
 ||doubleclick.net^
+||doublejump.top^
 ||doubleverify.cn^
 ||doubleverify.com^
 ||down.paperyy.com^
-||download-juui-plugin.hismarttv.com^
-||download-upgrade.hismarttv.com^
 ||download.adsage.com^
 ||download.qidian.com^
 ||download.sj.qq.com^
@@ -14337,6 +14308,7 @@
 ||dp3.qq.com^
 ||drml.video.iqiyi.com^
 ||drs.wtzw.com^
+||dsp-test-x.jd.com^
 ||dsp-x.jd.com^
 ||dsp-x.jd.com.gslb.qianxun.com^
 ||dsp.simba.taobao.com^
@@ -14368,7 +14340,6 @@
 ||e.xiaohongshu.com^
 ||e189.21cn.com^
 ||e5m2gp.sujev.cn^
-||eapi.tymcdn.com^
 ||eaus2watcab01.blob.core.windows.net^
 ||eaus2watcab02.blob.core.windows.net^
 ||ebb22.922-992.icu^
@@ -14391,9 +14362,6 @@
 ||errnewlog.umeng.com^
 ||errnotice.oss-cn-shenzhen.aliyuncs.com^
 ||error.baidu.com^
-||esdk.tymcdn.com^
-||esmapi.dangbei.net^
-||esw.tymcdn.com^
 ||et.tanx.com^
 ||etest.dangcdn.com^
 ||ether-pack.pangolin-sdk-toutiao.com^
@@ -14410,12 +14378,6 @@
 ||extlog.snssdk.com^
 ||extmaps-api.yandex.net^
 ||extsdk-msstatic.cdn.huya.com^
-||eyungameapi.tymcdn.com^
-||eyungamesdk.tymcdn.com^
-||eyungamesw.tymcdn.com^
-||eyunosapi.tymcdn.com^
-||eyunossdk.tymcdn.com^
-||eyunossw.tymcdn.com^
 ||ez4.cn^
 ||f.360.cn^
 ||f.airstar.com^
@@ -14427,6 +14389,8 @@
 ||fc-ccimage.baidu.com^
 ||fclick.baidu.com^
 ||fclickv4.baidu.com^
+||fd.qchannel03.cn^
+||fd2.qchannel03.cn^
 ||feedback-c.zijieapi.com^
 ||fenqile.cn^
 ||fenqile.com^
@@ -14576,6 +14540,8 @@
 ||ht59ct6.cosdeal.top^
 ||htest.tdm.qq.com^
 ||hthvip1902.com^
+||htls.umeng.com^
+||htls.umengcloud.com^
 ||http.kwd.inkuai.com^
 ||httpdns-api.aliyuncs.com^
 ||httpdns-browser.platform.dbankcloud.cn^
@@ -14720,6 +14686,7 @@
 ||jhgfdsaqpwoeiru.cc^
 ||jhtt.720lu.com^
 ||jietuhb.com^
+||jimu.tuia.cn^
 ||jipinluoshendec1314.fendou888.top^
 ||jirongyunke.com^
 ||jirongyunke.net^
@@ -14832,7 +14799,6 @@
 ||lf3-analytics.bytescm.com^
 ||lf3-developer.bytemastatic.com^
 ||lf3-orange.byteorge.com^
-||lf3-reading.fqnovelstatic.com^
 ||lf3-sf-be-pack-sign.pglstatp-toutiao.com^
 ||lf3-short.bytetos.com^
 ||lf3-webcastcdn-tos-sign.douyinstatic.com^
@@ -14881,6 +14847,7 @@
 ||log-alibaba-taobao-douyin.cdn.bcebos.com^
 ||log-api-mn.huxiu.com^
 ||log-api.huxiu.com^
+||log-api.oceanengine.com^
 ||log-hl.snssdk.com^
 ||log-sdk.gifshow.com^
 ||log-sdk.ksapisrv.com^
@@ -14901,6 +14868,7 @@
 ||log.mmstat.com^
 ||log.node.minigame.qq.com^
 ||log.pinterest.com^
+||log.qchannel03.cn^
 ||log.qishui.com^
 ||log.snssdk.com.bytedns.net^
 ||log.tbs.qq.com^
@@ -15053,6 +15021,9 @@
 ||mofjgesm.memti79268.cc^
 ||moka113.jdjdodd.cn^
 ||mon.ad.xelements.cn^
+||mon.toutiao.com^
+||mon.toutiaocloud.com^
+||mon.toutiaocloud.net^
 ||mon11-misc-lq.fqnovel.com^
 ||moneyds.cn^
 ||moni-onrt-stsdk.vivo.com.cn^
@@ -15323,7 +15294,6 @@
 ||player-mob-lg.cp31.ott.cibntv.net^
 ||playlet.qq.com^
 ||plbslog.umeng.com^
-||plugin-sync-upgrade-juui.hismarttv.com^
 ||pmir.3g.qq.com^
 ||pmp-ad.cdn.bcebos.com^
 ||pms.mb.qq.com^
@@ -15341,9 +15311,13 @@
 ||ppdaicdn.com^
 ||ppg.viviv.com^
 ||praisewindow.ugsdk.cn^
+||pre-aaid.umeng.com^
 ||pre-app.dewu.com^
 ||pre-app.soulapp-inc.cn^
 ||pre-m.dewu.com^
+||pre-msg.umengcloud.com^
+||pre-ucc.umeng.com^
+||preulogs.umeng.com^
 ||prewxacode.wxqcloud.qq.com.cn^
 ||privacy.qq.com^
 ||pro.m.jd-ad.info^
@@ -15355,6 +15329,7 @@
 ||proxy-mob-cld.alicdn.com^
 ||prt-stsdk.vivo.com.cn^
 ||ps.browser.qq.com^
+||pslog.umeng.com^
 ||ptfxh.com^
 ||ptlogin2.bugly.qq.com^
 ||public-deliver5.miguvideo.com^
@@ -15468,13 +15443,16 @@
 ||rt.applovin.com^
 ||rtapplog.snssdk.com^
 ||rtb.voiceads.cn^
+||rtbcallback.sigmob.cn^
 ||rtlog.isnssdk.com^
 ||rtlog.snssdk.com^
+||rtlog.zijieapi.com^
 ||rtlog3-applog-lq.fqnovel.com^
 ||rtlog5-applog-lq.fqnovel.com^
 ||rtwebcollects.kugou.com^
 ||rubicon.cn^
 ||rubiconproject.com^
+||rx.ad.haolints.com^
 ||ryzb20250527img.com^
 ||s.1rtb.net^
 ||s.360.cn^
@@ -15528,7 +15506,9 @@
 ||sdk.renrenjihua.com^
 ||sdk.verification.jiguang.cn^
 ||sdkcfg.adintl.cn^
+||sdkconfig.ad.india.xiaomi.com^
 ||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.rus.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.video.qq.com^
 ||sdklog.adintl.cn^
@@ -15641,6 +15621,7 @@
 ||ssp.1rtb.com^
 ||ssp.maplehaze.cn^
 ||ssp.qq.com^
+||ssp.soulapp.cn^
 ||ssp.tencentmusic.com^
 ||ssp.vivo.com.cn^
 ||sss.umeng.com^
@@ -15785,6 +15766,7 @@
 ||tob-tracker.yximgs.com^
 ||tobapplog.tobsnssdk.com^
 ||tobapplog.volceapplog.com^
+||toblog-alink.ctobsnssdk.com^
 ||toblog.snssdk.com^
 ||toblog.tobsnssdk.com^
 ||toblog.volceapplog.com^
@@ -15812,6 +15794,7 @@
 ||tracelog-debug.aiclk.com^
 ||track.easeus.com^
 ||track.lc.quark.cn^
+||track.sigmob.cn^
 ||track.uc.cn^
 ||track.ucdns.uc.cn^
 ||track.xiachufang.com^
@@ -15821,6 +15804,8 @@
 ||tracker.kugou.com^
 ||trackercdnbj.kugou.com^
 ||tracking.dlbrowser.com^
+||tracking.india.miui.com^
+||tracking.intl.miui.com^
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
 ||tracktp.sigmob.cn^
@@ -15832,6 +15817,7 @@
 ||trk.pneumaticproducts.com^
 ||trpcpb.imtt.qq.com^
 ||trrs-adp.2345.com^
+||truth.qchannel03.cn^
 ||ts1701801159.xn--w9qw2i396a4i5a.xn--fiqs8s^
 ||ts1701867796.xn--w9qw2i396a4i5a.xn--fiqs8s^
 ||ts1703360599.xn--gor54rzzhjt7b.xn--fiqs8s^
@@ -15916,6 +15902,7 @@
 ||unioncom.cc^
 ||unionstatis.dftoutiao.com^
 ||unitelogreport.reader.qq.com^
+||universe.ad.live^
 ||up-hl.3g.qq.com^
 ||update.avlyun.sec.miui.com^
 ||update.baidu.com^
@@ -15924,10 +15911,6 @@
 ||updatecenter.qq.com^
 ||updatepush.appstore.vivo.com.cn^
 ||upgrade-adservice.hismarttv.com^
-||upgrade-backup.hismarttv.com^
-||upgrade-juui.hismarttv.com^
-||upgrade-launcher.hismarttv.com^
-||upgrade-update.hismarttv.com^
 ||upjav.cc^
 ||upload-up.qtfm.cn^
 ||upload-z0.qiniup.com^
@@ -15965,7 +15948,6 @@
 ||v10c.events.data.microsoft.com^
 ||v16-ad.kwai.net^
 ||v2-ad.video.yximgs.com^
-||v2-api-channel-launcher.hismarttv.com^
 ||v2.gdt.qq.com^
 ||v2.oskwai.com^
 ||v2.reachmax.cn^
@@ -15993,8 +15975,6 @@
 ||v6-be-pack.pglstatp-toutiao.com^
 ||v6-data.video.dns.iqiyi.com^
 ||v6-gdvod.kwaicdn.com^
-||v6-novelapp-nxyd.fqnovelvod.com^
-||v6-novelapp.fqnovelvod.com^
 ||v6awsnf8ejjjsefh.sjucaie2.top^
 ||v6ii.gdt.qq.com^
 ||v871.cc^
@@ -16840,7 +16820,7 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：430 条
+! 📊 本区规则：432 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16951,7 +16931,6 @@
 ||api5-normal-quic-lf.ixigua.com^
 ||apiyd.my91app.com^
 ||aqyad.com^
-||aspect-upush.umeng.com^
 ||bdcdncnc.inter.71edge.com^
 ||bgg.baidu.com^
 ||bianxian.com^
@@ -16964,6 +16943,7 @@
 ||catalog.fjwhcbsh.com^
 ||ccs.umeng.com^
 ||cdn-f.adsmoloco.com^
+||cdn-plugin-sync-upgrade-juui.hismarttv.com^
 ||cdn.chinaliftoff-creatives.io^
 ||cdn.hpplay.com.cn^
 ||cdn.iads.unitychina.cn^
@@ -17247,7 +17227,9 @@
 ||unityads.unity3d.com^
 ||upc.zztfly.com^
 ||update.lejiao.tv^
+||upgrade-update.hismarttv.com^
 ||v.adintl.cn^
+||v2-api-channel-launcher.hismarttv.com^
 ||vd6.l.qq.com^
 ||video-ad.sm.cn^
 ||video.market.xiaomi.com^
@@ -17337,7 +17319,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：50 条
+! 📊 本区规则：51 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
@@ -17347,6 +17329,7 @@
 ||ads.log.kafka.top^
 ||amap-aos-info-nogw.amap.com^
 ||api.shanghailingye.cn^
+||api.wtzw.com^
 ||apps.iad.apple.com^
 ||cdn.inads.cn^
 ||cn.gdt.qq.com^
@@ -17393,7 +17376,7 @@
 ! ==============================================
 ! 📋 规则来源：DD
 ! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
-! 📊 本区规则：166 条
+! 📊 本区规则：161 条
 ! ==============================================
 ||ad-api.adn-plus.com.cn^
 ||ad-display.diwodiwo.xyz^
@@ -17435,7 +17418,6 @@
 ||adx.oppomobile.com^
 ||ae.iads.unity3d.com^
 ||ai.advertisement.alibabacorp.sm.cn^
-||alliance.jinritemai.com^
 ||api-ad-adapter-sg.wps.com^
 ||api-adx.52qumao.com^
 ||api-cfg.52qumao.com^
@@ -17444,6 +17426,7 @@
 ||api-v3.mentamob.com^
 ||api.ad.xiaomi.coms^
 ||api.adx.oppomobile.com^
+||api.th.wanzjhb.com^
 ||api.voiceads.cn^
 ||api.yunxish.com^
 ||awemeughun.com^
@@ -17453,7 +17436,6 @@
 ||bid-adx2.vlion.cn^
 ||bid.adbiding.com^
 ||bjm.1vkx.cn^
-||brand.oceanengine.com^
 ||cdn-cbd-advert-prod.shuxinyc.com^
 ||cdn.yunxish.com^
 ||chengzijianzhan.cc^
@@ -17494,9 +17476,6 @@
 ||market-ad.oss-accelerate.aliyuncs.com^
 ||mix.jinritemai.com^
 ||mkt.wtzw.com^
-||mon.toutiao.com^
-||mon.toutiaocloud.com^
-||mon.toutiaocloud.net^
 ||monitor-pro.digitalcloudshield.com^
 ||ms-ads-monitoring-events.presage.io^
 ||multi-az-ad.kuaishou.com^
@@ -17512,8 +17491,6 @@
 ||rcv.yunxish.com^
 ||report.shunchangzhixing.com^
 ||resource.ad-scope.com.cn^
-||rtbcallback.sigmob.cn^
-||rtlog.zijieapi.com^
 ||s.adxvip.com^
 ||s.peplle.cn^
 ||s01.peplle.cn^
@@ -17551,6 +17528,7 @@
 ||usr-api.yunxish.com^
 ||uu5512uu.com^
 ||v2.yunxish.com^
+||v6-novelapp-nxyd.fqnovelvod.com^
 ||videoproxy.tanx.com^
 ||vjyaghdw.icu^
 ||wdr160gz.dayugslb.com^
@@ -17565,7 +17543,7 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：136 条
+! 📊 本区规则：137 条
 ! ==============================================
 ||ad.10010.com^
 ||ad.daum.net^
@@ -17600,6 +17578,7 @@
 ||adx-os-req.anythinktech.com^
 ||analytics.cherry-ai.com^
 ||analytics.immersivetranslate.com^
+||api-zhibo.qtfm.cn^
 ||apm-log-upload-os.hoyoverse.com^
 ||appcloud2.in.zhihu.com^
 ||applog.ucdns.uc.cn^
