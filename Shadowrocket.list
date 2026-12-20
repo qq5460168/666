@@ -1,9 +1,9 @@
 # Title: Shadowrocket Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-20 11:41:10（北京时间）
-# Shadowrocket规则数量: 17599
-! Total count: 17599
+# Last Updated: 2026-12-21 00:50:21（北京时间）
+# Shadowrocket规则数量: 17629
+! Total count: 17629
 DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
 DOMAIN-SUFFIX,0.r.msn.com,REJECT
 DOMAIN-SUFFIX,000123456789.online,REJECT
@@ -308,6 +308,7 @@ DOMAIN-SUFFIX,2217ccs.cdocker402.com,REJECT
 DOMAIN-SUFFIX,22222jsc.com,REJECT
 DOMAIN-SUFFIX,222627.com,REJECT
 DOMAIN-SUFFIX,2235c106d6484fb30gcc.fokm37.cn,REJECT
+DOMAIN-SUFFIX,2265.com,REJECT
 DOMAIN-SUFFIX,226910mg.obj23q.com,REJECT
 DOMAIN-SUFFIX,22c.in,REJECT
 DOMAIN-SUFFIX,22cdocker402.com,REJECT
@@ -2101,6 +2102,7 @@ DOMAIN-SUFFIX,adultfriendfinder.com,REJECT
 DOMAIN-SUFFIX,adups.com,REJECT
 DOMAIN-SUFFIX,aduu.cn,REJECT
 DOMAIN-SUFFIX,adv-api.shenshiads.com,REJECT
+DOMAIN-SUFFIX,adv-deepseek.com.cn,REJECT
 DOMAIN-SUFFIX,adv-sv-show.focus.cn,REJECT
 DOMAIN-SUFFIX,adv-sv-stat.focus.cn,REJECT
 DOMAIN-SUFFIX,adv.api.mucfc.com,REJECT
@@ -3347,6 +3349,7 @@ DOMAIN-SUFFIX,beacons.gvt2.com,REJECT
 DOMAIN-SUFFIX,beap-bc.yahoo.com,REJECT
 DOMAIN-SUFFIX,beap.adss.yahoo.com,REJECT
 DOMAIN-SUFFIX,beap.gemini.yahoo.com,REJECT
+DOMAIN-SUFFIX,bear20.com,REJECT
 DOMAIN-SUFFIX,beatricecathy.com,REJECT
 DOMAIN-SUFFIX,beatricenba.com,REJECT
 DOMAIN-SUFFIX,bebelait.com,REJECT
@@ -5047,6 +5050,7 @@ DOMAIN-SUFFIX,dbncp.com,REJECT
 DOMAIN-SUFFIX,dbnsd2viud.xyz,REJECT
 DOMAIN-SUFFIX,dbnwlp.xyz,REJECT
 DOMAIN-SUFFIX,dbregistration.cuteftp.com,REJECT
+DOMAIN-SUFFIX,dbrg.tianjimedia.com,REJECT
 DOMAIN-SUFFIX,dbwmjj.com,REJECT
 DOMAIN-SUFFIX,dbxok6uo.icu,REJECT
 DOMAIN-SUFFIX,dc.cp21.ott.cibntv.net,REJECT
@@ -5102,7 +5106,14 @@ DOMAIN-SUFFIX,de.tynt.com,REJECT
 DOMAIN-SUFFIX,deals.ledgertranscript.com,REJECT
 DOMAIN-SUFFIX,debugreport.mobiledissector.com,REJECT
 DOMAIN-SUFFIX,dedcrfvdj.xyz,REJECT
+DOMAIN-SUFFIX,deepersk.com.cn,REJECT
 DOMAIN-SUFFIX,deeplink.umeng.com,REJECT
+DOMAIN-SUFFIX,deepseek-ai-n785io6.gamma.site,REJECT
+DOMAIN-SUFFIX,deepseek-hh.com.cn,REJECT
+DOMAIN-SUFFIX,deepseek-nw.com,REJECT
+DOMAIN-SUFFIX,deepseekdc.net,REJECT
+DOMAIN-SUFFIX,deepseekj.com.cn,REJECT
+DOMAIN-SUFFIX,deepseekmo.com.cn,REJECT
 DOMAIN-SUFFIX,deeterno.cn,REJECT
 DOMAIN-SUFFIX,default.cn.sz.wagbridge.ad.alibabacorp.com,REJECT
 DOMAIN-SUFFIX,default.cn.sz.wagbridge.ad.alibabacorp.com.gds.alibabadns.com,REJECT
@@ -5470,6 +5481,7 @@ DOMAIN-SUFFIX,downloada.dewmobile.net,REJECT
 DOMAIN-SUFFIX,downloadb.dewmobile.net,REJECT
 DOMAIN-SUFFIX,downloadxml.changhong.upgrade2.huan.tv,REJECT
 DOMAIN-SUFFIX,downmini.kugou.com,REJECT
+DOMAIN-SUFFIX,downza.cn,REJECT
 DOMAIN-SUFFIX,dp.559.cc,REJECT
 DOMAIN-SUFFIX,dp.im.weibo.cn,REJECT
 DOMAIN-SUFFIX,dp3.qq.com,REJECT
@@ -6080,6 +6092,7 @@ DOMAIN-SUFFIX,eraaoec.cn,REJECT
 DOMAIN-SUFFIX,ercnrxa.cn,REJECT
 DOMAIN-SUFFIX,erdoscs.com,REJECT
 DOMAIN-SUFFIX,erebor.douban.com,REJECT
+DOMAIN-SUFFIX,erfdiasl.com,REJECT
 DOMAIN-SUFFIX,erfskhnpter.xyz,REJECT
 DOMAIN-SUFFIX,ergodicitytech.com,REJECT
 DOMAIN-SUFFIX,erjiyouhuiquan.com,REJECT
@@ -6346,6 +6359,7 @@ DOMAIN-SUFFIX,fembsflungod.com,REJECT
 DOMAIN-SUFFIX,fen.dkdlsj.com,REJECT
 DOMAIN-SUFFIX,fendou888.top,REJECT
 DOMAIN-SUFFIX,fengbuy.com,REJECT
+DOMAIN-SUFFIX,fengcv.cn,REJECT
 DOMAIN-SUFFIX,fenggejiaju.com,REJECT
 DOMAIN-SUFFIX,fengyukun03.cn,REJECT
 DOMAIN-SUFFIX,fenqihome.com,REJECT
@@ -7294,6 +7308,7 @@ DOMAIN-SUFFIX,hejingroup.cn,REJECT
 DOMAIN-SUFFIX,help.baotangwang.cn,REJECT
 DOMAIN-SUFFIX,help.jr.mi.com,REJECT
 DOMAIN-SUFFIX,help.yunaq.com,REJECT
+DOMAIN-SUFFIX,hen360.com,REJECT
 DOMAIN-SUFFIX,henanpenqitu.com,REJECT
 DOMAIN-SUFFIX,henanqiuzhige.com,REJECT
 DOMAIN-SUFFIX,herrrv.com,REJECT
@@ -8215,6 +8230,7 @@ DOMAIN-SUFFIX,isancio.top,REJECT
 DOMAIN-SUFFIX,isboost.co.jp,REJECT
 DOMAIN-SUFFIX,isdfbvkvsc.xyz,REJECT
 DOMAIN-SUFFIX,isecure.vivo.com.cn,REJECT
+DOMAIN-SUFFIX,ishaohuang.com,REJECT
 DOMAIN-SUFFIX,ishop789.com,REJECT
 DOMAIN-SUFFIX,ishowbg.com,REJECT
 DOMAIN-SUFFIX,isine88.com,REJECT
@@ -10216,6 +10232,7 @@ DOMAIN-SUFFIX,mairuan.cn,REJECT
 DOMAIN-SUFFIX,mairuan.net,REJECT
 DOMAIN-SUFFIX,mairuanwang.com,REJECT
 DOMAIN-SUFFIX,maisoncherry.com,REJECT
+DOMAIN-SUFFIX,maiyadi.com,REJECT
 DOMAIN-SUFFIX,makeding.com,REJECT
 DOMAIN-SUFFIX,malacca.inveno.com,REJECT
 DOMAIN-SUFFIX,maljxp.cn,REJECT
@@ -12477,6 +12494,7 @@ DOMAIN-SUFFIX,qucaigg.com,REJECT
 DOMAIN-SUFFIX,qucncfo.cn,REJECT
 DOMAIN-SUFFIX,qucvedv.cn,REJECT
 DOMAIN-SUFFIX,qudajie.com,REJECT
+DOMAIN-SUFFIX,qudonggou.com,REJECT
 DOMAIN-SUFFIX,queene.cn,REJECT
 DOMAIN-SUFFIX,query.dcdn.baidu.com,REJECT
 DOMAIN-SUFFIX,questionmarket.com,REJECT
@@ -13366,6 +13384,7 @@ DOMAIN-SUFFIX,selfie.snapmobileasia.net,REJECT
 DOMAIN-SUFFIX,sell1.etlong.com,REJECT
 DOMAIN-SUFFIX,selornews.com,REJECT
 DOMAIN-SUFFIX,sendgrid.net,REJECT
+DOMAIN-SUFFIX,sengfeng.cn,REJECT
 DOMAIN-SUFFIX,sensifyfugged.com,REJECT
 DOMAIN-SUFFIX,sensors-log.dongqiudi.com,REJECT
 DOMAIN-SUFFIX,sensorsdata.cmcc-cs.cn,REJECT
@@ -14058,6 +14077,7 @@ DOMAIN-SUFFIX,sub.powerapple.com,REJECT
 DOMAIN-SUFFIX,sub.topber.com,REJECT
 DOMAIN-SUFFIX,subscribe.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,subswin.com,REJECT
+DOMAIN-SUFFIX,sucaibar.com,REJECT
 DOMAIN-SUFFIX,success.ctobsnssdk.com,REJECT
 DOMAIN-SUFFIX,sucodb.com,REJECT
 DOMAIN-SUFFIX,suiji.red,REJECT
@@ -14365,6 +14385,9 @@ DOMAIN-SUFFIX,tbexpand.alicdn.com,REJECT
 DOMAIN-SUFFIX,tbjfw.com,REJECT
 DOMAIN-SUFFIX,tbl258ym4.cc,REJECT
 DOMAIN-SUFFIX,tbm.snssdk.com,REJECT
+DOMAIN-SUFFIX,tbtool-tx.com.cn,REJECT
+DOMAIN-SUFFIX,tbtool.ijinshan.com,REJECT
+DOMAIN-SUFFIX,tbtools.net,REJECT
 DOMAIN-SUFFIX,tc.51la.net,REJECT
 DOMAIN-SUFFIX,tc.ci123.com,REJECT
 DOMAIN-SUFFIX,tc600.com,REJECT
@@ -14787,6 +14810,7 @@ DOMAIN-SUFFIX,tseda6.icu,REJECT
 DOMAIN-SUFFIX,tsjdgzm.m.3dllc.cc,REJECT
 DOMAIN-SUFFIX,tskdfjksldk.sdhsgcj.com,REJECT
 DOMAIN-SUFFIX,tslbahi.top,REJECT
+DOMAIN-SUFFIX,tslcyh.cn,REJECT
 DOMAIN-SUFFIX,tslianm.com,REJECT
 DOMAIN-SUFFIX,tsrc8.com,REJECT
 DOMAIN-SUFFIX,tsvrv.com,REJECT
@@ -14823,6 +14847,10 @@ DOMAIN-SUFFIX,tu.njflfd.com,REJECT
 DOMAIN-SUFFIX,tu.szefe.com,REJECT
 DOMAIN-SUFFIX,tuadong.com,REJECT
 DOMAIN-SUFFIX,tuanxue360.net,REJECT
+DOMAIN-SUFFIX,tubaapp.cn,REJECT
+DOMAIN-SUFFIX,tubagongju.cn,REJECT
+DOMAIN-SUFFIX,tubatool.qingmo.net,REJECT
+DOMAIN-SUFFIX,tubatoolbox.cn,REJECT
 DOMAIN-SUFFIX,tuhzjrr.cn,REJECT
 DOMAIN-SUFFIX,tui.gtimg.com,REJECT
 DOMAIN-SUFFIX,tui.weibo.com,REJECT
@@ -16375,6 +16403,7 @@ DOMAIN-SUFFIX,wxtz.houmags.com,REJECT
 DOMAIN-SUFFIX,wxunz.275976.coupons,REJECT
 DOMAIN-SUFFIX,wxwm1.ikuailian.com,REJECT
 DOMAIN-SUFFIX,wxwm2.ikuailian.com,REJECT
+DOMAIN-SUFFIX,wxxzwy.cn,REJECT
 DOMAIN-SUFFIX,wy.ce22d.cn,REJECT
 DOMAIN-SUFFIX,wyd628.pevdwb.cn,REJECT
 DOMAIN-SUFFIX,wyhzzy.com,REJECT
@@ -17530,6 +17559,7 @@ DOMAIN-SUFFIX,zuche321.com,REJECT
 DOMAIN-SUFFIX,zucow.com,REJECT
 DOMAIN-SUFFIX,zuiceshi.net,REJECT
 DOMAIN-SUFFIX,zuimeitianqi.inveno.com,REJECT
+DOMAIN-SUFFIX,zuitie.cn,REJECT
 DOMAIN-SUFFIX,zuixinyiqi.com,REJECT
 DOMAIN-SUFFIX,zukddms.cn,REJECT
 DOMAIN-SUFFIX,zunmi.cn,REJECT
