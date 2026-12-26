@@ -1,8 +1,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-26 12:38:04（北京时间）
-! Total count: 31931
+! Last Updated: 2026-12-27 01:18:57（北京时间）
+! Total count: 31936
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
@@ -9022,6 +9022,7 @@ baidu.com###page-copyright.se-page-copyright
 ||ad.gameley.com^
 ||ad.hpplay.cn^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.player.baidu.com^
 ||ad.qingting.fm^
 ||ad.richmob.cn^
@@ -9329,6 +9330,7 @@ baidu.com###page-copyright.se-page-copyright
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tv.kohesport.qq.com^
 ||res.hubcloud.com.cn^
 ||res1.applovin.com^
@@ -9351,6 +9353,7 @@ baidu.com###page-copyright.se-page-copyright
 ||saxysec.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk.ad.smaato.net^
 ||sdk.aqyad.com^
@@ -9361,6 +9364,7 @@ baidu.com###page-copyright.se-page-copyright
 ||sdkauth.hpplay.cn^
 ||sdkconf.avlyun.com^
 ||sdkconfig.play.aiseet.atianqi.com^
+||sdkg.fancyapi.com^
 ||sdownload.stargame.com^
 ||search.ixigua.com^
 ||search3-search.ixigua.com^
@@ -9370,6 +9374,7 @@ baidu.com###page-copyright.se-page-copyright
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
 ||sf16-static.i18n-pglstatp.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -9381,6 +9386,7 @@ baidu.com###page-copyright.se-page-copyright
 ||staging-notify.sec.miui.com^
 ||stat.dongqiudi.com^
 ||static-s.iqiyi.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||stun.hitv.com^
 ||supply.inmobicdn.net^
@@ -9405,6 +9411,7 @@ baidu.com###page-copyright.se-page-copyright
 ||test.ad.xiaomi.com^
 ||test.e.ad.xiaomi.com^
 ||tk.statisticslinks.com^
+||tm.sigmob.cn^
 ||tmfmazu-wangka.m.qq.com^
 ||tmfmazu.m.qq.com^
 ||tmfsdk.m.qq.com^
@@ -9418,6 +9425,7 @@ baidu.com###page-copyright.se-page-copyright
 ||tracelog-debug.qquanquan.com^
 ||tracelog-debug.yunxish.com^
 ||tracker-prd.aldi.com.cn^
+||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
@@ -16916,7 +16924,6 @@ baidu.com###page-copyright.se-page-copyright
 ||cdn.yunxish.com^
 ||v2.yunxish.com^
 ||sf*-fe-tos.pglstatp-toutiao.com^
-||sf6-fe-tos.pglstatp-toutiao.com^
 ||lf*-ad-union-sdk.pglstatp-toutiao.com^
 ||scc.bytedance.com^||apps.bytesfield.com^
 ||p*-ad-aweme.byteimg.com^
@@ -16935,7 +16942,6 @@ baidu.com###page-copyright.se-page-copyright
 ||rdelivery.qq.com^
 ||bid-adx2.vlion.cn^
 ||td-nexus.advlion.com^
-||tm.sigmob.cn^
 ||bid.adbiding.com^
 ||sdkconf.adbiding.com^
 ||sl.adbiding.com^
@@ -16949,7 +16955,6 @@ baidu.com###page-copyright.se-page-copyright
 ||ad-api.adn-plus.com.cn^
 ||adx-track.adn-plus.com.cn^
 ||ssp-track.adn-plus.com.cn^
-||report.shunchangzhixing.com^
 ||event.dashisx.com^
 ||resource.ad-scope.com.cn^
 ||adsdk.richmob.cn^

@@ -1,9 +1,9 @@
 # Title: Clash Meta规则
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-26 12:38:04（北京时间）
-# Clash Meta规则数量: 17628
-! Total count: 17628
+# Last Updated: 2026-12-27 01:18:57（北京时间）
+# Clash Meta规则数量: 17633
+! Total count: 17633
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -1417,6 +1417,7 @@ payload:
   - 'ad.mobile.youku.com'
   - 'ad.molitv.cn'
   - 'ad.naver.com'
+  - 'ad.nbxskeji.com'
   - 'ad.netowl.jp'
   - 'ad.newegg.com'
   - 'ad.obuy.tw'
@@ -13247,6 +13248,7 @@ payload:
   - 'sdk-ab-config.aiclk.com'
   - 'sdk-ab-config.qquanquan.com'
   - 'sdk-ab-config.yunxish.com'
+  - 'sdk-adx.shanghailingye.cn'
   - 'sdk-cache.video.ptqy.gitv.tv'
   - 'sdk-config.tanx.com'
   - 'sdk-data.ubixioe.com'
@@ -13314,6 +13316,7 @@ payload:
   - 'sdkconfig.video.qq.com'
   - 'sdkdfjksl.com'
   - 'sdkdm.com'
+  - 'sdkg.fancyapi.com'
   - 'sdklnlsknvcks.com'
   - 'sdklog.adintl.cn'
   - 'sdklog.cmgame.com'
@@ -13985,6 +13988,7 @@ payload:
   - 'static.dns.qiyipic.iqiyi.com'
   - 'static.doubleclick.net'
   - 'static.duoshuo.com'
+  - 'static.fancyapi.com'
   - 'static.g.iqiyi.com'
   - 'static.g.ppstream.com'
   - 'static.g.pptv.com'
@@ -14813,6 +14817,7 @@ payload:
   - 'tslcyh.cn'
   - 'tslianm.com'
   - 'tsrc8.com'
+  - 'tstatic.66mobi.com'
   - 'tsvrv.com'
   - 'tsyndicate.com'
   - 'tsyouto.cn'
