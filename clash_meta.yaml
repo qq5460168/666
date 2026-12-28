@@ -1,9 +1,9 @@
 # Title: Clash Meta规则
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-28 12:49:19（北京时间）
-# Clash Meta规则数量: 18470
-! Total count: 18470
+# Last Updated: 2026-12-29 05:58:36（北京时间）
+# Clash Meta规则数量: 18483
+! Total count: 18483
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -2607,6 +2607,7 @@ payload:
   - 'analytics.snssdk.com'
   - 'analytics.tiktok.com'
   - 'analytics.twitter.com'
+  - 'analytics.us.tiktok.com'
   - 'analytics.usecalcpro.com'
   - 'analytics.woozooo.com'
   - 'analytics.yahoo.com'
@@ -3773,6 +3774,7 @@ payload:
   - 'brandadsstatic.vivo.com.cn'
   - 'brandlog.vivo.com.cn'
   - 'brandshow.58.com'
+  - 'brandvideo.biz.weibo.com'
   - 'brcache.madthumbs.com'
   - 'breenomeet.cc'
   - 'breeze.olclient.baofeng.com'
@@ -4426,6 +4428,7 @@ payload:
   - 'cheda10.icu'
   - 'cheda7.icu'
   - 'cheh9k4t.com'
+  - 'cheka.biz.weibo.com'
   - 'chemdraw.com'
   - 'chemdraw.com.cn'
   - 'chemist68.top'
@@ -6495,6 +6498,7 @@ payload:
   - 'ewfsef.com'
   - 'ewrwf.com'
   - 'ewtyewj.com'
+  - 'ex.m.jd.com'
   - 'ex.mobmore.com'
   - 'ex.puata.info'
   - 'ex.qq.com'
@@ -12673,6 +12677,8 @@ payload:
   - 'prebid.adnxs.com'
   - 'predic.io'
   - 'prelandappslab.com'
+  - 'preload-click.uve.weibo.com'
+  - 'preload-impression.uve.weibo.com'
   - 'prerollads.ign.com'
   - 'preulogs.umeng.com'
   - 'prewxacode.wxqcloud.qq.com.cn'
@@ -13944,6 +13950,7 @@ payload:
   - 'sdk.verification.jiguang.cn'
   - 'sdk.zhangyuyidong.cn'
   - 'sdk2xr232.top'
+  - 'sdkaction.biz.weibo.com'
   - 'sdkapi.cloooud.com'
   - 'sdkapi.richmob.cn'
   - 'sdkapiv2.bizport.cn'
@@ -13951,8 +13958,10 @@ payload:
   - 'sdkapp.uve.weibo.com'
   - 'sdkauth.hpplay.cn'
   - 'sdkcfg.adintl.cn'
+  - 'sdkclick.biz.weibo.com'
   - 'sdkclick.com'
   - 'sdkclick.mobile.sina.cn'
+  - 'sdkclick.uve.weibo.com'
   - 'sdkconf.adbiding.com'
   - 'sdkconf.avlyun.com'
   - 'sdkconfig.ad.india.xiaomi.com'
@@ -13974,6 +13983,7 @@ payload:
   - 'sdklog.uu.cc'
   - 'sdklog.zhangyuyidong.cn'
   - 'sdkm.w.inmobi.cn'
+  - 'sdkmonitor.biz.weibo.com'
   - 'sdkoptedge.chinanetcenter.com'
   - 'sdkpay.uu.cc'
   - 'sdkreport.e.qq.com'
@@ -14031,6 +14041,7 @@ payload:
   - 'security.browser.miui.com'
   - 'security.snssdk.com'
   - 'securitymobile.club'
+  - 'seeds-sina.xycdn.com'
   - 'seen.h01ce.cn'
   - 'seen.hgo7r.cn'
   - 'seewhy.com'
@@ -14126,6 +14137,7 @@ payload:
   - 'sgtm.nauticpro.dk'
   - 'sgvip.chinahdcm.com'
   - 'sh-qiruizx.com'
+  - 'sh.jd.com'
   - 'sh.qihoo.com'
   - 'sh.shuqw.com'
   - 'sh996.dftoutiao.com'
@@ -16439,6 +16451,7 @@ payload:
   - 'vres.kkys7.com'
   - 'vrlvnz.xyz'
   - 'vrr.name'
+  - 'vs.biz.weibo.com'
   - 'vs.funshion.com'
   - 'vs1.szcu.u3.ucweb.com'
   - 'vs19.gzcu.u3.ucweb.com'

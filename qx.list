@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-28 12:49:19（北京时间）
-# Quantumult X规则数量: 18470
-# Total count: 18470
+# Last Updated: 2026-12-29 05:58:36（北京时间）
+# Quantumult X规则数量: 18483
+# Total count: 18483
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -2606,6 +2606,7 @@ HOST-SUFFIX,analytics.s3.amazonaws.com,REJECT
 HOST-SUFFIX,analytics.snssdk.com,REJECT
 HOST-SUFFIX,analytics.tiktok.com,REJECT
 HOST-SUFFIX,analytics.twitter.com,REJECT
+HOST-SUFFIX,analytics.us.tiktok.com,REJECT
 HOST-SUFFIX,analytics.usecalcpro.com,REJECT
 HOST-SUFFIX,analytics.woozooo.com,REJECT
 HOST-SUFFIX,analytics.yahoo.com,REJECT
@@ -3772,6 +3773,7 @@ HOST-SUFFIX,brand.sogou.com,REJECT
 HOST-SUFFIX,brandadsstatic.vivo.com.cn,REJECT
 HOST-SUFFIX,brandlog.vivo.com.cn,REJECT
 HOST-SUFFIX,brandshow.58.com,REJECT
+HOST-SUFFIX,brandvideo.biz.weibo.com,REJECT
 HOST-SUFFIX,brcache.madthumbs.com,REJECT
 HOST-SUFFIX,breenomeet.cc,REJECT
 HOST-SUFFIX,breeze.olclient.baofeng.com,REJECT
@@ -4425,6 +4427,7 @@ HOST-SUFFIX,cheda1.icu,REJECT
 HOST-SUFFIX,cheda10.icu,REJECT
 HOST-SUFFIX,cheda7.icu,REJECT
 HOST-SUFFIX,cheh9k4t.com,REJECT
+HOST-SUFFIX,cheka.biz.weibo.com,REJECT
 HOST-SUFFIX,chemdraw.com,REJECT
 HOST-SUFFIX,chemdraw.com.cn,REJECT
 HOST-SUFFIX,chemist68.top,REJECT
@@ -6494,6 +6497,7 @@ HOST-SUFFIX,ew16d.package12.com,REJECT
 HOST-SUFFIX,ewfsef.com,REJECT
 HOST-SUFFIX,ewrwf.com,REJECT
 HOST-SUFFIX,ewtyewj.com,REJECT
+HOST-SUFFIX,ex.m.jd.com,REJECT
 HOST-SUFFIX,ex.mobmore.com,REJECT
 HOST-SUFFIX,ex.puata.info,REJECT
 HOST-SUFFIX,ex.qq.com,REJECT
@@ -12672,6 +12676,8 @@ HOST-SUFFIX,pre.ra.icast.cn,REJECT
 HOST-SUFFIX,prebid.adnxs.com,REJECT
 HOST-SUFFIX,predic.io,REJECT
 HOST-SUFFIX,prelandappslab.com,REJECT
+HOST-SUFFIX,preload-click.uve.weibo.com,REJECT
+HOST-SUFFIX,preload-impression.uve.weibo.com,REJECT
 HOST-SUFFIX,prerollads.ign.com,REJECT
 HOST-SUFFIX,preulogs.umeng.com,REJECT
 HOST-SUFFIX,prewxacode.wxqcloud.qq.com.cn,REJECT
@@ -13943,6 +13949,7 @@ HOST-SUFFIX,sdk.tianmu.mobi,REJECT
 HOST-SUFFIX,sdk.verification.jiguang.cn,REJECT
 HOST-SUFFIX,sdk.zhangyuyidong.cn,REJECT
 HOST-SUFFIX,sdk2xr232.top,REJECT
+HOST-SUFFIX,sdkaction.biz.weibo.com,REJECT
 HOST-SUFFIX,sdkapi.cloooud.com,REJECT
 HOST-SUFFIX,sdkapi.richmob.cn,REJECT
 HOST-SUFFIX,sdkapiv2.bizport.cn,REJECT
@@ -13950,8 +13957,10 @@ HOST-SUFFIX,sdkapp.mobile.sina.cn,REJECT
 HOST-SUFFIX,sdkapp.uve.weibo.com,REJECT
 HOST-SUFFIX,sdkauth.hpplay.cn,REJECT
 HOST-SUFFIX,sdkcfg.adintl.cn,REJECT
+HOST-SUFFIX,sdkclick.biz.weibo.com,REJECT
 HOST-SUFFIX,sdkclick.com,REJECT
 HOST-SUFFIX,sdkclick.mobile.sina.cn,REJECT
+HOST-SUFFIX,sdkclick.uve.weibo.com,REJECT
 HOST-SUFFIX,sdkconf.adbiding.com,REJECT
 HOST-SUFFIX,sdkconf.avlyun.com,REJECT
 HOST-SUFFIX,sdkconfig.ad.india.xiaomi.com,REJECT
@@ -13973,6 +13982,7 @@ HOST-SUFFIX,sdklog.cmgame.com,REJECT
 HOST-SUFFIX,sdklog.uu.cc,REJECT
 HOST-SUFFIX,sdklog.zhangyuyidong.cn,REJECT
 HOST-SUFFIX,sdkm.w.inmobi.cn,REJECT
+HOST-SUFFIX,sdkmonitor.biz.weibo.com,REJECT
 HOST-SUFFIX,sdkoptedge.chinanetcenter.com,REJECT
 HOST-SUFFIX,sdkpay.uu.cc,REJECT
 HOST-SUFFIX,sdkreport.e.qq.com,REJECT
@@ -14030,6 +14040,7 @@ HOST-SUFFIX,securepubads.g.doubleclick.net,REJECT
 HOST-SUFFIX,security.browser.miui.com,REJECT
 HOST-SUFFIX,security.snssdk.com,REJECT
 HOST-SUFFIX,securitymobile.club,REJECT
+HOST-SUFFIX,seeds-sina.xycdn.com,REJECT
 HOST-SUFFIX,seen.h01ce.cn,REJECT
 HOST-SUFFIX,seen.hgo7r.cn,REJECT
 HOST-SUFFIX,seewhy.com,REJECT
@@ -14125,6 +14136,7 @@ HOST-SUFFIX,sgtm.fastracproducts.com,REJECT
 HOST-SUFFIX,sgtm.nauticpro.dk,REJECT
 HOST-SUFFIX,sgvip.chinahdcm.com,REJECT
 HOST-SUFFIX,sh-qiruizx.com,REJECT
+HOST-SUFFIX,sh.jd.com,REJECT
 HOST-SUFFIX,sh.qihoo.com,REJECT
 HOST-SUFFIX,sh.shuqw.com,REJECT
 HOST-SUFFIX,sh996.dftoutiao.com,REJECT
@@ -16438,6 +16450,7 @@ HOST-SUFFIX,vres.kkys6.com,REJECT
 HOST-SUFFIX,vres.kkys7.com,REJECT
 HOST-SUFFIX,vrlvnz.xyz,REJECT
 HOST-SUFFIX,vrr.name,REJECT
+HOST-SUFFIX,vs.biz.weibo.com,REJECT
 HOST-SUFFIX,vs.funshion.com,REJECT
 HOST-SUFFIX,vs1.szcu.u3.ucweb.com,REJECT
 HOST-SUFFIX,vs19.gzcu.u3.ucweb.com,REJECT

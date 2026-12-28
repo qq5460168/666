@@ -1,8 +1,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-28 12:49:19（北京时间）
-! Total count: 32822
+! Last Updated: 2026-12-29 05:58:36（北京时间）
+! Total count: 32835
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
@@ -10565,15 +10565,18 @@ baidu.com###page-copyright.se-page-copyright
 ||alicoccdnct-xn.inter.71edge.com^
 ||alltbcsp2p.baidu.com^
 ||analytics.adjust.cn^
+||analytics.us.tiktok.com^
 ||api-access.pangolin-sdk-toutiao5.com^
 ||api.aqyad.com^
 ||api.statsig.com^
 ||beaconcdn.qq.com^
 ||bid.shanghailingye.cn^
 ||boost-cmp.hismarttv.com^
+||brandvideo.biz.weibo.com^
 ||c.evidon.com^
 ||ccs.umeng.com^
 ||cdn.ynuf.aliapp.org^
+||cheka.biz.weibo.com^
 ||client-upload.cn-shanghai.log.aliyuncs.com^
 ||cnlogs.umengcloud.com^
 ||d.applovin.com^
@@ -10584,6 +10587,7 @@ baidu.com###page-copyright.se-page-copyright
 ||errnewlogos.umeng.com^
 ||et-eus.w.inmobi.com^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||g-adnet.hiaiabc.com^
 ||g-staic.ganjingworld.com^
 ||g.dtv.cn.miaozhen.com^
@@ -10624,6 +10628,8 @@ baidu.com###page-copyright.se-page-copyright
 ||pcdn.yximgs.com^
 ||pica-a-display.diwodiwo.xyz^
 ||pica-ad-api.diwodiwo.xyz^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prod-mediate-events.applovin.com^
 ||prom-sdkv2.jysper.net^
 ||proxy.advp.apple.com^
@@ -10642,10 +10648,16 @@ baidu.com###page-copyright.se-page-copyright
 ||sdk.cferw.com^
 ||sdk.hzzfcm.com^
 ||sdk.zhangyuyidong.cn^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkg.fancyapi.com^
+||sdkmonitor.biz.weibo.com^
 ||sdownload.stargame.com^
+||seeds-sina.xycdn.com^
 ||sf6-fe-tos.pglstatp-toutiao.com^
+||sh.jd.com^
 ||slb-p2p.vcloud.ks-live.com^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
@@ -10675,7 +10687,9 @@ baidu.com###page-copyright.se-page-copyright
 ||v.adintl.cn^
 ||vd6.l.qq.com^
 ||vi.l.qq.com^
+||vs.biz.weibo.com^
 ||w1.askwai.com^
+||wbapp.uve.weibo.com^
 ||wxaintpcos.wxqcloud.qq.com.cn^
 ||xadsmartget.adgain.cn^
 ||xcx.dcad01.com^
@@ -25100,7 +25114,6 @@ baidu.com###page-copyright.se-page-copyright
 ||biz.weibo.com.cn^
 ||click.uve.weibo.com^
 ||wax.weibo.com^
-||wbapp.uve.weibo.com^
 ||dsp.edm.weibo.cn^
 ||alitui.weibo.com.cn^
 ||wax.weibo.com.cn^

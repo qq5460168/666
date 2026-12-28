@@ -1,7 +1,7 @@
 # AdClose 专用广告规则
-# 生成时间: 2026-12-28 12:49:19（北京时间）
+# 生成时间: 2026-12-29 05:58:36（北京时间）
 # 格式：domain, <域名>
-# Total count: 18470
+# Total count: 18483
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -2604,6 +2604,7 @@ domain, analytics.s3.amazonaws.com
 domain, analytics.snssdk.com
 domain, analytics.tiktok.com
 domain, analytics.twitter.com
+domain, analytics.us.tiktok.com
 domain, analytics.usecalcpro.com
 domain, analytics.woozooo.com
 domain, analytics.yahoo.com
@@ -3770,6 +3771,7 @@ domain, brand.sogou.com
 domain, brandadsstatic.vivo.com.cn
 domain, brandlog.vivo.com.cn
 domain, brandshow.58.com
+domain, brandvideo.biz.weibo.com
 domain, brcache.madthumbs.com
 domain, breenomeet.cc
 domain, breeze.olclient.baofeng.com
@@ -4423,6 +4425,7 @@ domain, cheda1.icu
 domain, cheda10.icu
 domain, cheda7.icu
 domain, cheh9k4t.com
+domain, cheka.biz.weibo.com
 domain, chemdraw.com
 domain, chemdraw.com.cn
 domain, chemist68.top
@@ -6492,6 +6495,7 @@ domain, ew16d.package12.com
 domain, ewfsef.com
 domain, ewrwf.com
 domain, ewtyewj.com
+domain, ex.m.jd.com
 domain, ex.mobmore.com
 domain, ex.puata.info
 domain, ex.qq.com
@@ -12670,6 +12674,8 @@ domain, pre.ra.icast.cn
 domain, prebid.adnxs.com
 domain, predic.io
 domain, prelandappslab.com
+domain, preload-click.uve.weibo.com
+domain, preload-impression.uve.weibo.com
 domain, prerollads.ign.com
 domain, preulogs.umeng.com
 domain, prewxacode.wxqcloud.qq.com.cn
@@ -13941,6 +13947,7 @@ domain, sdk.tianmu.mobi
 domain, sdk.verification.jiguang.cn
 domain, sdk.zhangyuyidong.cn
 domain, sdk2xr232.top
+domain, sdkaction.biz.weibo.com
 domain, sdkapi.cloooud.com
 domain, sdkapi.richmob.cn
 domain, sdkapiv2.bizport.cn
@@ -13948,8 +13955,10 @@ domain, sdkapp.mobile.sina.cn
 domain, sdkapp.uve.weibo.com
 domain, sdkauth.hpplay.cn
 domain, sdkcfg.adintl.cn
+domain, sdkclick.biz.weibo.com
 domain, sdkclick.com
 domain, sdkclick.mobile.sina.cn
+domain, sdkclick.uve.weibo.com
 domain, sdkconf.adbiding.com
 domain, sdkconf.avlyun.com
 domain, sdkconfig.ad.india.xiaomi.com
@@ -13971,6 +13980,7 @@ domain, sdklog.cmgame.com
 domain, sdklog.uu.cc
 domain, sdklog.zhangyuyidong.cn
 domain, sdkm.w.inmobi.cn
+domain, sdkmonitor.biz.weibo.com
 domain, sdkoptedge.chinanetcenter.com
 domain, sdkpay.uu.cc
 domain, sdkreport.e.qq.com
@@ -14028,6 +14038,7 @@ domain, securepubads.g.doubleclick.net
 domain, security.browser.miui.com
 domain, security.snssdk.com
 domain, securitymobile.club
+domain, seeds-sina.xycdn.com
 domain, seen.h01ce.cn
 domain, seen.hgo7r.cn
 domain, seewhy.com
@@ -14123,6 +14134,7 @@ domain, sgtm.fastracproducts.com
 domain, sgtm.nauticpro.dk
 domain, sgvip.chinahdcm.com
 domain, sh-qiruizx.com
+domain, sh.jd.com
 domain, sh.qihoo.com
 domain, sh.shuqw.com
 domain, sh996.dftoutiao.com
@@ -16436,6 +16448,7 @@ domain, vres.kkys6.com
 domain, vres.kkys7.com
 domain, vrlvnz.xyz
 domain, vrr.name
+domain, vs.biz.weibo.com
 domain, vs.funshion.com
 domain, vs1.szcu.u3.ucweb.com
 domain, vs19.gzcu.u3.ucweb.com

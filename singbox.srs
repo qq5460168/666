@@ -1,9 +1,9 @@
 # Title: SingBox SRS Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-28 12:49:19（北京时间）
-# Singbox规则数量: 18470
-! Total count: 18470
+# Last Updated: 2026-12-29 05:58:36（北京时间）
+# Singbox规则数量: 18483
+! Total count: 18483
 DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
 DOMAIN-SUFFIX,0.r.msn.com,REJECT
 DOMAIN-SUFFIX,000123456789.online,REJECT
@@ -2606,6 +2606,7 @@ DOMAIN-SUFFIX,analytics.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,analytics.snssdk.com,REJECT
 DOMAIN-SUFFIX,analytics.tiktok.com,REJECT
 DOMAIN-SUFFIX,analytics.twitter.com,REJECT
+DOMAIN-SUFFIX,analytics.us.tiktok.com,REJECT
 DOMAIN-SUFFIX,analytics.usecalcpro.com,REJECT
 DOMAIN-SUFFIX,analytics.woozooo.com,REJECT
 DOMAIN-SUFFIX,analytics.yahoo.com,REJECT
@@ -3772,6 +3773,7 @@ DOMAIN-SUFFIX,brand.sogou.com,REJECT
 DOMAIN-SUFFIX,brandadsstatic.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,brandlog.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,brandshow.58.com,REJECT
+DOMAIN-SUFFIX,brandvideo.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,brcache.madthumbs.com,REJECT
 DOMAIN-SUFFIX,breenomeet.cc,REJECT
 DOMAIN-SUFFIX,breeze.olclient.baofeng.com,REJECT
@@ -4425,6 +4427,7 @@ DOMAIN-SUFFIX,cheda1.icu,REJECT
 DOMAIN-SUFFIX,cheda10.icu,REJECT
 DOMAIN-SUFFIX,cheda7.icu,REJECT
 DOMAIN-SUFFIX,cheh9k4t.com,REJECT
+DOMAIN-SUFFIX,cheka.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,chemdraw.com,REJECT
 DOMAIN-SUFFIX,chemdraw.com.cn,REJECT
 DOMAIN-SUFFIX,chemist68.top,REJECT
@@ -6494,6 +6497,7 @@ DOMAIN-SUFFIX,ew16d.package12.com,REJECT
 DOMAIN-SUFFIX,ewfsef.com,REJECT
 DOMAIN-SUFFIX,ewrwf.com,REJECT
 DOMAIN-SUFFIX,ewtyewj.com,REJECT
+DOMAIN-SUFFIX,ex.m.jd.com,REJECT
 DOMAIN-SUFFIX,ex.mobmore.com,REJECT
 DOMAIN-SUFFIX,ex.puata.info,REJECT
 DOMAIN-SUFFIX,ex.qq.com,REJECT
@@ -12672,6 +12676,8 @@ DOMAIN-SUFFIX,pre.ra.icast.cn,REJECT
 DOMAIN-SUFFIX,prebid.adnxs.com,REJECT
 DOMAIN-SUFFIX,predic.io,REJECT
 DOMAIN-SUFFIX,prelandappslab.com,REJECT
+DOMAIN-SUFFIX,preload-click.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,preload-impression.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,prerollads.ign.com,REJECT
 DOMAIN-SUFFIX,preulogs.umeng.com,REJECT
 DOMAIN-SUFFIX,prewxacode.wxqcloud.qq.com.cn,REJECT
@@ -13943,6 +13949,7 @@ DOMAIN-SUFFIX,sdk.tianmu.mobi,REJECT
 DOMAIN-SUFFIX,sdk.verification.jiguang.cn,REJECT
 DOMAIN-SUFFIX,sdk.zhangyuyidong.cn,REJECT
 DOMAIN-SUFFIX,sdk2xr232.top,REJECT
+DOMAIN-SUFFIX,sdkaction.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkapi.cloooud.com,REJECT
 DOMAIN-SUFFIX,sdkapi.richmob.cn,REJECT
 DOMAIN-SUFFIX,sdkapiv2.bizport.cn,REJECT
@@ -13950,8 +13957,10 @@ DOMAIN-SUFFIX,sdkapp.mobile.sina.cn,REJECT
 DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkauth.hpplay.cn,REJECT
 DOMAIN-SUFFIX,sdkcfg.adintl.cn,REJECT
+DOMAIN-SUFFIX,sdkclick.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkclick.com,REJECT
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn,REJECT
+DOMAIN-SUFFIX,sdkclick.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkconf.adbiding.com,REJECT
 DOMAIN-SUFFIX,sdkconf.avlyun.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.ad.india.xiaomi.com,REJECT
@@ -13973,6 +13982,7 @@ DOMAIN-SUFFIX,sdklog.cmgame.com,REJECT
 DOMAIN-SUFFIX,sdklog.uu.cc,REJECT
 DOMAIN-SUFFIX,sdklog.zhangyuyidong.cn,REJECT
 DOMAIN-SUFFIX,sdkm.w.inmobi.cn,REJECT
+DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com,REJECT
 DOMAIN-SUFFIX,sdkpay.uu.cc,REJECT
 DOMAIN-SUFFIX,sdkreport.e.qq.com,REJECT
@@ -14030,6 +14040,7 @@ DOMAIN-SUFFIX,securepubads.g.doubleclick.net,REJECT
 DOMAIN-SUFFIX,security.browser.miui.com,REJECT
 DOMAIN-SUFFIX,security.snssdk.com,REJECT
 DOMAIN-SUFFIX,securitymobile.club,REJECT
+DOMAIN-SUFFIX,seeds-sina.xycdn.com,REJECT
 DOMAIN-SUFFIX,seen.h01ce.cn,REJECT
 DOMAIN-SUFFIX,seen.hgo7r.cn,REJECT
 DOMAIN-SUFFIX,seewhy.com,REJECT
@@ -14125,6 +14136,7 @@ DOMAIN-SUFFIX,sgtm.fastracproducts.com,REJECT
 DOMAIN-SUFFIX,sgtm.nauticpro.dk,REJECT
 DOMAIN-SUFFIX,sgvip.chinahdcm.com,REJECT
 DOMAIN-SUFFIX,sh-qiruizx.com,REJECT
+DOMAIN-SUFFIX,sh.jd.com,REJECT
 DOMAIN-SUFFIX,sh.qihoo.com,REJECT
 DOMAIN-SUFFIX,sh.shuqw.com,REJECT
 DOMAIN-SUFFIX,sh996.dftoutiao.com,REJECT
@@ -16438,6 +16450,7 @@ DOMAIN-SUFFIX,vres.kkys6.com,REJECT
 DOMAIN-SUFFIX,vres.kkys7.com,REJECT
 DOMAIN-SUFFIX,vrlvnz.xyz,REJECT
 DOMAIN-SUFFIX,vrr.name,REJECT
+DOMAIN-SUFFIX,vs.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,vs.funshion.com,REJECT
 DOMAIN-SUFFIX,vs1.szcu.u3.ucweb.com,REJECT
 DOMAIN-SUFFIX,vs19.gzcu.u3.ucweb.com,REJECT
