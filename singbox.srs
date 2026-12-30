@@ -1,9 +1,9 @@
 # Title: SingBox SRS Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-30 12:57:37（北京时间）
-# Singbox规则数量: 18483
-! Total count: 18483
+# Last Updated: 2026-12-31 03:01:55（北京时间）
+# Singbox规则数量: 18492
+! Total count: 18492
 DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
 DOMAIN-SUFFIX,0.r.msn.com,REJECT
 DOMAIN-SUFFIX,000123456789.online,REJECT
@@ -3675,6 +3675,7 @@ DOMAIN-SUFFIX,bjedpt.com,REJECT
 DOMAIN-SUFFIX,bjfsk.xyz,REJECT
 DOMAIN-SUFFIX,bjm.1vkx.cn,REJECT
 DOMAIN-SUFFIX,bjs.9669.cn,REJECT
+DOMAIN-SUFFIX,bjuser.jpush.cn,REJECT
 DOMAIN-SUFFIX,bjzysd.net,REJECT
 DOMAIN-SUFFIX,bk23de3dgd.cc,REJECT
 DOMAIN-SUFFIX,bkappad.189.cn,REJECT
@@ -4362,6 +4363,8 @@ DOMAIN-SUFFIX,cdvsd9.com,REJECT
 DOMAIN-SUFFIX,cdyqc.com,REJECT
 DOMAIN-SUFFIX,ce.lijit.com,REJECT
 DOMAIN-SUFFIX,ce2b8dz.com,REJECT
+DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn,REJECT
+DOMAIN-SUFFIX,ce3e75d5.jpush.cn,REJECT
 DOMAIN-SUFFIX,ced.sascdn.com,REJECT
 DOMAIN-SUFFIX,cee1.iteye.com,REJECT
 DOMAIN-SUFFIX,cee2.iteye.com,REJECT
@@ -4772,6 +4775,7 @@ DOMAIN-SUFFIX,config.chsmarttv.com,REJECT
 DOMAIN-SUFFIX,config.cocounion.com,REJECT
 DOMAIN-SUFFIX,config.inmobi.com,REJECT
 DOMAIN-SUFFIX,config.ioam.de,REJECT
+DOMAIN-SUFFIX,config.jpush.cn,REJECT
 DOMAIN-SUFFIX,config.kuyun.com,REJECT
 DOMAIN-SUFFIX,config.mobisage.cn,REJECT
 DOMAIN-SUFFIX,config.push.sogou.com,REJECT
@@ -14554,7 +14558,9 @@ DOMAIN-SUFFIX,ssp-bidder.i-mobile.co.jp,REJECT
 DOMAIN-SUFFIX,ssp-landing.taptap.cn,REJECT
 DOMAIN-SUFFIX,ssp-monitor.adstarcharm.com,REJECT
 DOMAIN-SUFFIX,ssp-rtb.sape.ru,REJECT
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp-sdk-config.uc.cn,REJECT
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp-track.adn-plus.com.cn,REJECT
 DOMAIN-SUFFIX,ssp.08160.cn,REJECT
 DOMAIN-SUFFIX,ssp.1rtb.com,REJECT
@@ -14715,11 +14721,13 @@ DOMAIN-SUFFIX,statis.push.netease.com,REJECT
 DOMAIN-SUFFIX,statis1.mama.cn,REJECT
 DOMAIN-SUFFIX,statistic.qzone.qq.com,REJECT
 DOMAIN-SUFFIX,statisticsv2.yinyuetai.com,REJECT
+DOMAIN-SUFFIX,stats-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats-locations.com,REJECT
 DOMAIN-SUFFIX,stats.appsflyer.com,REJECT
 DOMAIN-SUFFIX,stats.cn.ronghub.com,REJECT
 DOMAIN-SUFFIX,stats.dmp.ghac.cn,REJECT
 DOMAIN-SUFFIX,stats.g.doubleclick.net,REJECT
+DOMAIN-SUFFIX,stats.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats.qiumibao.com,REJECT
 DOMAIN-SUFFIX,stats.v.duowan.com,REJECT
 DOMAIN-SUFFIX,stats.wp.com,REJECT
@@ -16048,6 +16056,7 @@ DOMAIN-SUFFIX,us.vortex-win.data.microsoft.com,REJECT
 DOMAIN-SUFFIX,usage.trackjs.com,REJECT
 DOMAIN-SUFFIX,usancit.top,REJECT
 DOMAIN-SUFFIX,uscatherineaa.com,REJECT
+DOMAIN-SUFFIX,user.jpush.cn,REJECT
 DOMAIN-SUFFIX,user.tiankongzudui.com,REJECT
 DOMAIN-SUFFIX,usercollection.chinadaily.com.cn,REJECT
 DOMAIN-SUFFIX,userreporting.cloud.unity3d.com,REJECT

@@ -1,9 +1,9 @@
 # Title: Quantumult X Rules
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-30 12:57:37（北京时间）
-# Quantumult X规则数量: 18483
-# Total count: 18483
+# Last Updated: 2026-12-31 03:01:55（北京时间）
+# Quantumult X规则数量: 18492
+# Total count: 18492
 HOST-SUFFIX,-normal-lq.zijieapi.com,REJECT
 HOST-SUFFIX,0.r.msn.com,REJECT
 HOST-SUFFIX,000123456789.online,REJECT
@@ -3675,6 +3675,7 @@ HOST-SUFFIX,bjedpt.com,REJECT
 HOST-SUFFIX,bjfsk.xyz,REJECT
 HOST-SUFFIX,bjm.1vkx.cn,REJECT
 HOST-SUFFIX,bjs.9669.cn,REJECT
+HOST-SUFFIX,bjuser.jpush.cn,REJECT
 HOST-SUFFIX,bjzysd.net,REJECT
 HOST-SUFFIX,bk23de3dgd.cc,REJECT
 HOST-SUFFIX,bkappad.189.cn,REJECT
@@ -4362,6 +4363,8 @@ HOST-SUFFIX,cdvsd9.com,REJECT
 HOST-SUFFIX,cdyqc.com,REJECT
 HOST-SUFFIX,ce.lijit.com,REJECT
 HOST-SUFFIX,ce2b8dz.com,REJECT
+HOST-SUFFIX,ce3e75d5-ipv6.jpush.cn,REJECT
+HOST-SUFFIX,ce3e75d5.jpush.cn,REJECT
 HOST-SUFFIX,ced.sascdn.com,REJECT
 HOST-SUFFIX,cee1.iteye.com,REJECT
 HOST-SUFFIX,cee2.iteye.com,REJECT
@@ -4772,6 +4775,7 @@ HOST-SUFFIX,config.chsmarttv.com,REJECT
 HOST-SUFFIX,config.cocounion.com,REJECT
 HOST-SUFFIX,config.inmobi.com,REJECT
 HOST-SUFFIX,config.ioam.de,REJECT
+HOST-SUFFIX,config.jpush.cn,REJECT
 HOST-SUFFIX,config.kuyun.com,REJECT
 HOST-SUFFIX,config.mobisage.cn,REJECT
 HOST-SUFFIX,config.push.sogou.com,REJECT
@@ -14554,7 +14558,9 @@ HOST-SUFFIX,ssp-bidder.i-mobile.co.jp,REJECT
 HOST-SUFFIX,ssp-landing.taptap.cn,REJECT
 HOST-SUFFIX,ssp-monitor.adstarcharm.com,REJECT
 HOST-SUFFIX,ssp-rtb.sape.ru,REJECT
+HOST-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
 HOST-SUFFIX,ssp-sdk-config.uc.cn,REJECT
+HOST-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 HOST-SUFFIX,ssp-track.adn-plus.com.cn,REJECT
 HOST-SUFFIX,ssp.08160.cn,REJECT
 HOST-SUFFIX,ssp.1rtb.com,REJECT
@@ -14715,11 +14721,13 @@ HOST-SUFFIX,statis.push.netease.com,REJECT
 HOST-SUFFIX,statis1.mama.cn,REJECT
 HOST-SUFFIX,statistic.qzone.qq.com,REJECT
 HOST-SUFFIX,statisticsv2.yinyuetai.com,REJECT
+HOST-SUFFIX,stats-ipv6.jpush.cn,REJECT
 HOST-SUFFIX,stats-locations.com,REJECT
 HOST-SUFFIX,stats.appsflyer.com,REJECT
 HOST-SUFFIX,stats.cn.ronghub.com,REJECT
 HOST-SUFFIX,stats.dmp.ghac.cn,REJECT
 HOST-SUFFIX,stats.g.doubleclick.net,REJECT
+HOST-SUFFIX,stats.jpush.cn,REJECT
 HOST-SUFFIX,stats.qiumibao.com,REJECT
 HOST-SUFFIX,stats.v.duowan.com,REJECT
 HOST-SUFFIX,stats.wp.com,REJECT
@@ -16048,6 +16056,7 @@ HOST-SUFFIX,us.vortex-win.data.microsoft.com,REJECT
 HOST-SUFFIX,usage.trackjs.com,REJECT
 HOST-SUFFIX,usancit.top,REJECT
 HOST-SUFFIX,uscatherineaa.com,REJECT
+HOST-SUFFIX,user.jpush.cn,REJECT
 HOST-SUFFIX,user.tiankongzudui.com,REJECT
 HOST-SUFFIX,usercollection.chinadaily.com.cn,REJECT
 HOST-SUFFIX,userreporting.cloud.unity3d.com,REJECT

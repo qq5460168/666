@@ -1,8 +1,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-30 12:57:37（北京时间）
-! Total count: 32836
+! Last Updated: 2026-12-31 03:01:55（北京时间）
+! Total count: 32846
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
@@ -10572,14 +10572,18 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||api.statsig.com^
 ||beaconcdn.qq.com^
 ||bid.shanghailingye.cn^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||brandvideo.biz.weibo.com^
 ||c.evidon.com^
 ||ccs.umeng.com^
 ||cdn.ynuf.aliapp.org^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cheka.biz.weibo.com^
 ||client-upload.cn-shanghai.log.aliyuncs.com^
 ||cnlogs.umengcloud.com^
+||config.jpush.cn^
 ||d.applovin.com^
 ||da.statisticslinks.com^
 ||datacollection.uve.weibo.com^
@@ -10660,10 +10664,14 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||sf6-fe-tos.pglstatp-toutiao.com^
 ||sh.jd.com^
 ||slb-p2p.vcloud.ks-live.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||t.applovin.com^
 ||t.l.qq.com^
 ||t.track.ad.xiaomi.com^
@@ -10681,10 +10689,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||tpa-hcdn.iqiyi.com^
 ||trace.aqyad.com^
 ||tracker-prd.aldi.com.cn^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||uedas.qidian.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
+||user.jpush.cn^
 ||v.adintl.cn^
 ||vd6.l.qq.com^
 ||vi.l.qq.com^

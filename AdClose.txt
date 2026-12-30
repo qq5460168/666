@@ -1,7 +1,7 @@
 # AdClose 专用广告规则
-# 生成时间: 2026-12-30 12:57:37（北京时间）
+# 生成时间: 2026-12-31 03:01:55（北京时间）
 # 格式：domain, <域名>
-# Total count: 18483
+# Total count: 18492
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -3673,6 +3673,7 @@ domain, bjedpt.com
 domain, bjfsk.xyz
 domain, bjm.1vkx.cn
 domain, bjs.9669.cn
+domain, bjuser.jpush.cn
 domain, bjzysd.net
 domain, bk23de3dgd.cc
 domain, bkappad.189.cn
@@ -4360,6 +4361,8 @@ domain, cdvsd9.com
 domain, cdyqc.com
 domain, ce.lijit.com
 domain, ce2b8dz.com
+domain, ce3e75d5-ipv6.jpush.cn
+domain, ce3e75d5.jpush.cn
 domain, ced.sascdn.com
 domain, cee1.iteye.com
 domain, cee2.iteye.com
@@ -4770,6 +4773,7 @@ domain, config.chsmarttv.com
 domain, config.cocounion.com
 domain, config.inmobi.com
 domain, config.ioam.de
+domain, config.jpush.cn
 domain, config.kuyun.com
 domain, config.mobisage.cn
 domain, config.push.sogou.com
@@ -14552,7 +14556,9 @@ domain, ssp-bidder.i-mobile.co.jp
 domain, ssp-landing.taptap.cn
 domain, ssp-monitor.adstarcharm.com
 domain, ssp-rtb.sape.ru
+domain, ssp-sdk-api.jiguang.cn
 domain, ssp-sdk-config.uc.cn
+domain, ssp-sdk-status.jiguang.cn
 domain, ssp-track.adn-plus.com.cn
 domain, ssp.08160.cn
 domain, ssp.1rtb.com
@@ -14713,11 +14719,13 @@ domain, statis.push.netease.com
 domain, statis1.mama.cn
 domain, statistic.qzone.qq.com
 domain, statisticsv2.yinyuetai.com
+domain, stats-ipv6.jpush.cn
 domain, stats-locations.com
 domain, stats.appsflyer.com
 domain, stats.cn.ronghub.com
 domain, stats.dmp.ghac.cn
 domain, stats.g.doubleclick.net
+domain, stats.jpush.cn
 domain, stats.qiumibao.com
 domain, stats.v.duowan.com
 domain, stats.wp.com
@@ -16046,6 +16054,7 @@ domain, us.vortex-win.data.microsoft.com
 domain, usage.trackjs.com
 domain, usancit.top
 domain, uscatherineaa.com
+domain, user.jpush.cn
 domain, user.tiankongzudui.com
 domain, usercollection.chinadaily.com.cn
 domain, userreporting.cloud.unity3d.com

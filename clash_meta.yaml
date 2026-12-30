@@ -1,9 +1,9 @@
 # Title: Clash Meta规则
 # Homepage: https://github.com/qq5460168/AD886
 # by: 酷安@那个谁520
-# Last Updated: 2026-12-30 12:57:37（北京时间）
-# Clash Meta规则数量: 18483
-! Total count: 18483
+# Last Updated: 2026-12-31 03:01:55（北京时间）
+# Clash Meta规则数量: 18492
+! Total count: 18492
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -3676,6 +3676,7 @@ payload:
   - 'bjfsk.xyz'
   - 'bjm.1vkx.cn'
   - 'bjs.9669.cn'
+  - 'bjuser.jpush.cn'
   - 'bjzysd.net'
   - 'bk23de3dgd.cc'
   - 'bkappad.189.cn'
@@ -4363,6 +4364,8 @@ payload:
   - 'cdyqc.com'
   - 'ce.lijit.com'
   - 'ce2b8dz.com'
+  - 'ce3e75d5-ipv6.jpush.cn'
+  - 'ce3e75d5.jpush.cn'
   - 'ced.sascdn.com'
   - 'cee1.iteye.com'
   - 'cee2.iteye.com'
@@ -4773,6 +4776,7 @@ payload:
   - 'config.cocounion.com'
   - 'config.inmobi.com'
   - 'config.ioam.de'
+  - 'config.jpush.cn'
   - 'config.kuyun.com'
   - 'config.mobisage.cn'
   - 'config.push.sogou.com'
@@ -14555,7 +14559,9 @@ payload:
   - 'ssp-landing.taptap.cn'
   - 'ssp-monitor.adstarcharm.com'
   - 'ssp-rtb.sape.ru'
+  - 'ssp-sdk-api.jiguang.cn'
   - 'ssp-sdk-config.uc.cn'
+  - 'ssp-sdk-status.jiguang.cn'
   - 'ssp-track.adn-plus.com.cn'
   - 'ssp.08160.cn'
   - 'ssp.1rtb.com'
@@ -14716,11 +14722,13 @@ payload:
   - 'statis1.mama.cn'
   - 'statistic.qzone.qq.com'
   - 'statisticsv2.yinyuetai.com'
+  - 'stats-ipv6.jpush.cn'
   - 'stats-locations.com'
   - 'stats.appsflyer.com'
   - 'stats.cn.ronghub.com'
   - 'stats.dmp.ghac.cn'
   - 'stats.g.doubleclick.net'
+  - 'stats.jpush.cn'
   - 'stats.qiumibao.com'
   - 'stats.v.duowan.com'
   - 'stats.wp.com'
@@ -16049,6 +16057,7 @@ payload:
   - 'usage.trackjs.com'
   - 'usancit.top'
   - 'uscatherineaa.com'
+  - 'user.jpush.cn'
   - 'user.tiankongzudui.com'
   - 'usercollection.chinadaily.com.cn'
   - 'userreporting.cloud.unity3d.com'
