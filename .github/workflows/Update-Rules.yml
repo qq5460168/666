@@ -22,9 +22,8 @@ on:
     paths:
       - '.github/workflows/Update-Rules.yml'
       - 'data/**'       # 仅监控data目录下所有文件变动
-    paths-ignore:
-      - 'data/rules/error.txt'  # 审计脚本会写入 error.txt，忽略它避免自触发循环
-      - 'data/audit/**'         # 剔除日志自动生成/清理，忽略避免自触发循环
+      - '!data/rules/error.txt'  # 审计脚本会写入 error.txt，忽略它避免自触发循环
+      - '!data/audit/**'         # 剔除日志自动生成/清理，忽略避免自触发循环
 
 # 同一时刻只允许一个更新任务运行，避免多个运行并发提交、互相抢占 master 导致 push rejected
 # cancel-in-progress: false 表示新任务排队等待，而非取消正在进行的任务
