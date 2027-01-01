@@ -2,28 +2,28 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-01 13:23:57（北京时间）
-! Total count: 18492
+! Last Updated: 2027-01-01 17:55:34（北京时间）
+! Total count: 18164
 
 ! ────────────── 来源汇总 ──────────────
-!      7768 条  补充(Who520)
-!      3005 条  大萌主
-!      2076 条  本地补充(data/rules/adblock.txt)
-!       419 条  茯苓
-!      4612 条  5460
-!        86 条  mphin
+!      7600 条  补充(Who520)
+!      2894 条  大萌主
+!      2064 条  本地补充(data/rules/adblock.txt)
+!       405 条  茯苓
+!      4608 条  5460
+!        83 条  mphin
 !       157 条  秋风规则
 !        51 条  周木木
-!        48 条  晴雅
-!       154 条  DD
-!       114 条  AdRules DNS Filter
+!        45 条  晴雅
+!       142 条  DD
+!       113 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
 
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：7768 条
+! 📊 本区规则：7600 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -3546,59 +3546,37 @@
 ||huaxinxunye.cn^
 ||huayi65.com^
 ||hubojd.com^
-||hudong.pl.youku.com^
 ||hui.sohu.com^
 ||huimee.net^
 ||huishenghuiying.com^
 ||huishenghuiying.com.cn^
-||humanding.com^
-||hunpingou.com^
-||huodong.pl.youku.com^
-||huodong.vip.youku.com^
 ||hv.code.tanwanyx.com^
 ||hw6.com^
-||hwt.player888.cn^
-||hxadt.com^
-||hxjs.tool.hexun.com^
 ||hxsame.hexun.com^
 ||hxspc.com^
-||hxstfxx.cn^
-||hxueu.code.weddingeeos.com^
 ||hxyifu.com^
 ||hxyx360.com^
-||hyfh.benbaisteel.com^
 ||hyfyuan.com^
 ||hypeapp.cn^
 ||hyperpromote.com^
 ||hypersnap.net^
-||hys4.com^
-||hystq.com^
 ||hytgj.com^
 ||hyunke.com^
 ||hyz86.com^
 ||hz.miercn.com^
 ||hz.mmstat.com^
 ||hz.shouyoutv.com^
-||hz.youku.com^
-||hzaibi.com^
-||hzdmacore.kejet.net^
-||hzhyhm.com^
-||hzsod71wov.me^
 ||hzxfmc.com^
 ||hzyuw.com^
 ||i-mobile.co.jp^
 ||i.bigmir.net^
 ||i.clkservice.youdao.com^
-||i.dreamfull.cn^
 ||i.flow.browser.oppomobile.com^
 ||i.haloapps.com^
 ||i.hao61.net^
 ||i.holalauncher.com^
-||i.huilixieye.net^
 ||i.jiathis.com^
-||i.jyhwt.cn^
 ||i.l.cnn.net^
-||i.ma.social-touch.com^
 ||i.mmcdn.cn^
 ||i.ssix.io^
 ||i.syasn.com^
@@ -3607,9 +3585,7 @@
 ||i.zhuoyaju.com^
 ||i1236.net^
 ||i2.akjunshi.com^
-||i3818.com^
 ||i5.akjunshi.com^
-||i92xue.com^
 ||ia.ctags.cn^
 ||iad-01.braze.com^
 ||iad-02.braze.com^
@@ -3622,18 +3598,11 @@
 ||iad.appboy.com^
 ||iad0ssl.pcauto.com.cn^
 ||iad0ssl.pconline.com.cn^
-||iadc.qwapi.com^
 ||iadmatvideo.nosdn.127.net^
-||iads.xinmin.cn^
-||ib.adnxs.co^
-||ibafnw.cn^
-||ibanners.empoweredcomms.com.au^
 ||ic.wps.cn^
 ||icast.cn^
-||icdxc.com^
 ||ichaosheng.com^
 ||icn.southmoney.com^
-||ico.58pic.com^
 ||icon.cnmo.com^
 ||icons.mydrivers.com^
 ||iconworkshop.cn^
@@ -3643,64 +3612,40 @@
 ||idasai.com^
 ||idcot.com^
 ||idcqi.com^
-||idealads.net^
 ||identified.cn^
-||idianfang.com^
 ||idmchina.net^
-||ids.deliver.ifeng.com^
 ||ids1.deliver.ifeng.com^
 ||ie8eamus.com^
-||iebar.baidu.com^
-||if1512.com^
-||ifengad.3g.ifeng.com^
 ||iflyad.bj.openstorage.cn^
-||iframe.travel.yahoo.com^
-||ig.nukefans.net^
-||igj5y.yongchanghengyuan.com^
 ||ih.adscale.de^
-||ihualun.com^
-||ihuanmei.com^
-||iia1.pikacn.com^
 ||iiad.com^
 ||iiewl.com^
 ||iii.6park.com^
 ||iis3g.deliver.ifeng.com^
-||iisl7wpf.me^
-||ikcode.baidu.com^
 ||il8r.com^
 ||im.ov.yahoo.co.jp^
-||im1.56zzw.com^
 ||ima3vpaid.appspot.com^
 ||imads.rediff.com^
-||image.139y.com^
-||image.9duw.com^
 ||image.box.xiaomi.com^
 ||image.fsyule.net^
 ||image.gentags.com^
 ||image.haiyunx.com^
 ||image.hh010.com^
 ||image.hj217.com^
-||image.p4p.sogou.com^
 ||image.qj175.com^
 ||image.zzd.sm.cn^
 ||imagelx.yidianzixun.com^
-||images.avsmt.cn^
 ||images.chinaz.com^
 ||images.enet.com.cn^
 ||images.fastclick.net^
 ||images.gxsky.com^
 ||images.intellitxt.com^
-||images.millennialmedia.com^
-||images.pagechoice.net^
 ||images.sohu.com^
 ||images.startappservice.com^
-||images.tyyjzs.cn^
-||images9999.com^
 ||imageter.com^
 ||imagzine.oppomobile.com^
 ||imazingchina.com^
 ||imedia.bokecc.com^
-||imeijiajia.com^
 ||imfsr.lenovomm.com^
 ||img-ad.oupeng.com^
 ||img-cdn-spot.ymcdn.cn^
@@ -3708,98 +3653,49 @@
 ||img.12584.cn^
 ||img.3sjt.com^
 ||img.88ads.com^
-||img.9duw.com^
-||img.ad.zhangyue.com^
 ||img.adbox.sina.com.cn^
-||img.adnyg.com^
 ||img.applovin.com^
-||img.auction-ads.wpscdn.cn^
 ||img.cmm.xmfish.com^
-||img.cxxyft.com^
 ||img.dawenxue.org^
-||img.dydab.com^
 ||img.ercfh.com^
 ||img.fd7c.com^
 ||img.feitian001.com^
 ||img.gaore.com^
-||img.gz9d.com^
-||img.hylmxing.com^
-||img.il8r.com^
 ||img.img18.com^
 ||img.jgchq.com^
-||img.jizzads.com^
-||img.kanuxian.cn^
-||img.khlxw.com^
-||img.kuwanpx.com^
-||img.libdd.com^
 ||img.ma.social-touch.com^
-||img.meipic.net^
-||img.qdscgj.com^
 ||img.qqgeshou.com^
 ||img.s8bbs.com^
 ||img.scupio.com^
 ||img.sheyuansu.com^
 ||img.supfast.net^
-||img.tan5858.com^
-||img.taotaosou.cn^
-||img.tcdxt.com^
-||img.toppr.com.cn^
 ||img.twcczhu.com^
 ||img.uyangyong.cn^
-||img.wan.sogou.com^
 ||img.wuben56.com^
-||img.xa9t.com^
 ||img.xcy8.com^
 ||img.xiacaidd.com^
 ||img.xuenb.com^
-||img.yingshidiguo.cn^
-||img.yuyue007.cn^
-||img.zsj18.com^
-||img.zuowen8.com^
 ||img.zx590.com^
 ||img0.egou.com^
-||img01.taotaosou.cn^
 ||img1.18183.com^
 ||img1.jintang114.org^
-||img1.km.com^
 ||img1.mekbet.com^
-||img1.nend.net^
 ||img1.pcfg.cache.wps.cn^
-||img1.pszyzxh.org^
 ||img18.com^
-||img2.126.net^
-||img2.578965.com^
-||img2.cs153.com^
 ||img2.hrccb.com^
 ||img2.jiuzhilan.com^
-||img2.km.com^
 ||img2.qekun.com^
 ||img3.126.net^
-||img3.fy1g.com^
-||img3.km.com^
 ||img6.126.net^
-||img80.net^
-||imgad.thepaper.cn^
 ||imgad0.3conline.com^
 ||imgad0.pcauto.com.cn^
 ||imgadpai.thepaper.cn^
 ||imgaliyun.da.mgtv.com^
 ||imgaliyun.res.mgtv.com^
-||imgapp.yeyou.com^
-||imgc.cymzc.com^
-||imgcdn.wapx.cn^
 ||imges.wu65.com^
-||imgg.marketgid.com^
 ||imgg.mgid.com^
-||imgp.cymzc.com^
 ||imgxxx.shunxincar.cn^
 ||imindmap.cc^
-||immob.cn^
-||imneinei.com^
-||imp.asahi.com^
-||imp.gentags.net^
-||imp.madserving.com^
-||imp.pdb.madserving.com^
 ||imp.xgo.com.cn^
 ||imp.zdnet.com.cn^
 ||impression.gridsumdissector.com^
@@ -3807,32 +3703,19 @@
 ||impservice.dictapp.youdao.com^
 ||impservice.youdao.com^
 ||impservice2.youdao.com^
-||impservicetest.dictapp.youdao.com^
 ||imrworldwide.com^
-||in.gyeet.com^
-||in.jxhcyc.com^
-||in.mengpr.com^
-||in.mgwcn.com^
-||in.qzkxt.com^
 ||in.zog.link^
 ||in1.feed.uu.cc^
-||in1.secure.uu.cc^
 ||inad.com^
 ||inapp.1sapp.com^
 ||inccnd.com^
 ||inclk.com^
-||include.xs2345.com^
-||index.woai310.com^
-||indieclick.3janecdn.com^
 ||info.downsave.com^
 ||info.gomlab.com^
 ||info.meihua.docer.com^
-||info.sec.miui.com^
 ||info.stockstar.com^
 ||info.yitsoftware.com^
 ||ingameads.gameloft.com^
-||ingest.sentry^
-||ini.litingxin.cn^
 ||ini.update.360safe.com^
 ||init.phpwind.com^
 ||init.phpwind.net^
@@ -3843,116 +3726,66 @@
 ||inner-active.mobi^
 ||innity.com^
 ||innity.net^
-||inoprosport.su^
 ||insenz.com^
 ||inside.bitcomet.com^
-||inskin.vo.llnwd.net^
 ||instabug.com^
-||install.sidesearch.lycos.com^
 ||instreet.cn^
 ||insurads.com^
 ||int.dpool.sina.com.cn^
-||inte.sogou.com^
-||inte.sogoucdn.com^
-||inte.theta.sogoucdn.com^
 ||intellitxt.com^
 ||intely.cn^
 ||inter1ads.com^
 ||interaction.bayimob.com^
 ||interactive.huanqiu.com^
-||ioc.mmakd.top^
 ||ios-informationplatform.wps.cn^
 ||iosipa.b0.upaiyun.com^
-||ip.hivps.xyz^
-||ip2.pxene.com^
 ||ipengtai.huanqiu.com^
 ||iperceptions.com^
-||iphonelog.shouji.baofeng.com^
 ||ipic.staticsdo.com^
 ||ipinyou.com^
 ||ipm.atm.cp31.ott.cibntv.net^
-||iqiyi.irs01.com^
 ||ir.mail.126.com^
 ||ir.mail.yeah.net^
 ||iroby.com^
-||irs01.net^
 ||irs09.com^
 ||isboost.co.jp^
-||ishop789.com^
-||ishowbg.com^
 ||iskyworker.com^
 ||istreamsche.com^
 ||itad.linetv.tw^
 ||itaoxiaoshuo.com^
-||item.ttkvod.com^
-||items.bingdiantao.com^
 ||itnuzleafan.com^
 ||its-dori.tumblr.com^
 ||its.fugetech.com^
 ||itv.hexun.com^
-||iutr.uozwys.top^
-||iuuff.com^
 ||ivy.pcauto.com.cn^
 ||ivy.pcbaby.com.cn^
 ||ivy.pchouse.com.cn^
-||ivy.pclady.com.cn^
 ||ivy.pconline.com.cn^
-||iwan.sogou.com^
 ||ixpub.net^
 ||iycwl.com^
-||j.6avz.com^
 ||j.baminw.cn^
-||j.biquge520.cc^
-||j.br.baidu.com^
-||j.ccnovel.com^
 ||j.chaorenjiaoshi.com^
-||j.dipowang.cn^
 ||j.fd7c.com^
-||j.hbwcl.com^
-||j.hongyangpai.com^
-||j.jimeilm.com^
 ||j.kfd3sm2c.com^
-||j.qijijs.top^
 ||j.qiqivv.com^
-||j.qiqiww.com^
-||j.s11.cn^
-||j.sc1369.com^
 ||j.sdqoi2d.com^
 ||j.wan.liebao.cn^
 ||j.xinshipu.com^
-||j.yljiaoluo.com^
-||j.ytbt.cc^
-||j.zhdap.com^
-||j1.piaobing.com^
 ||j17.shangc.net^
-||j17.xiumu.cn^
 ||j520s.gzcl999.cn^
-||j7182.hfxcsl.cn^
 ||ja.chushou.tv^
 ||ja.gamersky.com^
 ||ja1.gamersky.com^
 ||ja9377.com^
 ||jack.okkkk.com^
-||jackaow.com^
 ||jagcn.com^
 ||jav23.com^
 ||javhd.com^
 ||jb.4hw.com.cn^
-||jb.asqql.com^
 ||jb.dianshu119.com^
 ||jb.eastlady.cn^
 ||jb.ecar168.cn^
-||jb.mbaidu.top^
-||jb.mnkan.com^
-||jb.tupianzj.com^
-||jbcbuy.com^
-||jbflil.cn^
-||jbyy010.com^
-||jc.anhuilitian.net^
-||jc.xuqinqi.cn^
 ||jc1.dayfund.cn^
-||jct.maptu.cn^
-||jczzjx.com^
 ||jdb.jiudingcapital.cn^
 ||jdb.jiudingcapital.com^
 ||jddaw.com^
@@ -7387,7 +7220,6 @@
 ||xiaohuau.xyz^
 ||xiaohui2.cn^
 ||xiaomiir.yaokantv.com^
-||xiaoqiang^
 ||xiaoshuo.kp53.cn^
 ||xiaoshuo.zhandao.net^
 ||xiaoyang.mobi^
@@ -7797,7 +7629,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：3005 条
+! 📊 本区规则：2894 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -8902,136 +8734,23 @@
 ||htvixv.xyz^
 ||huaweinnd.top^
 ||huaxia.name^
-||huicpu.com^
 ||huihuiqi.com^
-||huiruwei.com^
-||huiyigou111.com^
-||hujunhao.name^
-||huoju.asia^
-||hvdath.xyz^
-||hwfoct.icu^
-||hwgzp5.com^
 ||hwivedn.icu^
-||hwnod.xyz^
-||hwwzqi.cn^
-||hxdwsfg.cn^
-||hxhohd.xyz^
-||hxinitv.icu^
-||hxwxfc.cn^
-||hxwxffc.cn^
-||hy.luassane.cn^
-||hyeqp.xyz^
-||hyidlu.com^
-||hylmxing.com^
-||hypwbv.xyz^
 ||hzhuang.wang^
-||hzrghx.xyz^
-||hzvcaadn.icu^
-||i7akpd1.xyz^
-||i7pnx0t.cn^
-||ianyshare.xyz^
-||ibqkjbw.com^
-||ibwqfpo.xyz^
-||iciclle.com^
-||idawziv.cn^
-||idc9pk.com^
-||idynbff.cn^
-||iefmvk.cn^
-||iemwbu.cn^
-||iephrenhq.com^
-||ifdvlh.cn^
-||ifewo.xyz^
-||ifsdg.xyz^
-||ignslkgs.com^
-||ignulsniy.com^
-||igscn.com^
-||ihtqqws.cn^
-||ihwdun.xyz^
-||ii.joqtfa.cn^
-||iifyeldo.top^
-||iikrmw.xyz^
-||ijfksdwe.xyz^
-||ijgbuj.xyz^
-||ijgocb.cn^
-||ijkmafsf.xyz^
-||ikjwmfeds.xyz^
-||iklda.cn^
-||iknwqdpo.xyz^
-||ilade.xyz^
-||ildopxge.com^
 ||image.yafytg.cn^
-||img.ckcgsy.cn^
-||img.ishanggao.com^
-||img2.qqwangming6.com^
-||imgcacaca.vip^
 ||imgsdy8iyf8723y97g.top^
-||imgwdyey.com^
-||imtmp.net^
-||inowe.xyz^
-||insfengdata.com^
-||intimidatepropel.com^
-||inudpbi.com^
 ||iobvmtx.xyz^
-||iojnask.com^
-||ionksfefe.xyz^
-||iosppk.com^
-||ioswhi.com^
-||ip.ws.126.net^
 ||ip1398.com^
-||ipadf.xyz^
 ||iparty.asia^
-||ipc08dt.com^
-||ipgsgtptgatf.xyz^
 ||iplm.cc^
-||ipqc5ejfe.icu^
 ||ipsoazr.icu^
-||iqede.xyz^
-||iqgessh.icu^
-||iqgoukn.cn^
-||irtefs.xyz^
-||iruacwa.xyz^
-||isancio.top^
-||isdfbvkvsc.xyz^
-||isine88.com^
-||islbaho.top^
-||iswgnn.com^
-||iszbxqps.com^
-||itienlo.top^
 ||itpest.cn^
-||iufjkdjmsm.xyz^
-||iuu3j.xyz^
-||iuuiugbjd.xyz^
-||iuwkmpol.net^
-||ivzfpwm.cn^
-||iweiweb.com^
 ||ixbua.xyz^
-||ixisivomer.com^
-||iyes.youku.com^
 ||iytrn.xyz^
-||j.zlszw.com^
-||j6zh4g0.cn^
-||j7ifivzy.icu^
 ||ja.yushuha.com^
-||jackdd.xyz^
 ||jacksonyee.club^
-||jakid.xyz^
-||jakisity.top^
-||janwzsqi.icu^
-||jaowd.xyz^
-||jashautchord.com^
-||jauql.top^
-||javascript.trafficmanager.net^
-||jayhou.top^
-||jbazhaheia.top^
-||jbhhxd.xyz^
 ||jcde.site^
-||jched3.com^
 ||jcheys.com^
-||jciske.top^
-||jciwztfj.com^
-||jcjzikj.xyz^
-||jcpecb.com^
-||jcwtml.icu^
 ||jd2ujc.cn^
 ||jd5c.top^
 ||jdh74bf.com^
@@ -9849,6 +9568,7 @@
 ||rpkcqtf.cn^
 ||rppihz.xyz^
 ||rpyor0k.xyz^
+||rqauqnr.com^
 ||rqxtbr.xyz^
 ||rrgapzw.cn^
 ||rrxddl.xyz^
@@ -10530,6 +10250,7 @@
 ||xuanyaosp.com^
 ||xudgjz.xyz^
 ||xukang09.cn^
+||xunlaot.com^
 ||xuwfmhh.icu^
 ||xwbspx.xyz^
 ||xwlyfl.xyz^
@@ -10808,7 +10529,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2076 条
+! 📊 本区规则：2064 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -11666,12 +11387,10 @@
 ||hubciddata.sandai.net^
 ||hubiazhi.com^
 ||hudiecaifu.com^
-||huifangwen.com^
 ||huitoukao.com^
 ||huixuanjiasu.com^
 ||huiyelu.com^
 ||huiyueting.com^
-||huizhoumi.com^
 ||hummingexam.com^
 ||hushenqiquan.com^
 ||hx3m5vq.com^
@@ -11685,17 +11404,13 @@
 ||i.liadm.com^
 ||i.ys7.com^
 ||ib-hl.snssdk.com^
-||ibozys.cn^
 ||id5-sync.com^
 ||idd1.com^
 ||idsync.rlcdn.com^
-||idubwz.cn^
 ||ieeod0.com^
 ||igame2steam.com^
 ||igetnaughty.com^
 ||igexin.com^
-||ihclam.cn^
-||ikunikun.xyz^
 ||ilyf4amifh.com^
 ||im58log.58.com^
 ||image2.pubmatic.com^
@@ -11706,7 +11421,6 @@
 ||img.dubyc.com^
 ||img.eqbyc.com^
 ||img.starpc.cn^
-||img.vue-js.cyou^
 ||imgcdn.store^
 ||imp.zol.com.cn^
 ||impact.com^
@@ -11722,10 +11436,8 @@
 ||inpage-push.com^
 ||insight.adsrvr.org^
 ||instv729.com^
-||ioiksw.cn^
 ||ip.tianqiapi.com^
 ||ir-na.amazon-adsystem.com^
-||itheatmoran.com^
 ||itweepinbelltor.com^
 ||itxinrou.com^
 ||ityangstudy.cn^
@@ -11734,9 +11446,6 @@
 ||ixelrsd.cn^
 ||ixjtpbj.cn^
 ||ixnrmco.com^
-||iymgmtq.com^
-||izeokt.cn^
-||j.dailiqing.net^
 ||j.guanjiabo.net^
 ||jads.co^
 ||javase.top^
@@ -12890,7 +12599,7 @@
 ! ==============================================
 ! 📋 规则来源：茯苓
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：419 条
+! 📊 本区规则：405 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -13085,23 +12794,9 @@
 ||hkw27.icu^
 ||hp6v2.iep53.vip^
 ||htcqlpsfhl4.xyz^
-||hvdswb.tnhjwrs.com^
-||hxg6.t906377.vip^
-||hzdh1114.izeokt.cn^
-||i3fei057.top^
-||i3oof030.top^
-||i4dx.dy03bw0.pro^
-||i670.cimumusic.com^
-||ikhwh4456djsjfdfa.mbhkgit.com^
-||iwuaym.icu^
-||iy3m.xm849qx.pro^
-||izicai.xyz^
 ||izq.lwaed633.vip^
-||j3.jtezxmpb.xyz^
 ||j3818xx.cc^
 ||j6u8vwfmbj-1311321840.cos-website.ap-nanjing.myqcloud.com^
-||j8mxiaom.10lk.top^
-||jb.32n.icu^
 ||jdb8391c8da5deet.ch4jmut9c.com^
 ||jf0qw.cc^
 ||jihq.mm51-tbsg1542.cc^
@@ -13315,7 +13010,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：4612 条
+! 📊 本区规则：4608 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||06hkgn0jl3.com^
@@ -15396,7 +15091,6 @@
 ||ib.adnxs-simple.com^
 ||ib.adnxs.com^
 ||ib.snssdk.com.edgekey.net^
-||iblcsjmyygfmc.website^
 ||ibreeno.com^
 ||ibrowser.feeds.heytapmobi.com^
 ||iceudpstat.xdrtc.com^
@@ -15408,7 +15102,6 @@
 ||ido.gepush.com^
 ||ido.getui.net^
 ||idx.m.hub.sandai.net^
-||ieor.2290059.xyz^
 ||if.mingxing.qq.com^
 ||iface2.dns.iqiyi.com^
 ||ifacelog.dns.iqiyi.com^
@@ -15456,7 +15149,6 @@
 ||imp.ad.xelements.cn^
 ||imp.ads.rgyun.com^
 ||imp.go.sohu.com^
-||imp.optaim.com^
 ||imp.voiceads.cn^
 ||impression-asia.chinaliftoff.io^
 ||impression-asia.liftoff.io^
@@ -15506,7 +15198,6 @@
 ||ir-sdk.dun.163.com^
 ||ir.mail.163.com^
 ||irc.qubiankeji.com^
-||irnvf.lu.sogou.com^
 ||ironsrc.com^
 ||ironsrc.mobi^
 ||irpmt.mail.163.com^
@@ -17933,7 +17624,7 @@
 ! ==============================================
 ! 📋 规则来源：mphin
 ! 🔗 原始地址：https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt
-! 📊 本区规则：86 条
+! 📊 本区规则：83 条
 ! ==============================================
 ||1377a.xyz^
 ||180zhengkkl.com^
@@ -17980,9 +17671,6 @@
 ||g6afvmg48.cc^
 ||h21n.top^
 ||hao45.click^
-||hza01.com^
-||j1u9nlr3k.cc^
-||j6xz0.com^
 ||jfm522.com^
 ||kn-wk-2.cc^
 ||kodje3d3d.cc^
@@ -18245,7 +17933,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：48 条
+! 📊 本区规则：45 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
@@ -18263,9 +17951,6 @@
 ||g.fancyapi.com^
 ||https-apple.com^
 ||huaweicdncmnet.inter.iqiyi.com^
-||iadworkbench-soak.iad.apple.com^
-||iris.iad.apple.com^
-||itjcqlp.icu^
 ||lalabaos1026.top^
 ||landing.gdtimg.com^
 ||lemon.gameley.com^
@@ -18299,7 +17984,7 @@
 ! ==============================================
 ! 📋 规则来源：DD
 ! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
-! 📊 本区规则：154 条
+! 📊 本区规则：142 条
 ! ==============================================
 ||ad-api.adn-plus.com.cn^
 ||ad-drs-ipv6.52qumao.com^
@@ -18378,18 +18063,6 @@
 ||event.dashisx.com^
 ||googleads.g.doubleclick.nes^
 ||hlryzsqo.icu^
-||iluckysf.net^
-||img.ayghbngnazh.xyz^
-||img.huanagyehgn.xyz^
-||img.juhagngj.xyz^
-||img.leiahngiuheong.xyz^
-||img.mjhsghnwg.xyz^
-||img.shznegh.xyz^
-||img.soweonglsh.xyz^
-||img.syebgng.xyz^
-||img.wqpamgngnb.xyz^
-||img.yuwhehan.xyz^
-||img.zhangilihew.xyz^
 ||jinritemai.com^
 ||line.txwlwwvvimg.com^
 ||luckysf.net^
@@ -18459,7 +18132,7 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：114 条
+! 📊 本区规则：113 条
 ! ==============================================
 ||ad.10010.com^
 ||ad.daum.net^
@@ -18516,7 +18189,6 @@
 ||hkrpg-log-upload.mihoyo.com^
 ||iadworkbench.apple.com^
 ||images.pinduoduo.com^
-||install2.kugou.com^
 ||invitemedia.com^
 ||jomodns.cn^
 ||jpushjd.m.jd.com^

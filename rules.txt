@@ -1,8 +1,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-01 13:23:57（北京时间）
-! Total count: 32846
+! Last Updated: 2027-01-01 17:55:35（北京时间）
+! Total count: 32454
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
@@ -254,7 +254,6 @@
 ||i.isnssdk.com^
 ||i16-tb.isnssdk.com^
 ||ib.snssdk.com.edgekey.net^
-||iblcsjmyygfmc.website^
 ||ichannel.isnssdk.com^
 ||ichannel.snssdk.com/check_version*
 ||ichannel.snssdk.com^
@@ -3015,7 +3014,6 @@
 ||i-monetization.finzfin.com^
 ||i1.go2yd.com^
 ||iceudpstat.xdrtc.com^
-||ieor.2290059.xyz^
 ||image.linrol.cn^
 ||image2.printstation8.com^
 ||imgpublic.ycomesc.live^
@@ -3678,7 +3676,6 @@
 ||i.qchannel03.cn^
 ||idfa2.shuzilm.cn^
 ||imgx.mediav.com^
-||imp.optaim.com^
 ||impression.appsflyer.com^
 ||in.treasuredata.com^
 ||inapps.appsflyer.com^
@@ -4140,7 +4137,6 @@
 ||wr.da.netease.com^
 ||yaolu.mh.163.com^
 ||indivi-cdn-v6.shouji.sogou.com^
-||irnvf.lu.sogou.com^
 ||m.lu.sogou.com^
 ||pb.sogou.com^
 ||shouji.sogou.com^
@@ -4953,7 +4949,6 @@
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
 ! ==============================================
-‖*.chat.bilibili.com
 ||c.fa.jd.com^
 ||im-x.jd.com^
 ||orbit.jd.com^
@@ -5607,11 +5602,9 @@
 ||httpdns.pro^
 ||hubiazhi.com^
 ||hudiecaifu.com^
-||huifangwen.com^
 ||huitoukao.com^
 ||huiyelu.com^
 ||huiyueting.com^
-||huizhoumi.com^
 ||hummingexam.com^
 ||hushenqiquan.com^
 ||hylmfeifei.com^
@@ -5619,29 +5612,22 @@
 ||hzhabei.cn^
 ||i-fk.cn^
 ||i.cidianwang.com^
-||ibozys.cn^
 ||idd1.com^
-||idubwz.cn^
 ||ieeod0.com^
 ||igame2steam.com^
 ||igetnaughty.com^
 ||igexin.com^
-||ihclam.cn^
-||ikunikun.xyz^
 ||ilyf4amifh.com^
 ||images.kxuexue.com^
 ||img.91p51.com^
 ||img.dubyc.com^
 ||img.eqbyc.com^
 ||img.starpc.cn^
-||img.vue-js.cyou^
 ||imp.zol.com.cn^
 ||in-page-push.com^
 ||inkuae.com^
 ||inpage-push.com^
-||ioiksw.cn^
 ||ip.tianqiapi.com^
-||itheatmoran.com^
 ||itweepinbelltor.com^
 ||itxinrou.com^
 ||ityangstudy.cn^
@@ -5649,7 +5635,6 @@
 ||ixelrsd.cn^
 ||ixjtpbj.cn^
 ||ixnrmco.com^
-||j.dailiqing.net^
 ||j.guanjiabo.net^
 ||jads.co^
 ||javase.top^
@@ -6802,7 +6787,6 @@
 ||baolilei.vip^
 ||kuxiseng.vip^
 ||holvxfq.com^
-||iymgmtq.com^
 ||qwcghh.kxlddy.com^
 ||yuwenxuexizazhi.com^
 ||metalnews.cn^
@@ -6897,7 +6881,6 @@
 ||zxhychina.com^
 ||leeuvl.cn^
 ||pevdwb.cn^
-||izeokt.cn^
 ||goukaize.top^
 ||dvclw.cn^
 ||bvcmsw.cn^
@@ -7160,6 +7143,8 @@
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 ! ==============================================
+||xunlaot.com^
+||rqauqnr.com^
 ||pemsrv.com^
 ||dstmsz.click^
 ||usnorbert.com^
@@ -7238,9 +7223,7 @@
 ||ugox.cn^
 ||aorlpi.cn^
 ||tagtd.cn^
-||hwwzqi.cn^
 ||blzgeuuz.icu^
-||iefmvk.cn^
 ||ggo10131lq.com^
 ||kpsabnm.xyz^
 ||dwuupq.com^
@@ -7292,7 +7275,6 @@
 ||hdwiey.com^
 ||youjiudilai.com^
 ||aoao11241iis.top^
-||javascript.trafficmanager.net^
 ||gifcdncn.trafficmanager.net^
 ||status-un.trafficmanager.net^
 ||ayads-network-centor.com^
@@ -7318,12 +7300,10 @@
 ||hauqou.top^
 ||yckamq.xyz^
 ||opkkjh.xyz^
-||ignslkgs.com^
 ||csfds000.fun^
 ||baggvon.icu^
 ||ceiqox.com^
 ||yaacdn.top^
-||jauql.top^
 ||kzaawga.icu^
 ||zcypmsp.icu^
 ||stescud.com^
@@ -7331,7 +7311,6 @@
 ||ooksq.top^
 ||molpmh.xyz|
 ||gtuavqu.icu^
-||iqgessh.icu^
 ||clkwnl.xyz^
 ||sikaq.top^
 ||xdns.asia^
@@ -7341,10 +7320,8 @@
 ||mwzbp.ccbangong.com^
 ||hahusa.top^
 ||kaishq.top^
-||hwgzp5.com^
 ||dcxdtp.com^
 ||wipbbok.com^
-||ipgsgtptgatf.xyz^
 ||fxnmjb.xyz^
 ||a1bw2cup.top^
 ||edoshbw.top^
@@ -7418,7 +7395,6 @@
 ||n3xpjc.xyz^
 ||nfl9j.com^
 ||maoskk.com^
-||inudpbi.com^
 ||djbgfit.com^
 ||motsjnv.cn^
 ||uspauline.com^
@@ -7434,7 +7410,6 @@
 ||1222dfm3l.cc^
 ||bpztsxx.com^
 ||xn--2qux23cs4e63q.com^
-||isine88.com^
 ||sdklnlsknvcks.com^
 ||gepvgv.icu^
 ||zrljzgs.xyz^
@@ -7460,7 +7435,6 @@
 ||tjappzvz.xyz^
 ||vfrdewsdg.xyz^
 ||ectyet.top^
-||iephrenhq.com^
 ||sovelswpq.com^
 ||uckgqa.xyz^
 ||zotcjeig.xyz^
@@ -7479,7 +7453,6 @@
 ||phfqumvi.xyz^
 ||pvajlmhjjq.xyz^
 ||hailfi.top^
-||ioswhi.com^
 ||wiczcu.xyz^
 ||gfbdb1.com^
 ||3i2i.com^
@@ -7499,7 +7472,6 @@
 ||asdzxc1.top^
 ||yjuhqy.xyz^
 ||ndbaxn.xyz^
-||jackdd.xyz^
 ||dzfzfv.xyz^
 ||aispyd.icu^
 ||singmwn54g.com^
@@ -7510,10 +7482,8 @@
 ||nyvgbt.xyz^
 ||bvsfv6.com^
 ||feq853.com^
-||iikrmw.xyz^
 ||faxffjo.com^
 ||fptdxkm.com^
-||ignulsniy.com^
 ||volgreal.com^
 ||2u3v4w5x6y.com^
 ||z0a1b2c3d4.com^
@@ -7527,7 +7497,6 @@
 ||viewyentreat.guru^
 ||dvnqhdmze.xyz^
 ||g13eyx.com^
-||irtefs.xyz^
 ||8mhcc.top^
 ||agossuoeach.com^
 ||xxfphsg.cn^
@@ -7536,7 +7505,6 @@
 ||98765.pw^
 ||ukjwyv.icu^
 ||wkrcbszi.xyz^
-||insfengdata.com^
 ||quzmtpxw.xyz^
 ||ah.5l59k.com^
 ||goingsranchange.com^
@@ -7548,7 +7516,6 @@
 ||byjykj.xyz^
 ||jfyb6.com^
 ||tgyxpfjws.com^
-||jcwtml.icu^
 ||procdn.asia^
 ||lb5o9.com^
 ||sdcuo.com^
@@ -8493,110 +8460,18 @@
 ||htvixv.xyz^
 ||huaweinnd.top^
 ||huaxia.name^
-||huicpu.com^
 ||huihuiqi.com^
-||huiruwei.com^
-||huiyigou111.com^
-||hujunhao.name^
-||huoju.asia^
-||hvdath.xyz^
-||hwfoct.icu^
 ||hwivedn.icu^
-||hwnod.xyz^
-||hxdwsfg.cn^
-||hxhohd.xyz^
-||hxinitv.icu^
-||hxwxfc.cn^
-||hxwxffc.cn^
-||hy.luassane.cn^
-||hyeqp.xyz^
-||hyidlu.com^
-||hylmxing.com^
-||hypwbv.xyz^
 ||hzhuang.wang^
-||hzrghx.xyz^
-||hzvcaadn.icu^
-||i7akpd1.xyz^
-||i7pnx0t.cn^
-||ianyshare.xyz^
-||ibqkjbw.com^
-||ibwqfpo.xyz^
-||iciclle.com^
-||idawziv.cn^
-||idc9pk.com^
-||idynbff.cn^
-||iemwbu.cn^
-||ifdvlh.cn^
-||ifewo.xyz^
-||ifsdg.xyz^
-||igscn.com^
-||ihtqqws.cn^
-||ihwdun.xyz^
-||ii.joqtfa.cn^
-||iifyeldo.top^
-||ijfksdwe.xyz^
-||ijgbuj.xyz^
-||ijgocb.cn^
-||ijkmafsf.xyz^
-||ikjwmfeds.xyz^
-||iklda.cn^
-||iknwqdpo.xyz^
-||ilade.xyz^
-||ildopxge.com^
 ||image.yafytg.cn^
-||img.ckcgsy.cn^
-||img.ishanggao.com^
-||img2.qqwangming6.com^
-||imgcacaca.vip^
-||imgwdyey.com^
-||inowe.xyz^
-||intimidatepropel.com^
-||iojnask.com^
-||ionksfefe.xyz^
-||iosppk.com^
-||ip.ws.126.net^
 ||ip1398.com^
-||ipadf.xyz^
-||ipc08dt.com^
 ||iplm.cc^
-||ipqc5ejfe.icu^
-||iqede.xyz^
-||iqgoukn.cn^
-||iruacwa.xyz^
-||isancio.top^
-||isdfbvkvsc.xyz^
-||islbaho.top^
-||iswgnn.com^
-||iszbxqps.com^
-||itienlo.top^
 ||itpest.cn^
-||iufjkdjmsm.xyz^
-||iuu3j.xyz^
-||iuuiugbjd.xyz^
-||iuwkmpol.net^
-||ivzfpwm.cn^
-||iweiweb.com^
 ||iytrn.xyz^
-||j.zlszw.com^
-||j6zh4g0.cn^
-||j7ifivzy.icu^
 ||ja.yushuha.com^
 ||jacksonyee.club^
-||jakid.xyz^
-||jakisity.top^
-||janwzsqi.icu^
-||jaowd.xyz^
-||jashautchord.com^
-||jayhou.top^
-||jbazhaheia.top^
-||jbhhxd.xyz^
 ||jcde.site^
-||jched3.com^
 ||jcheys.com^
-||jciske.top^
-||jciwztfj.com^
-||jcjzikj.xyz^
-||jcpecb.com^
 ||jd2ujc.cn^
 ||jd5c.top^
 ||jdh74bf.com^
@@ -10179,7 +10054,6 @@
 ||zzrjdp.xyz^
 ||zzxedr.xyz^
 ||zzxlhwyp.com^
-||ixisivomer.com^
 ||5.61.55.143^
 ||37.1.213.100^
 ||go2click.online^
@@ -10191,9 +10065,7 @@
 ||norma-external-collect.meizu.com^
 ||a.market.xiaomi.com^
 ||sealine.youku.com^
-||iyes.youku.com^
 ||ems.youku.com^
-||imtmp.net^
 ||tnc3-aliec2.zijieapi^
 ||tnc3-alisc1.zijieapi^
 ||tnc3-bjlgy.zijieapi^
@@ -10255,7 +10127,6 @@
 ||bz*.com/js/cdn.
 ||ciliyinqing.top^$third-party
 ||feijisu*.com/js/huimi-
-://gg.*/*.js$third-party
 ||5dscw.com/public/
 ||baimakanshu.com/assets/public/
 ||lengmen.cc/assets/public/
@@ -10286,7 +10157,6 @@
 ||g.163.com/*&affiliate=
 ||163.com/wap/special/article_cooper_piapia/
 ||qchannel03.cn$third-party
-||templates_pc/default/scripts/chapter_bottom.js
 ||zxzj.me/slade2.js
 ||widgets.outbrain.com/outbrain.js
 ||xbiqu5.com/12345678.js
@@ -10393,7 +10263,6 @@
 ||*.org/config/v7.js
 ||jjjxsw.com/js/common.*
 /js/0x1a2b3c4d.js
-.com:30009/*t*$third-party
 ||familydoctor.com.cn/c/a/000/ggw_
 ||ininav.com/sites/default/files/js/js
 ||hhplayer.com/cdn/fb.js
@@ -10408,7 +10277,6 @@
 ||aiqu288.com/da/
 ||missav.*/pop?url=
 ||addthis.com/live/
-||xn--*.xn--fiqs8s:
 ||zhenbuka.com/gg/lunbo.js
 ||zd518.cn/template/qpg6080/baidufx/baidufx.js
 ||ykmh.com/js/aajquery.img01.js
@@ -10488,9 +10356,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||fmiphone-apple.com^
 ||https-apple.com^
 ||huaweicdncmnet.inter.iqiyi.com^
-||iadworkbench-soak.iad.apple.com^
-||iris.iad.apple.com^
-||itjcqlp.icu^
 ||lalabaos1026.top^
 ||landing.gdtimg.com^
 ||luggagetumbledapple.com^
@@ -10813,7 +10678,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 uedas.qdmm.com
 127.0.0.1 s1.cmfu.com
 127.0.0.1 ad.zhangyue.com
-127.0.0.1 img.ad.zhangyue.com
 127.0.0.1 m.ad.zhangyue.com
 127.0.0.1 saad.ms.zhangyue.net
 127.0.0.1 smad.ms.zhangyue.net
@@ -11163,7 +11027,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 gad.kugou.com
 127.0.0.1 gg.kugou.com
 127.0.0.1 install.kugou.com
-127.0.0.1 install2.kugou.com
 127.0.0.1 kgmobilestat.kugou.com
 127.0.0.1 log.stat.kugou.com
 127.0.0.1 minidcsc.kugou.com
@@ -11349,11 +11212,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 dl.g.youku.com
 127.0.0.1 dmapp.youku.com
 127.0.0.1 gamex.mobile.youku.com
-127.0.0.1 hudong.pl.youku.com
-127.0.0.1 huodong.pl.youku.com
-127.0.0.1 huodong.vip.youku.com
-127.0.0.1 hz.youku.com
-127.0.0.1 iyes.youku.com
 127.0.0.1 l.ykimg.com
 127.0.0.1 lstat.youku.com
 127.0.0.1 m.yes.youku.com
@@ -11940,8 +11798,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 c-adash.m.taobao.com
 127.0.0.1 m-adash.m.taobao.com
 127.0.0.1 ff.win.taobao.com
-127.0.0.1 intl.wapa.taobao.com
-127.0.0.1 intl.waptest.taobao.com
 127.0.0.1 w.m.taobao.com
 127.0.0.1 strip.taobaocdn.com
 127.0.0.1 adashbc.m.taobao.com
@@ -11964,10 +11820,8 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 umeng.com.gds.alibabadns.com
 127.0.0.1 janapi.jd.com
 127.0.0.1 mapi.m.jd.com
-127.0.0.1 img.360buyimg.com
 127.0.0.1 img1.360buyimg.com
 127.0.0.1 img2.360buyimg.com
-127.0.0.1 img3.360buyimg.com
 127.0.0.1 ads-union.jd.com
 127.0.0.1 ads.union.jd.com
 127.0.0.1 bdsp.x.jd.com
@@ -11985,12 +11839,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 im-x.jd.com
 127.0.0.1 img-x.jd.com
 127.0.0.1 jcm.jd.com
-127.0.0.1 jd-mail.co.uk
-127.0.0.1 jd.btmeifeng.cn
-127.0.0.1 jd.c-ptsp.com.cn
-127.0.0.1 jd.com.pesbbw.cn
-127.0.0.1 jd.jxmzyg.com
-127.0.0.1 jd.revolvermaps.com
 127.0.0.1 jd.sundxs.com
 127.0.0.1 jd.wxnmvwb.cn
 127.0.0.1 jd.zxsmxt.com
@@ -12069,7 +11917,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 datax.baidu.com
 127.0.0.1 hdj.baidu.com
 127.0.0.1 hmma.baidu.com
-127.0.0.1 imageplus.baidu.com
 127.0.0.1 inside.baidu.com
 127.0.0.1 kstj.baidu.com
 127.0.0.1 mobads-speed.baidu.com
@@ -12125,8 +11972,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 ttplayer.qianqian.com
 127.0.0.1 ad.player.baidu.com
 127.0.0.1 static.pay.baidu.com
-127.0.0.1 img.taotaosou.cn
-127.0.0.1 img01.taotaosou.cn
 127.0.0.1 gameplus-platform.cdn.bcebos.com  #未知，好像没影响，250202测试
 127.0.0.1 tieba-ares.cdn.bcebos.com
 127.0.0.1 sjh.baidu.com
@@ -12154,7 +11999,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 bar.baidu.com
 127.0.0.1 dl.client.baidu.com
 127.0.0.1 dzl.baidu.com
-127.0.0.1 j.br.baidu.com
 127.0.0.1 toolbar.baidu.com
 127.0.0.1 cleaner.baidu.com
 127.0.0.1 dl-vip.pcfaster.baidu.co.th
@@ -12214,7 +12058,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 analytics.ws.126.net
 127.0.0.1 android.push.126.net
 127.0.0.1 img1.126.net
-127.0.0.1 img2.126.net
 127.0.0.1 m.analytics.126.net
 127.0.0.1 mimg.126.net
 127.0.0.1 news.push.126.net
@@ -12308,14 +12151,10 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 e.changyan.sohu.com
 127.0.0.1 dspcm.brand.sogou.com
 127.0.0.1 ht.www.sogou.com
-127.0.0.1 img.wan.sogou.com
-127.0.0.1 inte.sogou.com
-127.0.0.1 irnvf.lu.sogou.com
 127.0.0.1 m.lu.sogou.com
 127.0.0.1 p.inte.sogou.com
 127.0.0.1 p.lu.sogou.com
 127.0.0.1 pb.sogou.com
-127.0.0.1 imp.optaim.com
 127.0.0.1 ad.mail.sohu.com
 127.0.0.1 adsence.sogou.com
 127.0.0.1 odin.sohu.com  #文章网页的广告和推荐阅读
@@ -12921,7 +12760,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 b2-data.ads.heytapmobi.com
 127.0.0.1 stg-data.ads.heytapmobi.com  #安装界面广告
 127.0.0.1 sms.ads.heytapmobi.com  #短信和拨号广告
-127.0.0.1 icosa.coloros.com  #据说是Realme应用增强服务_安装软件后上传包名
 127.0.0.1 ibrowser.feeds.heytapmobi.com  #天气_精彩推荐
 127.0.0.1 adlog.vivo.com.cn
 127.0.0.1 adreq.vivo.com.cn
@@ -13642,7 +13480,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 api.inmobi.cn
 127.0.0.1 sdkm.w.inmobi.cn
 127.0.0.1 et.w.inmobi.cn
-127.0.0.1 i.w.inmobi.cn
 127.0.0.1 au.w.inmobi.cn
 127.0.0.1 config.inmobi.cn
 127.0.0.1 www.inmobi.cn
@@ -13836,7 +13673,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 cm-10-36.igexin.com
 127.0.0.1 cm-10-69.igexin.com
 127.0.0.1 c.nz.gt.igexin.com
-127.0.0.1 inc2.igexin.com
 127.0.0.1 open.inc2.igexin.com
 127.0.0.1 sdk.open.inc2.igexin.com
 127.0.0.1 getui.igexin.com
@@ -13952,9 +13788,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 b-gtc.getui.com
 127.0.0.1 c-gtc.getui.com
 127.0.0.1 gtvpn.getui.com
-127.0.0.1 hzgt2.getui.com
 127.0.0.1 imap.getui.com
-127.0.0.1 iop.getui.com
 127.0.0.1 job.getui.com
 127.0.0.1 jnat.getui.com
 127.0.0.1 k-gtc.getui.com
@@ -14049,7 +13883,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 img.jiguang.cn
 127.0.0.1 ir.jiguang.cn
 127.0.0.1 janalytics.jiguang.cn
-127.0.0.1 jchat.im.jiguang.cn
 127.0.0.1 jg-cms.jiguang.cn
 127.0.0.1 jverification.jiguang.cn
 127.0.0.1 kepler-pick.jiguang.cn
@@ -14198,12 +14031,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 growth.umeng.com
 127.0.0.1 hcrlm2.wsq.umeng.com
 127.0.0.1 i.umeng.com
-127.0.0.1 imgdspcdn.umeng.com
-127.0.0.1 index.umeng.com
 127.0.0.1 info.umeng.com
-127.0.0.1 ishansong.comalog.umeng.com
-127.0.0.1 intl.mtp.umeng.com
-127.0.0.1 ipv6.umeng.com
 127.0.0.1 laog.umeng.com
 127.0.0.1 log.umeng.com
 127.0.0.1 logs.umeng.com
@@ -14284,7 +14112,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 ga.xdrig.com
 127.0.0.1 gv.xdrig.com
 127.0.0.1 gv1.xdrig.com
-127.0.0.1 idauth.xdrig.com
 127.0.0.1 me.xdrig.com
 127.0.0.1 pg.xdrig.com
 127.0.0.1 push.xdrig.com
@@ -14444,7 +14271,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 f1.webshare.mob.com
 127.0.0.1 f2.mob.com
 127.0.0.1 gm.mob.com
-127.0.0.1 i.gm.mob.com
 127.0.0.1 id.aaa.mob.com
 127.0.0.1 identify.verify.mob.com
 127.0.0.1 init.sms.mob.com
@@ -14507,7 +14333,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 data.voiceads.cn
 127.0.0.1 douyu.grey.voiceads.cn
 127.0.0.1 federatedlearning.voiceads.cn
-127.0.0.1 idp.voiceads.cn
 127.0.0.1 ils.voiceads.cn
 127.0.0.1 imp.voiceads.cn
 127.0.0.1 llmchat.voiceads.cn
@@ -14540,7 +14365,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 cpc-cdn.aiclk.com
 127.0.0.1 dmp-api.aiclk.com
 127.0.0.1 game-motivatead.aiclk.com
-127.0.0.1 inner-million-api.aiclk.com
 127.0.0.1 jupyter.aiclk.com
 127.0.0.1 logrcv.aiclk.com
 127.0.0.1 million-api.aiclk.com
@@ -14637,9 +14461,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 hunantv.m.cn.miaozhen.com
 127.0.0.1 hunantv-mipdx.cn.miaozhen.com
 127.0.0.1 iqiyi.m.cn.miaozhen.com
-127.0.0.1 iqiyi-cm.cn.miaozhen.com
 127.0.0.1 iqiyi-mipdx.cn.miaozhen.com
-127.0.0.1 isov-qa.cn.miaozhen.com
 127.0.0.1 js.miaozhen.com
 127.0.0.1 konka-mipdx.cn.miaozhen.com
 127.0.0.1 letv.ipdx.cn.miaozhen.com
@@ -14746,8 +14568,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 127.0.0.1 bitauto.irs01.com
 127.0.0.1 bottle.irs01.com
 127.0.0.1 easou.irs01.com
-127.0.0.1 iqiyi.irs01.com
-127.0.0.1 iqiyi-mob-1.irs01.com
 127.0.0.1 irs01.com
 127.0.0.1 letv.irs01.com
 127.0.0.1 m.irs01.com
@@ -15712,16 +15532,10 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||xc.zhongguohao123.com^$important
 ||p*.bdxiguaimg.com^$important
 ||jtu24k.aoqinglv.cn^$important
-||i.laifupal.com^$important
 ||img.44444444444.xyz^$important
-||img.031i12oe.xyz^$important
-||img.55555555555.online^$important
-||img.031i12oe.shop^$important
-||img.3333333333333.xyz^$important
 ||ww7814.win^$important
 ||hnr.scjpqut.cn^$important
 ||hnr.wsacjdg.cn^$important
-||hvr.tjkfcnn.cn^$important
 ||cdsxaz02.xyz^$important
 ||kmr.mjnbrt.xyz^$important
 ||kmmber.jmnwafa.xyz^$important
@@ -15730,7 +15544,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ! 📋 规则来源：SMhosts
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/SMhosts.txt
 ! ==============================================
-﻿
 127.0.0.1 appdownload.xianyu.alibaba-inc.com  #闲鱼更新？
 127.0.0.1 res.openinstall.com
 127.0.0.1 s3-hnapuhdd-cdn.didistatic.com  #滴滴开屏2，节日
@@ -16124,23 +15937,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||hkw27.icu^
 ||hp6v2.iep53.vip^
 ||htcqlpsfhl4.xyz^
-||hvdswb.tnhjwrs.com^
-||hxg6.t906377.vip^
-||hzdh1114.izeokt.cn^
-||i3fei057.top^
-||i3oof030.top^
-||i4dx.dy03bw0.pro^
-||i670.cimumusic.com^
-||ikhwh4456djsjfdfa.mbhkgit.com^
-||iwuaym.icu^
-||iy3m.xm849qx.pro^
-||izicai.xyz^
 ||izq.lwaed633.vip^
-||j3.jtezxmpb.xyz^
 ||j3818xx.cc^
 ||j6u8vwfmbj-1311321840.cos-website.ap-nanjing.myqcloud.com^
-||j8mxiaom.10lk.top^
-||jb.32n.icu^
 ||jdb8391c8da5deet.ch4jmut9c.com^
 ||jf0qw.cc^
 ||jihq.mm51-tbsg1542.cc^
@@ -18212,7 +18011,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||awemeughun.com^
 ||awemeugsoul.com^
 ||luckysf.net^
-||iluckysf.net^
 ||hlryzsqo.icu^
 ||scenery.hk^
 ||xiedao.hk^
@@ -18261,17 +18059,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||union.w.inmobi.cn^
 ||adskp.org^
 ||bjm.1vkx.cn^
-||img.juhagngj.xyz^
-||img.ayghbngnazh.xyz^
-||img.leiahngiuheong.xyz^
-||img.soweonglsh.xyz^
-||img.yuwhehan.xyz^
-||img.syebgng.xyz^
-||img.mjhsghnwg.xyz^
-||img.wqpamgngnb.xyz^
-||img.huanagyehgn.xyz^
-||img.shznegh.xyz^
-||img.zhangilihew.xyz^
 ||yh.yanghetp.vip^
 ||tu.mt20230625tu.com^
 ||line.txwlwwvvimg.com^
@@ -18411,7 +18198,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||expendablekmr.kugou.com^
 ||expendablekmrcdn.kugou.com^
 ||expendablekmrcdnretry.kugou.com^
-||install2.kugou.com^
 ||kgmobilestatbak.kugou.com^
 ||kmr.service.kugou.com^
 ||kmrcdn.service.kugou.com^
@@ -18490,7 +18276,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ! 📋 规则来源：测试hosts
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/adhosts.txt
 ! ==============================================
-1![个人收集 2.0]
 43.206.62.10 ck.jp.ap.valuecommerce.com
 23.192.47.137 www.rakuten.co.jp
 133.237.176.198 hb.afl.rakuten.co.jp
@@ -20666,7 +20451,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 0.0.0.0 img.xgo.com.cn
 0.0.0.0 img1.sj.qq.com
 0.0.0.0 img62.ddimg.cn
-0.0.0.0 imgdspcdn.umeng.com
 0.0.0.0 imgx.mediav.com
 0.0.0.0 imp-cdp.yoyi.com.cn
 0.0.0.0 imp-toutiao-data.37.com.cn
@@ -24925,10 +24709,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||gimg.baidu.com^
 ||guanjia.baidu.com^
 ||hc.baidu.com^
-||iebar.baidu.com^
-||ikcode.baidu.com^
-||j.br.baidu.com^
-||jb.mbaidu.top^
 ||js.mbaidu.top^
 ||m.baidu.com.yiqisee.cn^
 ||m.baidu.com.zhiduo.org^
@@ -25052,8 +24832,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cdn.soulapp.cn^
 ||epro.sogou.com^
 ||golden1.sogou.com^
-||inte.sogou.com^
-||inte.sogoucdn.com^
 ||lu.sogoucdn.com^
 ||theta.sogoucdn.com^
 ||uranus.sogou.com^
@@ -25148,10 +24926,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||dl.g.youku.com^
 ||dmapp.youku.com^
 ||gamex.mobile.youku.com^
-||hudong.pl.youku.com^
-||huodong.pl.youku.com^
-||huodong.vip.youku.com^
-||hz.youku.com^
 ||lstat.youku.com^
 ||m.yes.youku.com^
 ||mobilemsg.youku.com^
@@ -25185,7 +24959,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||vdapprecv.app.cntvwb.cn^
 ||ttayy.cn^
 ||-normal-lq.zijieapi.com^
-||xiaoqiang^
 ||mg.5pk^
 ||msga.71.am^
 ||qosp.msg.71.am^
@@ -25199,7 +24972,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||c03.optimix.asia^
 ||s03.optimix.asia^
 ||snap.snapmobile.asia^
-||ibanners.empoweredcomms.com.au^
 ||storewidget.pcauthority.com.au^
 ||widgets.realestate.com.au^
 ||ad.sensismediasmart.com.au^
@@ -25286,7 +25058,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||dp.559.cc^
 ||su.8881919.cc^
 ||g.ad8.cc^
-||j.biquge520.cc^
 ||m.biquge5200.cc^
 ||kiss.blockplus.cc^
 ||a.clipconverter.cc^
@@ -25309,11 +25080,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||sdkpay.uu.cc^
 ||ledou.dl.uu.cc^
 ||in1.feed.uu.cc^
-||in1.secure.uu.cc^
 ||game.subway.uu.cc^
 ||ad.wretch.cc^
 ||ai.xinju.cc^
-||j.ytbt.cc^
 ||c.zgnm.cc^
 ||20150930.cf^
 ||2016bobo.cf^
@@ -25440,16 +25209,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||hivecn.cn^
 ||hr41.cn^
 ||huaxinxunye.cn^
-||hxstfxx.cn^
-||ibafnw.cn^
 ||icast.cn^
 ||iconworkshop.cn^
 ||identified.cn^
-||immob.cn^
 ||inmobicdn.cn^
 ||instreet.cn^
 ||intely.cn^
-||jbflil.cn^
 ||jdlcg.cn^
 ||jnyngg.cn^
 ||juzi.cn^
@@ -25668,7 +25433,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||kn.aishake.cn^
 ||m.assigned.cn^
 ||drvmy.ats68.cn^
-||images.avsmt.cn^
 ||ms.awqsaged.cn^
 ||a1.azg168.cn^
 ||bhjac.azvub.cn^
@@ -25789,7 +25553,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ivy.pcauto.com.cn^
 ||ivy.pcbaby.com.cn^
 ||ivy.pchouse.com.cn^
-||ivy.pclady.com.cn^
 ||ad-analysis.pconline.com.cn^
 ||count5.pconline.com.cn^
 ||count6.pconline.com.cn^
@@ -25821,7 +25584,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||motu.p4p.sina.com.cn^
 ||count.video.sina.com.cn^
 ||js.szande.com.cn^
-||img.toppr.com.cn^
 ||1.tuxi.com.cn^
 ||2.tuxi.com.cn^
 ||ca.w8.com.cn^
@@ -25878,13 +25640,11 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||union.dbba.cn^
 ||5yrra.deshuangwang.cn^
 ||photo.dhford.cn^
-||j.dipowang.cn^
 ||js.dkqapp.cn^
 ||adx.dlads.cn^
 ||s.doyo.cn^
 ||sv719.dreamdays.cn^
 ||api.dreamfull.cn^
-||i.dreamfull.cn^
 ||kn.dyscsm.cn^
 ||abc.eastlady.cn^
 ||jb.eastlady.cn^
@@ -25930,7 +25690,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||code.hajuwang.cn^
 ||mo.haloapps.cn^
 ||rc.haodongkeji.cn^
-||j7182.hfxcsl.cn^
 ||js2254.hfxcsl.cn^
 ||seen.hgo7r.cn^
 ||ts.hivecn.cn^
@@ -25971,13 +25730,11 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||dm.jsyst.cn^
 ||wuliao.juqingba.cn^
 ||c.wechat.jx.cn^
-||i.jyhwt.cn^
 ||m.jyhwt.cn^
 ||ms.jyhwt.cn^
 ||kn.jzhrty.cn^
 ||cdn.app.kachapt.cn^
 ||cdn.img.kachapt.cn^
-||img.kanuxian.cn^
 ||c.kbf365.cn^
 ||c1.keyrun.cn^
 ||s.khgj.cn^
@@ -25993,7 +25750,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cms.an.m.liebao.cn^
 ||j.wan.liebao.cn^
 ||js.lieqitianxia.cn^
-||ini.litingxin.cn^
 ||cdn.app.liuxingyul.cn^
 ||cdn.img.liuxingyul.cn^
 ||a1.lmaq.cn^
@@ -26007,7 +25763,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||mlog.m1905.cn^
 ||xc.macd.cn^
 ||s.maipubao.cn^
-||jct.maptu.cn^
 ||hda.maxli.cn^
 ||hdb.maxli.cn^
 ||mad.m.maxthon.cn^
@@ -26072,7 +25827,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cdhoc.piyaji.cn^
 ||api2.play.cn^
 ||open.play.cn^
-||hwt.player888.cn^
 ||a-m-s.poco.cn^
 ||pop.code.poyang.cn^
 ||m.prazpf.cn^
@@ -26112,7 +25866,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||c.rscxwmj.cn^
 ||m.rwganw.cn^
 ||s.ryre.cn^
-||j.s11.cn^
 ||404.safedog.cn^
 ||ed.sczhilong.cn^
 ||imgxxx.shunxincar.cn^
@@ -26168,14 +25921,11 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||hhqda.pop.t5yx.cn^
 ||g1.tagtic.cn^
 ||un1.takefoto.cn^
-||img.taotaosou.cn^
-||img01.taotaosou.cn^
 ||qq.tapiche.cn^
 ||c.tctyb.cn^
 ||vista.tgbusdata.cn^
 ||ad.thepaper.cn^
 ||admonitor.thepaper.cn^
-||imgad.thepaper.cn^
 ||imgadpai.thepaper.cn^
 ||s.trafficjam.cn^
 ||safe.tsgpay.cn^
@@ -26183,7 +25933,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||yun.tuia.cn^
 ||libs.tvmao.cn^
 ||slib.tvmao.cn^
-||images.tyyjzs.cn^
 ||js.ubaike.cn^
 ||img.uyangyong.cn^
 ||e.v02u9.cn^
@@ -26203,7 +25952,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||app.waps.cn^
 ||app.wapx.cn^
 ||appcdn.wapx.cn^
-||imgcdn.wapx.cn^
 ||push.wapx.cn^
 ||wapscdn.wapx.cn^
 ||acsystem.wasu.cn^
@@ -26235,27 +25983,22 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||pcfg.wps.cn^
 ||img1.pcfg.cache.wps.cn^
 ||crashes.mo.wps.cn^
-||img.auction-ads.wpscdn.cn^
 ||mo.res.wpscdn.cn^
 ||s.wxktv.cn^
 ||m9.xcdf.cn^
 ||s.xcfe.cn^
-||iads.xinmin.cn^
 ||total.xinmin.cn^
 ||www2.xinmin.cn^
 ||jiaoben.xinshipu.cn^
 ||b17.xiumu.cn^
-||j17.xiumu.cn^
 ||miniye.xjts.cn^
 ||jebe.xnimg.cn^
 ||photo.xunhuaji.cn^
-||jc.xuqinqi.cn^
 ||ad.xxguan.cn^
 ||edesf.xyzxmark.cn^
 ||w.yamaidei.cn^
 ||adsmart.yicha.cn^
 ||tuiguang.yicha.cn^
-||img.yingshidiguo.cn^
 ||w.yinyuehu.cn^
 ||w3.yinyuehu.cn^
 ||11g.yiqig.cn^
@@ -26266,7 +26009,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||kn.ynmhg.cn^
 ||publish.ad.youth.cn^
 ||s.yunpifu.cn^
-||img.yuyue007.cn^
 ||yktj.yzz.cn^
 ||xue.zbyw.cn^
 ||m.zenffs.cn^
@@ -26286,7 +26028,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||geili.co^
 ||qq2.co^
 ||zoomanalytics.co^
-||ib.adnxs.co^
 ||cdn.adsk2.co^
 ||eee.eh39.co^
 ||green.erne.co^
@@ -27096,45 +26837,28 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||huayi65.com^
 ||hubojd.com^
 ||huishenghuiying.com^
-||humanding.com^
-||hunpingou.com^
 ||hw6.com^
-||hxadt.com^
 ||hxspc.com^
 ||hxyifu.com^
 ||hxyx360.com^
 ||hyfyuan.com^
 ||hyperpromote.com^
-||hys4.com^
-||hystq.com^
 ||hytgj.com^
 ||hyunke.com^
 ||hyz86.com^
-||hzaibi.com^
-||hzhyhm.com^
 ||hzxfmc.com^
 ||hzyuw.com^
-||i3818.com^
-||i92xue.com^
-||icdxc.com^
 ||ichaosheng.com^
 ||id528.com^
 ||idasai.com^
 ||idcot.com^
 ||idcqi.com^
-||idianfang.com^
 ||ie8eamus.com^
-||if1512.com^
-||ihualun.com^
-||ihuanmei.com^
 ||iiad.com^
 ||iiewl.com^
 ||il8r.com^
-||images9999.com^
 ||imageter.com^
-||imeijiajia.com^
 ||img18.com^
-||imneinei.com^
 ||imrworldwide.com^
 ||inad.com^
 ||inccnd.com^
@@ -27149,22 +26873,15 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ipinyou.com^
 ||iroby.com^
 ||irs09.com^
-||ishop789.com^
-||ishowbg.com^
 ||iskyworker.com^
 ||istreamsche.com^
 ||itaoxiaoshuo.com^
 ||itnuzleafan.com^
-||iuuff.com^
 ||iycwl.com^
 ||ja9377.com^
-||jackaow.com^
 ||jagcn.com^
 ||jav23.com^
 ||javhd.com^
-||jbcbuy.com^
-||jbyy010.com^
-||jczzjx.com^
 ||jddaw.com^
 ||jdkic.com^
 ||jdlhg.com^
@@ -28221,7 +27938,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||mhdufile.1391.com^
 ||mhjk.1391.com^
 ||sqtpks3.1391.com^
-||image.139y.com^
 ||js.139y.com^
 ||diaopic.14bobo.com^
 ||pic.14bobo.com^
@@ -28313,7 +28029,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||jwz.3conline.com^
 ||banner.3ddownloads.com^
 ||ps.3fenge.com^
-||indieclick.3janecdn.com^
 ||code.3shangyou.com^
 ||img.3sjt.com^
 ||vj0.42422277.com^
@@ -28363,12 +28078,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||pic2016.5442.com^
 ||m.551144.com^
 ||wwww.551144.com^
-||im1.56zzw.com^
-||img2.578965.com^
 ||js.578965.com^
 ||news.58.com^
 ||zzpush.58.com^
-||ico.58pic.com^
 ||jumpe.58xmgys.com^
 ||jumpm.58xmgys.com^
 ||pic1.59wd.com^
@@ -28388,7 +28100,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||c1.668559.com^
 ||moons.66bhy.com^
 ||m5.apk.67mo.com^
-||j.6avz.com^
 ||am.6park.com^
 ||iii.6park.com^
 ||sclick.6rooms.com^
@@ -28428,8 +28139,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||p.99mssj.com^
 ||jscdn.99pps.com^
 ||x.9dagui.com^
-||image.9duw.com^
-||img.9duw.com^
 ||cpro.9xu.com^
 ||dl.9xu.com^
 ||game.9xzj.com^
@@ -28455,7 +28164,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||dsp.adfarm1.adition.com^
 ||e.admin60.com^
 ||ds-pc.admsger.com^
-||img.adnyg.com^
 ||3dns-2.adobe.com^
 ||3dns-3.adobe.com^
 ||activate.adobe.com^
@@ -28568,10 +28276,8 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||m.aqiudaohang.com^
 ||kn.archrug.com^
 ||a.armystar.com^
-||imp.asahi.com^
 ||licenses.ashampoo.com^
 ||apnmedia.ask.com^
-||jb.asqql.com^
 ||ac.atpanel.com^
 ||t.atpanel.com^
 ||ar.atwola.com^
@@ -28631,7 +28337,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||breeze.olclient.baofeng.com^
 ||coop.pop.baofeng.com^
 ||androidlog.shouji.baofeng.com^
-||iphonelog.shouji.baofeng.com^
 ||dailylog.storm.baofeng.com^
 ||logger.treexml.baofeng.com^
 ||a.baomihua.com^
@@ -28660,7 +28365,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||a.beilamusi.com^
 ||coro.benbaisteel.com^
 ||dfc1.benbaisteel.com^
-||hyfh.benbaisteel.com^
 ||cd.bendibao.com^
 ||e.bentengcn.com^
 ||m.bentengcn.com^
@@ -28675,7 +28379,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||match.adsby.bidtheatre.com^
 ||x.bikaer.com^
 ||updates-s3.binaryage.com^
-||items.bingdiantao.com^
 ||ai.bioon.com^
 ||f1c.i.biquge5200.com^
 ||ow.biqugego.com^
@@ -28741,7 +28444,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||e.cbeif.com^
 ||m.cbeif.com^
 ||czf.cchfjz.com^
-||j.ccnovel.com^
 ||e.ccunf.com^
 ||m.ccunf.com^
 ||e.cdfzcz.com^
@@ -28895,7 +28597,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||widget.crowdignite.com^
 ||gg.cs090.com^
 ||zheng.cs12d.com^
-||img2.cs153.com^
 ||afp.csbew.com^
 ||afptrack.csbew.com^
 ||s.csbew.com^
@@ -28916,12 +28617,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||whu.cwpush.com^
 ||xpe.cxaerp.com^
 ||news.cxxtv.com^
-||img.cxxyft.com^
 ||activation.cyberlink.com^
 ||cap.cyberlink.com^
 ||c.cyhx98.com^
-||imgc.cymzc.com^
-||imgp.cymzc.com^
 ||c.cyto-biotherapy.com^
 ||t.cyuew.com^
 ||cyad1.cyworld.com^
@@ -29069,7 +28767,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||1224.dxsbb.com^
 ||linyao.dxsdb.com^
 ||ab.dydab.com^
-||img.dydab.com^
 ||e.dzairen.com^
 ||avpa.dzone.com^
 ||de.dzribao.com^
@@ -29257,7 +28954,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||a.fwsir.com^
 ||ams.fx678.com^
 ||m.fxbga.com^
-||img3.fy1g.com^
 ||zyf.fzdfwy.com^
 ||zxr.fzxrjx.com^
 ||e.fzyda.com^
@@ -29370,9 +29066,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||xx.m.gxwztv.com^
 ||yfcode.m.gxwztv.com^
 ||yfxpcode.m.gxwztv.com^
-||in.gyeet.com^
 ||xxp.gytygc.com^
-||img.gz9d.com^
 ||share.gzdsw.com^
 ||ethod.gzgmjcx.com^
 ||zae.gzzena.com^
@@ -29399,7 +29093,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||serrano.hardwareheaven.com^
 ||showing.hardwareheaven.com^
 ||qeoa.hawbfa.com^
-||j.hbwcl.com^
 ||bdlm1.hc360.com^
 ||miui.hdfdm.com^
 ||tf.hdfdm.com^
@@ -29417,7 +29110,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||hxsame.hexun.com^
 ||itv.hexun.com^
 ||utrack.hexun.com^
-||hxjs.tool.hexun.com^
 ||m.heygugu.com^
 ||med.heyzap.com^
 ||x.heyzap.com^
@@ -29463,7 +29155,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ad.holaq.com^
 ||pay.holaq.com^
 ||f.hongm.com^
-||j.hongyangpai.com^
 ||ad.hot-mob.com^
 ||code.hot-mob.com^
 ||m.hot-mob.com^
@@ -29509,7 +29200,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ssh.hxlif.com^
 ||11.hydcd.com^
 ||dsadas.hydp188.com^
-||img.hylmxing.com^
 ||cdn.hyperpromote.com^
 ||cdnas.hyperpromote.com^
 ||cdnis.hyperpromote.com^
@@ -29543,11 +29233,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||weld.iefsf.com^
 ||stadig0.ifeng.com^
 ||exp.3g.ifeng.com^
-||ifengad.3g.ifeng.com^
 ||dmpclick.deliver.ifeng.com^
 ||dol.deliver.ifeng.com^
 ||dolphin.deliver.ifeng.com^
-||ids.deliver.ifeng.com^
 ||ids1.deliver.ifeng.com^
 ||iis3g.deliver.ifeng.com^
 ||api.iapps.ifeng.com^
@@ -29577,7 +29265,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||a4.ikafan.com^
 ||wxwm1.ikuailian.com^
 ||wxwm2.ikuailian.com^
-||img.il8r.com^
 ||ad.iloveinterracial.com^
 ||pic183025.images9999.com^
 ||pic494036.images9999.com^
@@ -29635,7 +29322,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||s.iroby.com^
 ||a.irs01.com^
 ||h.irs01.com^
-||iqiyi.irs01.com^
 ||letv.irs01.com^
 ||pcauto.irs01.com^
 ||sohu.irs01.com^
@@ -29712,7 +29398,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||txtad.jijiplayer.com^
 ||s.jimdo.com^
 ||u.jimdo.com^
-||j.jimeilm.com^
 ||m.jinchaoyu.com^
 ||vip.jindu179.com^
 ||e.jioeg.com^
@@ -29725,7 +29410,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||img2.jiuzhilan.com^
 ||jmonitor.jiuzhilan.com^
 ||lp.jiuzhilan.com^
-||img.jizzads.com^
 ||rh.code.jjyx.com^
 ||tv.code.jjyx.com^
 ||e.jkert.com^
@@ -29779,7 +29463,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||e.jwiyr.com^
 ||m.jwiyr.com^
 ||jxad.jx163.com^
-||in.jxhcyc.com^
 ||xjq.jxmqkj.com^
 ||e.jxxiangchu.com^
 ||dm.jy135.com^
@@ -29824,7 +29507,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||p.kf3msfm.com^
 ||j.kfd3sm2c.com^
 ||jsnywl.kfi8.com^
-||img.khlxw.com^
 ||e.khuoy.com^
 ||m.khuoy.com^
 ||counter.kingsoft.com^
@@ -29835,9 +29517,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||m.kjhfy.com^
 ||p.kjwx8.com^
 ||ssp.kjwx8.com^
-||img1.km.com^
-||img2.km.com^
-||img3.km.com^
 ||count.knowsky.com^
 ||cadvv.koreaherald.com^
 ||a.koudai.com^
@@ -29871,7 +29550,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||s1.kutongji.com^
 ||mad.kuuad.com^
 ||shke.kuuad.com^
-||img.kuwanpx.com^
 ||hl.kuzu.com^
 ||wsoe.kwiago.com^
 ||e.kwjkd.com^
@@ -29932,7 +29610,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||c1.lianwangtech.com^
 ||c1wx.lianwangtech.com^
 ||cwx.lianwangtech.com^
-||img.libdd.com^
 ||ssh.lifu11.com^
 ||d.ligatus.com^
 ||x.ligatus.com^
@@ -29978,7 +29655,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||oascentral.lycos.com^
 ||ratings.lycos.com^
 ||client.sidesearch.lycos.com^
-||install.sidesearch.lycos.com^
 ||guestworld.tripod.lycos.com^
 ||titan.guestworld.tripod.lycos.com^
 ||tjf.lyhuayun.com^
@@ -30001,9 +29677,7 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||appsrv1.madserving.com^
 ||appsrv4.madserving.com^
 ||clk.madserving.com^
-||imp.madserving.com^
 ||clk.pdb.madserving.com^
-||imp.pdb.madserving.com^
 ||brcache.madthumbs.com^
 ||delivery.maihehd.com^
 ||mass.mall044.com^
@@ -30015,7 +29689,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ag-gb.marketgid.com^
 ||cdn.marketgid.com^
 ||counter.marketgid.com^
-||imgg.marketgid.com^
 ||jsc.marketgid.com^
 ||wsp.marketgid.com^
 ||asia.marketo.com^
@@ -30056,7 +29729,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||js6882.mengchengbao.com^
 ||js7405.mengchengbao.com^
 ||zs0613.mengchengbao.com^
-||in.mengpr.com^
 ||ad.mesomorphosis.com^
 ||c.metrigo.com^
 ||rtb.metrigo.com^
@@ -30074,7 +29746,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ab.goodsblock.mgid.com^
 ||m.mgogo.com^
 ||m1.mgogo.com^
-||in.mgwcn.com^
 ||rc.mgwcn.com^
 ||s.mgwcn.com^
 ||staging.admin.e.mi.com^
@@ -30095,7 +29766,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||e.miiuv.com^
 ||m.miiuv.com^
 ||cdn.millennialmedia.com^
-||images.millennialmedia.com^
 ||cdn.mingmingtehui.com^
 ||s1.mingmingtehui.com^
 ||s2.mingmingtehui.com^
@@ -30106,7 +29776,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||r.browser.miui.com^
 ||security.browser.miui.com^
 ||calopenupdate.comm.miui.com^
-||info.sec.miui.com^
 ||proxy.sec.miui.com^
 ||adinfo.ra1.xlmc.sec.miui.com^
 ||api.ra2.xlmc.sec.miui.com^
@@ -30122,7 +29791,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||add.mmyuer.com^
 ||fpb.mn586.com^
 ||fpbjiansuo.mn586.com^
-||jb.mnkan.com^
 ||js.mnkan.com^
 ||ad.mnt123.com^
 ||geo.moatads.com^
@@ -30362,14 +30030,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||init.phpwind.com^
 ||nt.phpwind.com^
 ||s.phpwind.com^
-||j1.piaobing.com^
 ||pic.pic-img.com^
 ||e.picbr.com^
 ||m.picbr.com^
 ||creatives.pichunter.com^
 ||m.pieaa.com^
 ||f1.pig66.com^
-||iia1.pikacn.com^
 ||events.pingan.com^
 ||vip.pinghuhome.com^
 ||api.pingstart.com^
@@ -30421,14 +30087,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||wqqsa.puzihua.com^
 ||e.pwjhg.com^
 ||m.pwjhg.com^
-||ip2.pxene.com^
 ||pic.pxstda.com^
 ||dip.pyangzi.com^
 ||js.pyangzi.com^
 ||e.pyerc.com^
 ||m.pyerc.com^
 ||m.qcw.com^
-||img.qdscgj.com^
 ||img2.qekun.com^
 ||kn.qhdfxkj.com^
 ||guess.h.qhimg.com^
@@ -30451,7 +30115,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||a.qinghua5.com^
 ||22.qingsongbar.com^
 ||j.qiqivv.com^
-||j.qiqiww.com^
 ||s1.qiqutt.com^
 ||t.qiuqiuqipai.com^
 ||becode.qiushibaike.com^
@@ -30480,7 +30143,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||zzy1.quyaoya.com^
 ||e.qvxyz.com^
 ||m.qvxyz.com^
-||iadc.qwapi.com^
 ||xco.qwxcs.com^
 ||xji.qwxcs.com^
 ||show.qx15.com^
@@ -30490,7 +30152,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||money.qz828.com^
 ||kn.qzdaren.com^
 ||gog9.qzdfc.com^
-||in.qzkxt.com^
 ||s.qzkxt.com^
 ||widget.raaze.com^
 ||setting.rayjump.com^
@@ -30579,7 +30240,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||m.sbinx.com^
 ||affiliatesmedia.sbobet.com^
 ||ab.sc115.com^
-||j.sc1369.com^
 ||cdn.scdng.com^
 ||b.scorecardresearch.com^
 ||udm.scorecardresearch.com^
@@ -30676,7 +30336,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||spro.so.com^
 ||mbrowser.news.so.com^
 ||tran.news.so.com^
-||i.ma.social-touch.com^
 ||img.ma.social-touch.com^
 ||n.ma.social-touch.com^
 ||geobanner.socialflirt.com^
@@ -30684,7 +30343,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||fair.sogou.com^
 ||files2.sogou.com^
 ||goto.sogou.com^
-||iwan.sogou.com^
 ||lu.sogou.com^
 ||p3p.sogou.com^
 ||pbd.sogou.com^
@@ -30710,7 +30368,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||vps.inte.sogou.com^
 ||rmoeu.mercury.sogou.com^
 ||sw.mobile.sogou.com^
-||image.p4p.sogou.com^
 ||pcxzo.pluto.sogou.com^
 ||qxm.pluto.sogou.com^
 ||config.push.sogou.com^
@@ -30721,7 +30378,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ktivn.uranus.sogou.com^
 ||osc.uranus.sogou.com^
 ||xtruh.uranus.sogou.com^
-||img.wan.sogou.com^
 ||ht.www.sogou.com^
 ||download.zhushou.sogou.com^
 ||galaxy.sogoucdn.com^
@@ -30732,7 +30388,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cdn.lu.sogoucdn.com^
 ||gif.lu.sogoucdn.com^
 ||png.lu.sogoucdn.com^
-||inte.theta.sogoucdn.com^
 ||dl.wan.sogoucdn.com^
 ||adnet.sohu.com^
 ||corp.sohu.com^
@@ -30849,7 +30504,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||g1.taijuba.com^
 ||jic.talkingdata.com^
 ||p.tamenshuo.com^
-||img.tan5858.com^
 ||maccms.tan5858.com^
 ||i.tansuotv.com^
 ||m.tansuotv.com^
@@ -30869,7 +30523,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ana.tatahn.com^
 ||cn.tatami-solutions.com^
 ||ad.tatatimes.com^
-||img.tcdxt.com^
 ||m.tcksbz888.com^
 ||e.tdtsd.com^
 ||banner.telefragged.com^
@@ -30924,7 +30577,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||a.tribalfusion.com^
 ||as.trklinklog.com^
 ||ve.tsdlp.com^
-||item.ttkvod.com^
 ||code.ttpaper.com^
 ||mtl.ttsqgs.com^
 ||url.tudown.com^
@@ -30937,7 +30589,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||31.media.tumblr.com^
 ||e.tuoaa.com^
 ||m.tuopp.com^
-||jb.tupianzj.com^
 ||d.turn.com^
 ||a.tuuituii2999.com^
 ||doubleclick.tv002.com^
@@ -31092,7 +30743,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cl4.webterren.com^
 ||cl5.webterren.com^
 ||gjreg.code.weddingeeos.com^
-||hxueu.code.weddingeeos.com^
 ||ndy.code.weddingeeos.com^
 ||uplze.code.weddingeeos.com^
 ||uqszvk.code.weddingeeos.com^
@@ -31137,7 +30787,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||sp.wndoor.com^
 ||e.wnxcg.com^
 ||m.wnxcg.com^
-||index.woai310.com^
 ||cbs.wondershare.com^
 ||macplatform.wondershare.com^
 ||platform.wondershare.com^
@@ -31172,7 +30821,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||sss.wzjmr.com^
 ||vj.x-ssp.com^
 ||qd.x4399.com^
-||img.xa9t.com^
 ||sou.xanbhx.com^
 ||sl.xawjwl.com^
 ||js1.xbaixing.com^
@@ -31257,7 +30905,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||partners.xpertmarket.com^
 ||e.xpjis.com^
 ||m.xpjis.com^
-||include.xs2345.com^
 ||cc.xtgreat.com^
 ||js.xtgreat.com^
 ||mon.xtgreat.com^
@@ -31302,7 +30949,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||doubleplay-conf-yql.media.yahoo.com^
 ||ws.progrss.yahoo.com^
 ||locdrop.query.yahoo.com^
-||iframe.travel.yahoo.com^
 ||m.yap.yahoo.com^
 ||pr.ybp.yahoo.com^
 ||js-apac-ss.ysm.yahoo.com^
@@ -31334,7 +30980,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||counter.yesky.com^
 ||js412.yexfes.com^
 ||js74.yexfes.com^
-||imgapp.yeyou.com^
 ||ue.yeyoucdn.com^
 ||ssh.yezijizhang.com^
 ||baby.yf898.com^
@@ -31373,7 +31018,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||d.yjbys.com^
 ||dm.yjbys.com^
 ||hd.ylddq.com^
-||j.yljiaoluo.com^
 ||bdjs.ylq.com^
 ||ad.ylunion.com^
 ||js.ylunion.com^
@@ -31391,7 +31035,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||m.yoiur.com^
 ||adcount.yoka.com^
 ||new.yokaunion.com^
-||igj5y.yongchanghengyuan.com^
 ||js1151.yongkang6.com^
 ||js1157.yongkang6.com^
 ||js3492.yongkang6.com^
@@ -31425,7 +31068,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||clkservice2.dict.youdao.com^
 ||impservice.dictapp.youdao.com^
 ||impservice-test.dictapp.youdao.com^
-||impservicetest.dictapp.youdao.com^
 ||clkservice.mail.youdao.com^
 ||clkservice.union.youdao.com^
 ||log.yex.youdao.com^
@@ -31523,8 +31165,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||adsin.zhangyoubao.com^
 ||push.zhangyue.com^
 ||sys.zhangyue.com^
-||img.ad.zhangyue.com^
-||j.zhdap.com^
 ||abc.zhiyaspa.com^
 ||gg.zhongyao1.com^
 ||new.zhqiu.com^
@@ -31557,14 +31197,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||s.zlongad.com^
 ||api.zol.com^
 ||m.zougg.com^
-||img.zsj18.com^
 ||kn.zstjy.com^
 ||lds.zui.com^
 ||api.bs.zui.com^
 ||ad.zuimeitianqi.com^
 ||e.zunss.com^
 ||m.zuopp.com^
-||img.zuowen8.com^
 ||1.zw3e.com^
 ||g.zx-jsp.com^
 ||img.zx590.com^
@@ -31722,8 +31360,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||adtrk.me^
 ||do69ifsly4.me^
 ||f56g.me^
-||hzsod71wov.me^
-||iisl7wpf.me^
 ||k1w5.me^
 ||kho3au7l4z.me^
 ||npdaqy6x1j.me^
@@ -31836,12 +31472,9 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||huimee.net^
 ||hypersnap.net^
 ||i1236.net^
-||idealads.net^
-||img80.net^
 ||inmobi.net^
 ||inmobicdn.net^
 ||innity.net^
-||irs01.net^
 ||ixpub.net^
 ||jiajv.net^
 ||jossuer.net^
@@ -31935,7 +31568,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||cc.0133hao.net^
 ||e.0531mnk.net^
 ||m.0531mnk.net^
-||img2.126.net^
 ||img3.126.net^
 ||img6.126.net^
 ||pimg1.126.net^
@@ -31987,7 +31619,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ajnad.aljazeera.net^
 ||box.anchorfree.net^
 ||rpt.anchorfree.net^
-||jc.anhuilitian.net^
 ||c.anmeilai.net^
 ||e.anmeilai.net^
 ||m.anmeilai.net^
@@ -32141,7 +31772,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||m.gameyun907.net^
 ||clk.gentags.net^
 ||cmpp.gentags.net^
-||imp.gentags.net^
 ||pagechoicemotu.gentags.net^
 ||pmptrack-autohome.gentags.net^
 ||pmptrack-letv.gentags.net^
@@ -32167,7 +31797,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||hiad.myweb.hinet.net^
 ||e.hk7799.net^
 ||m.hk7799.net^
-||i.huilixieye.net^
 ||mob.huimee.net^
 ||daima.huoche.net^
 ||col.hztags.net^
@@ -32192,7 +31821,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||dmacore.kejet.net^
 ||dmp.kejet.net^
 ||ec.kejet.net^
-||hzdmacore.kejet.net^
 ||m.kejet.net^
 ||rtb-p.kejet.net^
 ||kas.keydot.net^
@@ -32217,7 +31845,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ad.leadboltmobile.net^
 ||appnext.hs.llnwd.net^
 ||admeta.vo.llnwd.net^
-||inskin.vo.llnwd.net^
 ||backup.lumion3d.net^
 ||license.lumion3d.net^
 ||ad.mangareader.net^
@@ -32226,7 +31853,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||munchkin.marketo.net^
 ||ad.mediabong.net^
 ||jingdian230.meilika.net^
-||img.meipic.net^
 ||ma1.meishij.net^
 ||ma2.meishij.net^
 ||c.mightiger.net^
@@ -32248,14 +31874,12 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||pic.neiyicun.net^
 ||ad1.nend.net^
 ||ad2.nend.net^
-||img1.nend.net^
 ||js1.nend.net^
 ||output.nend.net^
 ||ad1.netshelter.net^
 ||util.nphoto.net^
 ||asv.nuggad.net^
 ||ag.nukefans.net^
-||ig.nukefans.net^
 ||zzcw.office-mall.net^
 ||g.ousns.net^
 ||g2.ousns.net^
@@ -32264,7 +31888,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ad1.p5w.net^
 ||col.pagechoice.net^
 ||dap.pagechoice.net^
-||images.pagechoice.net^
 ||motu.pagechoice.net^
 ||sit.pagechoice.net^
 ||1.panduoduo.net^
@@ -32429,7 +32052,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ads2.opensubtitles.org^
 ||gg86.pinggu.org^
 ||api.ppoi.org^
-||img1.pszyzxh.org^
 ||atm.punchbox.org^
 ||pic.punchbox.org^
 ||uapi.punchbox.org^
@@ -32488,7 +32110,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||mg.yadro.ru^
 ||spb.bid.run^
 ||adrotator.se^
-||ingest.sentry^
 ||coin-hive-proxy-ybydcnjgkl.now.sh^
 ||party-nngvitbizn.now.sh^
 ||ad.proxy.sh^
@@ -32502,7 +32123,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||ad.spielothek.so^
 ||kawa11.space^
 ||777.000123456789.space^
-||inoprosport.su^
 ||adtarget.tech^
 ||we.tm^
 ||a.kickass.to^
@@ -32528,11 +32148,8 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||powergg.top^
 ||regulationprivilegescan.top^
 ||sangxi.top^
-||ioc.mmakd.top^
-||j.qijijs.top^
 ||p.qijijs.top^
 ||p.saozhu1.top^
-||iutr.uozwys.top^
 ||e.zhuyuanp.top^
 ||m.zhuyuanp.top^
 ||x.zhuyuanp.top^
@@ -32625,7 +32242,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||go.gogolm.xyz^
 ||go.gotourl.xyz^
 ||cdn.hivps.xyz^
-||ip.hivps.xyz^
 ||ad.pornimg.xyz^
 ||t.supermario.xyz^
 ||yumcs.xiaohuau.xyz^
@@ -32690,9 +32306,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||g6afvmg48.cc^
 ||h21n.top^
 ||hao45.click^
-||hza01.com^
-||j1u9nlr3k.cc^
-||j6xz0.com^
 ||jfm522.com^
 ||kn-wk-2.cc^
 ||kodje3d3d.cc^
@@ -32783,8 +32396,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||photos.adobe.io^
 ||cai-splunk-proxy.adobe.io^
 ||registeridm.com^
-||ads.raidrive.com##img
-||ads.raidrive.com##a
 ||lambda.raidrive.com^
 ||m.lwlm-nideta.cc^
 ||nfnykg.xn--6krw8b915a62m.com^
@@ -32833,7 +32444,6 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||jianzhi456.com^$important
 ||jingwoxin.com^$important
 ||m.dpisfzv.cn
-||diyibanzhu
 ||mao.1f866.com^$important
 ||nz04com.com^$important
 ||oimageb7.ydstatic.com^$important
@@ -32861,12 +32471,10 @@ ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; rig
 ||f.gxrwc.xyz^$important
 ||d.rzskdw.cn^$important
 ||l.pnsblw.cn^$important
-||diyibanzhu^$important
 ||l.pnsblw.cn
 ||ll.axyim.cn^$important
 ||kr.axyqd.cn^$important
 ||open.lalanuz.cn^$important
-||dybz^$important
 ||m.nnhtf.cn^$important
 ||fpbbdx2.bmcx.com^$important
 ||fpbbdx1.bmcx.com^$important

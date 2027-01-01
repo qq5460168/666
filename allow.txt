@@ -1,8 +1,8 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-01 13:23:57（北京时间）
-! Total count: 4616
+! Last Updated: 2027-01-01 17:55:35（北京时间）
+! Total count: 4613
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
@@ -3390,7 +3390,6 @@
 @@||vweixinthumb.tc.qq.com^
 @@||vweixinf.tc.qq.com^
 @@||backupapi.lkong.com^
-@@||m..bilibili.com^
 @@||ime-store-cdn.gtimg.com^
 @@||monsetting.toutiao.com^
 @@||gecko.zijieapi.com^
@@ -3977,8 +3976,6 @@
 @@||*.teams.microsoft.com^
 @@||teams.microsoft.com^$important
 @@||*.keydelivery.mediaservices.windows.net^
-@@||"*.streaming.mediaservices.windows.net^
-@@||"mlccdn.blob.core.windows.net^
 @@||*.users.storage.live.com^
 @@||adl.windows.com^$important
 @@||*.secure.skypeassets.com^
