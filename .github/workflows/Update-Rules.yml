@@ -1,8 +1,17 @@
 name: Update Rules
 
 on:
-  # 手动触发
+  # 手动触发（可选 full_audit=true 执行全量 AI/死域名审计，耗时与额度较大）
   workflow_dispatch:
+    inputs:
+      full_audit:
+        description: '全量审计（忽略轮转抽样，检查全部域名）'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
   
   # 定时任务，每12小时一次
   schedule:
@@ -13,6 +22,8 @@ on:
     paths:
       - '.github/workflows/Update-Rules.yml'
       - 'data/**'       # 仅监控data目录下所有文件变动
+    paths-ignore:
+      - 'data/rules/error.txt'  # 审计脚本会写入 error.txt，忽略它避免自触发循环
 
 # 同一时刻只允许一个更新任务运行，避免多个运行并发提交、互相抢占 master 导致 push rejected
 # cancel-in-progress: false 表示新任务排队等待，而非取消正在进行的任务
@@ -34,6 +45,19 @@ jobs:
       # 更新广告过滤规则
       - name: Update Rules
         continue-on-error: true
+        env:
+          # Magpie 公网网关（需在仓库 Settings -> Secrets -> Actions 添加 MAGPIE_API_KEY）
+          MAGPIE_API_KEY: ${{ secrets.MAGPIE_API_KEY }}
+          MAGPIE_API_BASE: http://magpie.916899380.xyz:34250/v1
+          MAGPIE_MODEL: auto/qwen3.8-flash
+          AUDIT_AI: '1'
+          AUDIT_AI_SLICE: '150'    # 每次存量规则轮转 AI 抽检域名数（2 次/天，0=关闭）
+          AUDIT_AI_MAX: '400'      # 单次 AI 检测域名上限，防止额度异常消耗
+          AUDIT_DEAD: '1'
+          AUDIT_DEAD_SLICE: '1000' # 每次存量规则轮转死域名检测域名数
+          AUDIT_DEAD_MAX: '2000'   # 单次死域名检测上限
+          AUDIT_DEAD_MIN: '3'      # 至少多少个 DoH 解析器确认 NXDOMAIN 才判死
+          AUDIT_FULL: ${{ github.event.inputs.full_audit == 'true' && '1' || '0' }}
         run: |
           # 确保脚本有执行权限
           chmod +x ./data/script/*.sh 2>/dev/null || true
@@ -59,6 +83,15 @@ jobs:
           else
             echo "未找到README清理脚本: ./data/script/clean-readme.sh"
           fi
+
+      # 上传本次规则审计报告（语法/规则错误、死域名、AI 误杀清单）
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-report
+          path: tmp/audit-report.md
+          if-no-files-found: ignore
 
       # 提交并推送更改到仓库
       - name: Commit and push changes

@@ -175,6 +175,11 @@ cat *.txt | sort -n | grep -v -E "^((#.*)|(\s*))$" \
   | sort | uniq > base-src-hosts.txt
 wait
 
+echo "开始合并前 AI/规则审计（语法错误/规则错误/死域名/严重误杀）..."
+if ! python ../data/python/audit_rules.py; then
+  echo "警告：规则审计脚本执行失败，已跳过，继续合并规则"
+fi
+
 echo "开始合并规则（按来源分区块，保留每条规则的上游来源）..."
 
 # merge.py 负责：
