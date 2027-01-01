@@ -2,28 +2,28 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-01 18:22:58（北京时间）
-! Total count: 17367
+! Last Updated: 2027-01-02 03:19:04（北京时间）
+! Total count: 17201
 
 ! ────────────── 来源汇总 ──────────────
-!      7205 条  补充(Who520)
-!      2578 条  大萌主
-!      2025 条  本地补充(data/rules/adblock.txt)
+!      7085 条  补充(Who520)
+!      2566 条  大萌主
+!      2023 条  本地补充(data/rules/adblock.txt)
 !       378 条  茯苓
-!      4607 条  5460
+!      4602 条  5460
 !        73 条  mphin
-!       157 条  秋风规则
+!       154 条  秋风规则
 !        49 条  周木木
-!        42 条  晴雅
-!       141 条  DD
-!       110 条  AdRules DNS Filter
+!        38 条  晴雅
+!       129 条  DD
+!       102 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
 
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：7205 条
+! 📊 本区规则：7085 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -700,10 +700,7 @@
 ||ad.idgtn.net^
 ||ad.iloveinterracial.com^
 ||ad.ipadview.com^
-||ad.jamba.net^
-||ad.jamster.com^
 ||ad.jiemian.com^
-||ad.jsnbrynb.com^
 ||ad.jxnews.com.cn^
 ||ad.k.21cn.com^
 ||ad.kissanime.io^
@@ -713,211 +710,122 @@
 ||ad.leadboltapps.net^
 ||ad.leadboltmobile.net^
 ||ad.livere.co.kr^
-||ad.lqalm.com^
 ||ad.lyricswire.com^
-||ad.mail.sohu.com^
 ||ad.mangareader.net^
 ||ad.mediabong.net^
 ||ad.mesomorphosis.com^
-||ad.mnt123.com^
 ||ad.mobile.youku.com^
 ||ad.molitv.cn^
 ||ad.naver.com^
 ||ad.netowl.jp^
-||ad.newegg.com^
-||ad.openmultimedia.biz^
 ||ad.outsidehub.com^
 ||ad.pandora.tv^
-||ad.pchome.com.tw^
 ||ad.pickple.net^
-||ad.pixnet.in^
 ||ad.pixnet.net^
 ||ad.pornimg.xyz^
 ||ad.propellerads.com^
-||ad.proxy.sh^
-||ad.r.worldssl.net^
-||ad.rambler.ru^
 ||ad.reachlocal.com^
-||ad.rednet.cn^
-||ad.reklamport.com^
 ||ad.search.ch^
-||ad.sensismediasmart.com.au^
-||ad.services.distractify.com^
 ||ad.shuoshuomi.com^
-||ad.slutload.com^
 ||ad.smartclip.net^
-||ad.spielothek.so^
-||ad.spreaker.com^
-||ad.stsywl.com^
 ||ad.tatatimes.com^
-||ad.thepaper.cn^
 ||ad.thisav.com^
 ||ad.unimhk.com^
-||ad.userporn.com^
-||ad.vidaroo.com^
 ||ad.video.51togic.com^
 ||ad.vryeye.com^
-||ad.walkgame.com^
 ||ad.wang502.com^
-||ad.wappalyzer.com^
-||ad.winningpartner.com^
-||ad.wretch.cc^
 ||ad.xmovies8.ru^
-||ad.xxguan.cn^
 ||ad.yeshitv.com^
 ||ad.yieldlab.net^
-||ad.yixin.im^
 ||ad.ylunion.com^
 ||ad.zanox.com^
-||ad.zdworks.com^
-||ad.zhidian3g.cn^
 ||ad.zuimeitianqi.com^
 ||ad0.bigmir.net^
-||ad000000.com^
 ||ad1.bigmir.net^
-||ad1.greedland.net^
-||ad1.nend.net^
-||ad1.netshelter.net^
 ||ad1.p5w.net^
-||ad1.udn.com^
 ||ad1.yangjinyou.com^
-||ad2.nend.net^
-||ad2.udn.com^
 ||ad2.yam.com^
 ||ad2.yangjinyou.com^
-||ad3.udn.com^
 ||ad4.bigmir.net^
-||ad4.udn.com^
 ||ad4game.com^
 ||ad5.bigmir.net^
 ||ad6.bigmir.net^
 ||ad7.bigmir.net^
-||ad7.tagphi.net^
 ||ad8.adfarm1.adition.com^
 ||ad9377.com^
 ||adadapted.com^
 ||adadmin.house365.com^
 ||adadvisor.net^
 ||adap.tv^
-||adapi.lenovogame.com^
-||adasad.myweb.hinet.net^
 ||adbana.com^
 ||adbot.tw^
-||adbuyer3.lycos.com^
 ||adbxb.com^
 ||adcast.deviantart.com^
-||adcast.fblife.com^
 ||adccoo.cn^
 ||adcdn.goo.ne.jp^
 ||adchina.com^
-||adcitrus.com^
-||adcl.pchome.com.tw^
 ||adclick.g.doublecklick.net^
-||adclient.uimserv.net^
-||adclock.zdworks.com^
 ||adcloud.jp^
 ||adcome.cn^
 ||adcore.lenovomm.com^
-||adcount.yoka.com^
 ||adcr.naver.com^
 ||adcreative.naver.com^
-||add.bugun.com.tr^
 ||add.dz19.net^
-||add.freeimg8.com^
 ||add.mmyuer.com^
-||addata.ku6.com^
 ||addirector.vindicosuite.com^
-||addl.easetuner.com^
 ||adds.weatherology.com^
 ||addthisedge.com^
 ||adeaz.com^
 ||ader.mobi^
 ||adeventtracker.spotify.com^
-||adexprt.com^
 ||adextra.51wnl-cq.com^
-||adf.dahe.cn^
-||adfarm.mediaplex.com^
-||adfile.wifi8.com^
 ||adform.net^
-||adfront.auction.co.kr^
 ||adfurikun.jp^
 ||adhai.com^
-||adhome.1fangchan.com^
 ||adhouyi.com^
 ||adi.bigmir.net^
 ||adi.cnool.net^
 ||adi2007.cnool.net^
-||adimages.go.com^
-||adimages.sina.com.hk^
 ||adimg.bbcss.com^
 ||adimg.cqnews.net^
-||adimg.daumcdn.net^
 ||adimg.deviantart.net^
 ||adimg.mobile.sina.cn^
-||adimg.qxlsjw.com^
 ||adimg.uimserv.net^
-||adimg.vue.weibo.com^
 ||adimg1.chosun.com^
 ||adimg3.search.naver.net^
-||adimgs.xici.net^
-||adimp.excite.co.jp^
 ||adinall.com^
 ||adinf.cp11.ott.cibntv.net^
-||adinf.voole.com^
 ||adinfo.aol.com^
-||adinfo.ra1.xlmc.sec.miui.com^
 ||adinfuse.com^
 ||adingo.jp.eimg.jp^
 ||adirects.com^
 ||adjb.5nd.com^
 ||adjust.io^
-||adk.funshion.com^
-||adk2.co^
 ||adk2x.com^
 ||adkmob.com^
-||adkongjian.com^
-||adlabs-sync.rutarget.ru^
 ||adlefee.com^
-||adlink.shopsafe.co.nz^
 ||adlive.cn^
 ||adlocus.com^
-||adlog.flurry.com^
 ||adm.265g.com^
 ||adm.72zx.com^
 ||adm.86wan.com^
 ||adm.cloud.cnfol.com^
 ||adm.easou.com^
-||adm.icast.cn^
 ||adm.leju.com^
 ||adm.myzaker.com^
 ||adm.xmfish.com^
-||adm.zbinfo.net^
-||admaji.com^
 ||admarket.21cn.com^
-||admarket.mobi^
 ||admd.yam.com^
 ||admedia.com^
-||admeta.vo.llnwd.net^
-||admiitad.com^
 ||admin.cooguo.com^
-||admin.louxia.org^
 ||admin.ninebox.cn^
 ||admin6.com^
-||admob.xiaomi.com^
 ||admon.cn^
-||admonitor.thepaper.cn^
-||admtpmp124.com^
 ||admx.baixing.com^
 ||adn.ebay.com^
-||adnet.sohu.com^
 ||adnetpub.yaolan.com^
-||adnew.wifi8.com^
-||adnyg.com^
-||adobe-dns-2.adobe.com^
-||adobe-dns-3.adobe.com^
 ||adobe-dns.adobe.com^
 ||adomv.com^
-||adp.atm.youku.com^
 ||adp.cnool.net^
 ||adp.s8bbs.com^
 ||adp1.cnool.net^
@@ -926,7 +834,6 @@
 ||adplus.goo.mx^
 ||adplxmd.com^
 ||adpolestar.net^
-||adpro.cn^
 ||adpro.pro.cn^
 ||adpub.yaolan.com^
 ||adpublish.ydstatic.com^
@@ -935,17 +842,13 @@
 ||adq.chinaso.com^
 ||adreal.cn^
 ||adres.myaora.net^
-||adriver-sync.rutarget.ru^
 ||adriver.ru^
 ||adroll.com^
-||adrotator.se^
 ||adrs.sdo.com^
 ||adrunnr.com^
-||ads-api.videojj.com^
 ||ads-d.viber.com^
 ||ads.adadapted.com^
 ||ads.aplusapi.pptv.com^
-||ads.aws.viber.com^
 ||ads.bullionyield.com^
 ||ads.daydaycook.com.cn^
 ||ads.exosrv.com^
@@ -953,7 +856,6 @@
 ||ads.uc.cn^
 ||ads.viber.com^
 ||ads1.lfengmobile.com^
-||ads1.msn.com^
 ||ads2.contentabc.com^
 ||ads2.opensubtitles.org^
 ||ads8.com^
@@ -968,58 +870,36 @@
 ||adsatt.movies.starwave.com^
 ||adscaspion.appspot.com^
 ||adsclick.yx.js.cn^
-||adscript.gmarket.co.kr^
 ||adsdk.dmzj.com^
-||adsence.sogou.com^
-||adsensor.org^
-||adserve.work^
-||adserve2.tom.com^
 ||adserver.juicyads.com^
 ||adserver.pandora.com^
 ||adsfactor.net^
-||adshare.freedocast.com^
 ||adshost2.com^
 ||adshow.it168.com^
 ||adsin.zhangyoubao.com^
 ||adsinstant.com^
-||adslot.uc.cn^
 ||adsmart.yicha.cn^
-||adsor.openrunner.com^
 ||adspecs.yahoo.com^
-||adsremote.scrippsnetworks.com^
-||adss.dotdo.net^
-||adss.yahoo.com^
 ||adstat.cp11.ott.cibntv.net^
 ||adstil.indiatimes.com^
-||adstream.123.sogoucdn.com^
-||adsys.chinacloudapp.cn^
 ||adsystem.wasu.tv^
 ||adtaily.com^
 ||adtarget.tech^
 ||adtechjp.com^
 ||adtest.theonion.com^
 ||adthor.com^
-||adtrk.me^
 ||adultfriendfinder.com^
 ||adups.com^
 ||aduu.cn^
 ||adv.bandi.so^
-||adv.fjtv.net^
 ||adv.jxnews.com.cn^
 ||adv.s8bbs.com^
 ||adv2.downsave.com^
-||advapi.ahtv.cn^
 ||advertise.baicizhan.org^
 ||advombat.ru^
-||adwasu.wasu.tv^
-||adwhirl.com^
 ||adwo.com^
-||adx-api.hupu.com^
 ||adx.adxglobal.com^
-||adx.chip.de^
-||adx.dlads.cn^
 ||adx.kat.ph^
-||adx.open-adx.com^
 ||adx.pro.cn^
 ||adx.yiche.com^
 ||adx3.iq39.com^
@@ -7234,7 +7114,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：2578 条
+! 📊 本区规则：2566 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -7455,18 +7335,6 @@
 ||acqc9.com^
 ||acsc10.com^
 ||activity.hnhnmg.com^
-||ad.wamxb.info^
-||ad2023.site^
-||adash.man.aliyuncs.com^
-||adayvquq.cn^
-||adbeuch.cn^
-||adbtwyxl96.fun^
-||adcd7.com^
-||adcr77.com^
-||addictedwonder.com^
-||aditibelen.com^
-||adkisdh3897.xyz^
-||ads.yap.yahoo.com^
 ||aefmbeq.cn^
 ||aeletheacd.com^
 ||af31f.site^
@@ -9818,7 +9686,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2025 条
+! 📊 本区规则：2023 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -9937,7 +9805,6 @@
 ||adbiding.com^
 ||adcdn.holmesmind.com^
 ||addthis.com^
-||adfsda005.xyz^
 ||adhdsb.cn^
 ||adimg.liba.com^
 ||admhbl.xyz^
@@ -9951,7 +9818,6 @@
 ||ads-dot.midongtech.com^
 ||ads-pixiv.net^
 ||ads.aralego.com^
-||ads.dailymotion.com^
 ||ads.exoclick.com^
 ||ads.midongtech.com^
 ||ads.sinaimg.cn^
@@ -12233,7 +12099,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：4607 条
+! 📊 本区规则：4602 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||06hkgn0jl3.com^
@@ -12561,7 +12427,6 @@
 ||ad.intl.xiaomi.com^
 ||ad.iot.360.cn^
 ||ad.iqiyi.com^
-||ad.jamster.co.uk^
 ||ad.jia.360.cn^
 ||ad.k98y.cn^
 ||ad.letmeads.com^
@@ -12576,7 +12441,6 @@
 ||ad.oceanengine.com.queniukw.com^
 ||ad.oceanengine.com.w.cdngslb.com^
 ||ad.partner.gifshow.com^
-||ad.player.baidu.com^
 ||ad.qingcigame.com^
 ||ad.qingting.fm^
 ||ad.qq.com^
@@ -12783,7 +12647,6 @@
 ||ads1.msads.net^
 ||ads2.mediaarmor.com^
 ||ads2.msads.net^
-||ads2.msn.com^
 ||ads3-normal-hl.zijieapi.com^
 ||ads3-normal-lf.zijieapi.com^
 ||ads3-normal-lq.zijieapi.com^
@@ -12870,7 +12733,6 @@
 ||adsview.qq.com^
 ||adsview2.qq.com^
 ||adsymptotic.com^
-||adsyndication.msn.com^
 ||adsys.sinovision.net^
 ||adt.cpatrk.net^
 ||adt.xdrig.com^
@@ -12937,7 +12799,6 @@
 ||adx.ads.heytapmobi.com^
 ||adx.ads.oppomobile.com^
 ||adx.anythinktech.com^
-||adx.apiok.net^
 ||adx.hupu.com^
 ||adx.maplehaze.cn^
 ||adx.op.cp18.ott.cibntv.net^
@@ -16925,7 +16786,7 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：157 条
+! 📊 本区规则：154 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16943,12 +16804,9 @@
 ||ads-vp5.xhscdn.com^
 ||ads.auctions.yahoo.com^
 ||ads.finance.yahoo.com^
-||adsebs.ximalaya.com^
 ||adsmoloco.com^
 ||adx-os.bridgeoos.com^
 ||adx-strategy-api-cn.statisticslinks.com^
-||adx.adwangmai.com^
-||adx.appsdk.com.cn^
 ||alicoccdncnc-xn.inter.71edge.com^
 ||alicoccdnct-xn.inter.71edge.com^
 ||alltbcsp2p.baidu.com^
@@ -17143,14 +17001,10 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：42 条
+! 📊 本区规则：38 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
-||ad.track.66mobi.com^
-||ad.wx.com^
-||ads-jssdk.vivo.com.cn^
-||ads.log.kafka.top^
 ||api.wtzw.com^
 ||apps.iad.apple.com^
 ||cdn.inads.cn^
@@ -17191,7 +17045,7 @@
 ! ==============================================
 ! 📋 规则来源：DD
 ! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
-! 📊 本区规则：141 条
+! 📊 本区规则：129 条
 ! ==============================================
 ||ad-api.adn-plus.com.cn^
 ||ad-drs-ipv6.52qumao.com^
@@ -17199,26 +17053,16 @@
 ||ad.99jiasu.com^
 ||ad.baihemob.com^
 ||ad.tk.cn^
-||ad.voiceads.cn^
-||ad.wtzw.com^
 ||ads-bid.leadmoad.com^
 ||ads-video-1251524319.cos.ap-shanghai.myqcloud.com^
 ||ads.iosappsworld.com^
 ||ads.lejuliang.cn^
 ||ads.lejuliang.com^
 ||ads.lingyuexiu.cn^
-||ads.serving-sys.cn^
 ||ads.ubestkid.com^
-||ads3-normal-lf.zijieapi.com.skyworth^
-||ads5-normal-lf.zijieapi.com.skyworth^
 ||adsbid.leadmoad.com^
 ||adscfg.togothermany.cn^
 ||adsdk.richmob.cn^
-||adserv.ontek.com.tr^
-||adserver.html.it^
-||adservice.huawei.com^
-||adserviceretry.kglink.cn^
-||adskp.org^
 ||adsmartgetqtt.guangtuikeji.com^
 ||adsmind.gdtimg.com.svideolego-dk.sched.dcloudstc.com^
 ||advert-prod.hyrz.qq.com^
@@ -17226,10 +17070,8 @@
 ||adx-cfg-u1.ubixioe.com^
 ||adx-data-u1.ubixioe.com^
 ||adx-track.adn-plus.com.cn^
-||adx.domobcdn.com^
 ||adx.halomobi.com^
 ||adx.jd.com^
-||adx.oppomobile.com^
 ||ae.iads.unity3d.com^
 ||ai.advertisement.alibabacorp.sm.cn^
 ||api-ad-adapter-sg.wps.com^
@@ -17338,24 +17180,17 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：110 条
+! 📊 本区规则：102 条
 ! ==============================================
 ||ad.10010.com^
 ||ad.daum.net^
 ||ad.smaato.net^
-||ad.xiaomi.com^
-||ad.zhangyue.com^
-||ad1.xiaomi.com^
 ||adashx.ut.hzshudian.com^
 ||adfuture.cn^
 ||adimg.163.com^
 ||adlaunch.qingting.fm^
-||ads.heytapmobi.com^
-||ads.heytapmobile.com^
 ||ads.music.126.net^
-||ads.oppomobile.com^
 ||ads360.cn^
-||adservice.google.cn^
 ||adstatic.zhihu.com^
 ||adstudio.spotify.com^
 ||adsunflower.com^
@@ -17365,7 +17200,6 @@
 ||advertising-api.amazon.com^
 ||advmob.cn^
 ||adwangmai.com^
-||adx-os-req.anythinktech.com^
 ||analytics.cherry-ai.com^
 ||analytics.immersivetranslate.com^
 ||api-zhibo.qtfm.cn^
