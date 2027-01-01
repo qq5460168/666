@@ -24,6 +24,7 @@ on:
       - 'data/**'       # 仅监控data目录下所有文件变动
     paths-ignore:
       - 'data/rules/error.txt'  # 审计脚本会写入 error.txt，忽略它避免自触发循环
+      - 'data/audit/**'         # 剔除日志自动生成/清理，忽略避免自触发循环
 
 # 同一时刻只允许一个更新任务运行，避免多个运行并发提交、互相抢占 master 导致 push rejected
 # cancel-in-progress: false 表示新任务排队等待，而非取消正在进行的任务
@@ -50,8 +51,9 @@ jobs:
           MAGPIE_API_KEY: ${{ secrets.MAGPIE_API_KEY }}
           MAGPIE_API_BASE: http://magpie.916899380.xyz:34250/v1
           MAGPIE_MODEL: auto/qwen3.8-flash
-          AUDIT_AI: '1'
-          AUDIT_AI_SLICE: '150'    # 每次存量规则轮转 AI 抽检域名数（2 次/天，0=关闭）
+          AUDIT_AI: '1'           # 总开关；仓库 data/rules/ai_audit_switch.txt 写 off 也可关闭
+          AUDIT_AI_SLICE: '0'     # 0=只检查新增域名；存量轮转消耗额度高，默认关闭
+          AUDIT_LOG_DAYS: '30'    # data/audit/removed-*.log 保留天数
           AUDIT_AI_MAX: '400'      # 单次 AI 检测域名上限，防止额度异常消耗
           AUDIT_DEAD: '1'
           AUDIT_DEAD_SLICE: '1000' # 每次存量规则轮转死域名检测域名数
