@@ -634,6 +634,22 @@ def main():
         f"语法错误 {stats['syntax']}，规则错误 {stats['rule_error']}，"
         f"其他IP hosts {stats['hosts_other_ip']}，顶级域通配 {stats['wildcard_tld']}")
 
+    # 先读取已有 error.txt：已剔除的规则行不再参与死域名/AI 检测（避免每次被当成新增域名重复检查）
+    existing_err = set()
+    if os.path.exists(ERROR_FILE):
+        with open(ERROR_FILE, "r", encoding="utf-8-sig", errors="replace") as f:
+            for line in f:
+                s = line.strip()
+                if s and not s.startswith("#"):
+                    existing_err.add(s)
+    if existing_err:
+        filtered_block = {}
+        for host, lines in block_hosts.items():
+            kept = {ln for ln in lines if ln not in existing_err}
+            if kept:
+                filtered_block[host] = kept
+        block_hosts = filtered_block
+
     old_domains = load_old_domains()
     log(f"上一版已收录域名: {len(old_domains)}")
 
@@ -711,13 +727,6 @@ def main():
             )
 
     new_error_lines = []
-    existing_err = set()
-    if os.path.exists(ERROR_FILE):
-        with open(ERROR_FILE, "r", encoding="utf-8-sig", errors="replace") as f:
-            for line in f:
-                s = line.strip()
-                if s and not s.startswith("#"):
-                    existing_err.add(s)
     for line in sorted(remove_lines):
         if line not in existing_err:
             new_error_lines.append(line)
