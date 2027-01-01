@@ -2,19 +2,19 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-01 18:17:37（北京时间）
-! Total count: 17780
+! Last Updated: 2027-01-01 18:22:58（北京时间）
+! Total count: 17367
 
 ! ────────────── 来源汇总 ──────────────
-!      7467 条  补充(Who520)
-!      2690 条  大萌主
-!      2045 条  本地补充(data/rules/adblock.txt)
-!       387 条  茯苓
-!      4608 条  5460
-!        79 条  mphin
+!      7205 条  补充(Who520)
+!      2578 条  大萌主
+!      2025 条  本地补充(data/rules/adblock.txt)
+!       378 条  茯苓
+!      4607 条  5460
+!        73 条  mphin
 !       157 条  秋风规则
-!        51 条  周木木
-!        43 条  晴雅
+!        49 条  周木木
+!        42 条  晴雅
 !       141 条  DD
 !       110 条  AdRules DNS Filter
 !         2 条  liwenjie119
@@ -23,7 +23,7 @@
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：7467 条
+! 📊 本区规则：7205 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -2458,62 +2458,33 @@
 ||display.360totalsecurity.com^
 ||display.ad.daum.net^
 ||display.adhudong.com^
-||display.digitalriver.com^
-||display.superbay.net^
 ||disqusads.com^
-||distf.kankan.com^
-||diyxjd.com^
 ||djs.baomihua.com^
 ||dkdlsj.com^
 ||dkeyn.com^
 ||dl.2345.com^
-||dl.9xu.com^
-||dl.client.baidu.com^
 ||dl.cm.ksmobile.com^
-||dl.eduancm.com^
-||dl.g.youku.com^
-||dl.img80.net^
-||dl.jianshunrui.com^
 ||dl.kinbest.cn^
 ||dl.kjava.sina.cn^
 ||dl.mbsea.com^
-||dl.nx5.com^
 ||dl.ops.baidu.com^
 ||dl.sybspools.com^
 ||dl.union.ijinshan.com^
 ||dl.uu.cc^
-||dl.wan.sogoucdn.com^
-||dl.xzqxzs.com^
-||dl.youjia2016.com^
-||dl1sw.baidu.com^
-||dleke.com^
 ||dlimg.lovfp.com^
-||dload.qd.qingting.fm^
 ||dlpifu.com^
-||dlrijiaele.com^
-||dlsw.baidu.com^
-||dlsw.br.baidu.com^
-||dlzjdesign.com^
 ||dm.388g.cc^
-||dm.51okc.com^
 ||dm.92to.com^
 ||dm.aizhan.com^
 ||dm.chalook.net^
-||dm.fsyzcs.com^
 ||dm.gbeik.com^
-||dm.jb51.net^
-||dm.jinshasi.cn^
 ||dm.jsyst.cn^
-||dm.jy135.com^
 ||dm.ppzuowen.com^
-||dm.pw0.cn^
-||dm.riji.cn^
 ||dm.sanwen.net^
 ||dm.sanwen8.com^
 ||dm.sb580.com^
 ||dm.ws8.org^
 ||dm.yjbys.com^
-||dm1.tom61.com^
 ||dm50.jkyd.net^
 ||dm50.yxlady.com^
 ||dmacore.kejet.com^
@@ -2522,23 +2493,14 @@
 ||dmg.digitaltarget.ru^
 ||dmp.kejet.net^
 ||dmp.sina.cn^
-||dmpclick.deliver.ifeng.com^
 ||dmt.qcrx.cn^
 ||dmtrck.com^
-||dn3.ixinwei.com^
 ||dn7788.com^
-||dnvus.com^
 ||do-not-tracker.org^
-||do.lymstsc.com^
-||do69ifsly4.me^
 ||doc.go.sohu.com^
-||dol.deliver.ifeng.com^
-||dolphin.deliver.ifeng.com^
 ||dolphin.ftimg.net^
 ||dolphin4.ftimg.net^
-||domed.shenbimall.com^
 ||dongmansoft.com^
-||dontblockme.modaco.com^
 ||dopa.com^
 ||dot.eporner.com^
 ||dot2.eporner.com^
@@ -2546,47 +2508,30 @@
 ||dotmore.com.tw^
 ||dou777.com^
 ||doubleclick.ctfile.com^
-||doubleclick.tv002.com^
-||doubleplay-conf-yql.media.yahoo.com^
 ||doudao.cn^
 ||doudouguo.com^
-||dougou88.com^
 ||doumob.com^
-||down.91wangmeng.com^
 ||down.bugeyu.com^
-||down.dashendown.com^
 ||down.diannaodian.com^
 ||down.laomaotao.net^
 ||down.winads.cn^
 ||down.winbaicai.com^
-||down.xiazaidc.com^
-||down.xiazaiyuan.net^
 ||downlaod.xiaocen.com^
-||download.123cw.cn^
 ||download.2345.com^
-||download.350.com^
 ||download.bav.baidu.com^
-||download.coolguang.com^
 ||download.fuyuncc.com^
 ||download.mackeeper.com^
 ||download.mediaget.com^
 ||download.qianka.com^
-||download.zhushou.sogou.com^
-||download3.123cw.cn^
 ||downloada.dewmobile.net^
 ||downloadb.dewmobile.net^
 ||dp.559.cc^
 ||dpm.demdex.net^
-||dps.499.cn^
-||dps.shouji56.com^
-||dps.wtdtjs.com^
 ||dpvc.39.net^
 ||dpvc1.qqyy.com^
 ||dpvc2.qqyy.com^
 ||dpvchos.qqyy.com^
 ||dpvcimg.qqyy.com^
-||dqq.lnfund.org.cn^
-||dqsft.com^
 ||dr.holaworld.cn^
 ||dragoncent.com^
 ||drd.hauchi.com.tw^
@@ -2594,19 +2539,7 @@
 ||drdwy.com^
 ||dreamfull.cn^
 ||dressimage.img-cn-beijing.aliyuncs.com^
-||drlsf.com^
-||drm.cmgame.com^
-||drmcmm.baidu.com^
-||drsw.m.yuyouge.com^
-||drvmy.ats68.cn^
 ||drxrc.com^
-||ds-ll.serving-sys.com^
-||ds-pc.admsger.com^
-||ds-pv.iqu-operation.com^
-||ds.jlbksy.com^
-||ds.serving-sys.com^
-||dsadas.hydp188.com^
-||dsaeerf.com^
 ||dshrx.com^
 ||dsjsee.dqgpb.com^
 ||dsp-click.youdao.com^
@@ -2615,28 +2548,16 @@
 ||dsp.adfarm1.adition.com^
 ||dsp.com^
 ||dsp.edm.weibo.cn^
-||dsp.hypers.com.cn^
 ||dsp.pro.cn^
-||dsp.send.microad-cn.com^
 ||dspmnt.autohome.com.cn^
 ||dspmy.ge95.com^
-||dsxdn.com^
 ||dt.adsafeprotected.com^
 ||dtrk.slimcdn.com^
-||dts.akamai.startappexchange.com^
-||duanat.com^
 ||duapp.com^
 ||duclick.baidu.com^
-||dugbvb.com^
 ||dugesheying.com^
-||duiwai.baidu.com^
 ||dumedia.ru^
-||duoyidd.com^
-||duration.logger.baofeng.com^
-||dushimj.com^
 ||duusuu.com^
-||duyihu.net^
-||dv8c1t.cn^
 ||dvr8.com^
 ||dvs.china.com^
 ||dvsend.china.com^
@@ -2646,252 +2567,95 @@
 ||dw.koudaibl.com^
 ||dw.xcar.com.cn^
 ||dw998.com^
-||dwa.okwan.cn^
-||dx1200.com^
 ||dxpmedia.com^
 ||dxprla.m.qxs.la^
 ||dxssiyi.com^
-||dyb.jdcbuy.com^
 ||dydab.com^
 ||dyn.tnaflix.com^
 ||dynamic.aol.com^
 ||dynamic.zol.com.cn^
-||dz2017.zdzxyplyt.com^
 ||dzais.com^
-||dzisou.com^
 ||dzjzg.com^
-||dzl.baidu.com^
-||dzz.wankeedu.com^
 ||e.0.0.0.0.cn^
 ||e.0.0.0.0.com.cn^
-||e.027blzs.com^
-||e.0531mnk.net^
-||e.1919388.net^
-||e.28487.net^
-||e.51xmgys.com^
 ||e.91.com^
-||e.aa985.cn^
-||e.acaog.com^
 ||e.acaox.com^
-||e.admin60.com^
-||e.afvfe.cn^
-||e.anmeilai.net^
 ||e.apxyz.com^
-||e.bapkt.com^
 ||e.bbvjs.com^
-||e.bentengcn.com^
-||e.bokanedu.net^
-||e.bsnnk.com^
-||e.bvoer.com^
 ||e.cbeif.com^
 ||e.ccunf.com^
-||e.cdfzcz.com^
-||e.chfuw.com^
 ||e.cjieh.com^
-||e.ckikq.com^
-||e.cn-3drp.com^
-||e.codlw.com^
 ||e.coenr.com^
-||e.crashlytics.com^
 ||e.cuomm.com^
 ||e.czggcj.com^
-||e.daishuxy.com^
 ||e.danrs.com^
 ||e.deimm.com^
-||e.diogv.com^
-||e.diupp.com^
-||e.dnfeu.com^
-||e.dsjre.com^
-||e.dunmm.com^
-||e.dxmci.com^
 ||e.dzairen.com^
-||e.e7001.com^
-||e.e70123.com^
 ||e.ehxyz.com^
-||e.emgwq.com^
-||e.enjuk.com^
-||e.ennmt.com^
 ||e.fbaix.com^
 ||e.fbaot.com^
 ||e.fimky.com^
-||e.fkkse.com^
 ||e.fkogs.com^
 ||e.focuscat.com^
-||e.fstaw.com^
-||e.fwjoi.com^
-||e.fzyda.com^
 ||e.gbieg.com^
-||e.gglay.com^
 ||e.gxjfh.com^
-||e.gxkyl.com^
-||e.harbinbaojia.net^
-||e.hellomingpian.com^
-||e.hgrqp.com^
-||e.hissq.com^
 ||e.hjryl.com^
-||e.hk7799.net^
-||e.hkmqp.com^
 ||e.hmhqp.com^
 ||e.hogyp.com^
-||e.hpzyl.com^
 ||e.htper.com^
 ||e.huaas.com^
 ||e.hunpp.com^
 ||e.huoas.com^
-||e.hurnt.com^
 ||e.hyzui.com^
-||e.icyrd.com^
-||e.iierq.com^
-||e.infvb.com^
-||e.irauz.com^
 ||e.irkuj.com^
-||e.iruad.com^
-||e.ishowms.com^
 ||e.jdaot.com^
 ||e.jgkto.com^
 ||e.jiaas.com^
-||e.jiirz.com^
-||e.jioeg.com^
-||e.jkert.com^
 ||e.jlkja.com^
 ||e.jltdbyq.com^
 ||e.jnsdkjzs.com^
-||e.joyxv.com^
-||e.juyzr.com^
-||e.jwiyr.com^
-||e.jxxiangchu.com^
-||e.kcooy.com^
-||e.kewro.com^
 ||e.khuoy.com^
-||e.kjfhe.com^
-||e.kjhfy.com^
-||e.kl6636.net^
-||e.ksttwz.com^
-||e.kunpp.com^
-||e.kwjkd.com^
 ||e.kxhie.com^
-||e.lancedu.com^
 ||e.lfdydk.com^
 ||e.lovezhishou.com^
-||e.lyjz001.com^
-||e.lzytt.com^
-||e.md0z4dh.com^
-||e.meizhuanghe.com^
-||e.miaoxinqipei.com^
-||e.mightiger.net^
 ||e.miiuv.com^
-||e.mmkvi.com^
-||e.mozist.com^
 ||e.mqgpo.com^
-||e.mrsasharingspace.com^
-||e.mrtuo.com^
-||e.mushizhubao.com^
 ||e.nduop.com^
 ||e.neijh.com^
 ||e.nejup.com^
 ||e.nernv.com^
-||e.nexac.com^
 ||e.nfkos.com^
-||e.nmtouzi.com^
 ||e.nnfiy.com^
-||e.nwxzs.com^
 ||e.nxypz.com^
 ||e.oesnw.com^
 ||e.okfhn.com^
-||e.opqsr.com^
 ||e.oyrim.com^
-||e.pbino.com^
-||e.picbr.com^
 ||e.plerv.com^
 ||e.pomkl.com^
-||e.poonscn.com^
 ||e.pubbirdf.com^
-||e.puooi.com^
-||e.pwjhg.com^
-||e.pyerc.com^
-||e.qiaoyuwang.com^
-||e.qingzhencai.net^
-||e.qiyunmuye.com^
-||e.qsove.com^
 ||e.qvxyz.com^
-||e.qxfly.com^
 ||e.resmv.com^
-||e.ricpt.com^
-||e.rmwdn.com^
-||e.romgv.com^
 ||e.sanitwealth.com^
-||e.shenyunkeji.com^
-||e.sjuqc.com^
-||e.sosjyx.com^
-||e.srrux.com^
-||e.suehy.com^
 ||e.szqifu.com^
-||e.t71q.com^
-||e.tdtsd.com^
-||e.tiantianedu.net^
-||e.tick0.com^
-||e.tiojk.com^
 ||e.tuoaa.com^
 ||e.ueram.com^
-||e.uissm.com^
-||e.v02u9.cn^
-||e.vaxyz.com^
-||e.vbaiu.com^
-||e.vouky.com^
-||e.vvocm.com^
 ||e.wcjup.com^
 ||e.weixingshexiangji.net^
-||e.wikigifth.com^
-||e.wjhehaofc.com^
 ||e.wkjhd.com^
-||e.wnxcg.com^
-||e.wonwg.com^
-||e.wsxxu.com^
-||e.x.cn.xtgreat.com^
 ||e.xdkje.com^
 ||e.xeihy.com^
-||e.xetvb.com^
 ||e.xiangchim0.com^
 ||e.xikdn.com^
 ||e.xkqpco.com.com^
-||e.xlsschina15.net^
-||e.xmgysweb.com^
 ||e.xpjis.com^
-||e.xxkio.com^
-||e.yageben.com^
-||e.yangjingbang.net^
-||e.yerpt.com^
 ||e.yicang8.com^
-||e.yidulive.net^
-||e.yingchengtou.com^
 ||e.ynnke.com^
 ||e.yoiur.com^
-||e.youweiprint.com^
 ||e.ysdangan.com^
-||e.ysdhe.com^
 ||e.yuxyz.com^
-||e.ywbwsm.com^
-||e.yycqc.com^
-||e.yyeks.com^
-||e.yyjhf.com^
-||e.zabxb.com^
-||e.zhuyuanp.club^
-||e.zhuyuanp.shop^
-||e.zhuyuanp.top^
-||e.zjkdaikuan.com^
-||e.zkwsdf.com^
 ||e.zunss.com^
-||e7001.com^
-||e7002.com^
 ||e7009.com^
-||e701.net^
-||e70123.com^
-||e7015.com^
-||e704.net^
-||e705.net^
 ||e706.net^
-||e708.net^
-||e719.net^
 ||e9377f.com^
 ||eacash.streamplay.to^
 ||eap.big5.enorth.com.cn^
@@ -2899,60 +2663,34 @@
 ||earmasterchina.cn^
 ||easyrecoverychina.com^
 ||ebp.renren.com^
-||ec.kejet.net^
 ||echatu.com^
 ||eclick.120ask.com^
-||eclick.360doc.com^
 ||eclkspbn.com^
 ||ecmc.bdimg.com^
 ||ecuc123.net^
-||ed.aijielang.cn^
-||ed.sczhilong.cn^
 ||eddong.com^
-||edesf.xyzxmark.cn^
 ||edge.quantserve.com^
 ||edge.sharethis.com^
 ||edge.yunjiasu.com^
 ||edigitalsurvey.com^
 ||ediuschina.com^
-||edncui.net^
 ||eduancm.com^
-||eduzzjy.com^
-||ee4kdushuba.com^
-||eee.eh39.co^
-||eee.kj78.org^
-||eee.ttyy888.co^
-||eeee500.com^
 ||eezdx.erc.18183.com^
-||eff.inte.sogou.com^
 ||effectivemeasure.com^
 ||effectivemeasure.net^
-||ehd.baike.com^
 ||ehxyz.com^
-||ein.51yingfa.com^
-||ejzr.golden1.sogou.com^
-||ekeide.com^
-||eland.doublemax.net^
 ||emarbox.com^
 ||emma-414870e223.huodonghezi.com^
-||emss.zjhim.com^
 ||en.shenyun.com^
 ||en.shenyun.org^
 ||engine.lvehaisen.com^
 ||engine.tuia.cn^
 ||ent1.12584.cn^
-||epernn.cn^
 ||epowernetworktrackerimages.s3.amazonaws.com^
 ||epro.sogou.com^
-||er.dlhygj.com^
 ||erdoscs.com^
-||erwqw.zh1155.com^
-||erwr.ydjskvpd.com^
 ||espn-ak.starwave.com^
-||esptj.com^
-||esrpxyahzna.bid^
 ||eteun.cn^
-||ethod.gzgmjcx.com^
 ||eu-gmtdmp.gd1.mookie1.com^
 ||eum-appdynamics.com^
 ||eus.rubiconproject.com^
@@ -7496,7 +7234,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：2690 条
+! 📊 本区规则：2578 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -8160,136 +7898,24 @@
 ||ding.cxzudwk.com^
 ||dingyar.top^
 ||diouy9cvtx.xyz^
-||ditorialproce.biz^
-||dj09j5u.cn^
-||djbgfit.com^
-||dklwddl.cn^
-||dl12349.net^
-||dlxxjsh.top^
 ||dmeia.xyz^
-||dmfjeu.xyz^
-||dmvckj.icu^
-||dmxfdp.xyz^
-||dmyrza.com^
-||dnceqzz.icu^
-||dnrf0215.com^
-||dnzmhr.xyz^
 ||doccd.xyz^
-||dodhvug.cn^
-||dohihf.com^
-||doiney.pandasone.com^
-||dojyiu8.com^
-||domcwlxin.360doc.cn^
-||dong.aeimmmj.cn^
-||dongya.org^
-||dosre12.xyz^
-||douyaobuy.com^
-||dpbgnf.xyz^
-||dpijohb.icu^
-||dpw202504.com^
-||dqazwsxd.xyz^
-||dqcgkpp.icu^
-||dqjojx.xyz^
-||drawfxk.com^
-||dreamlikeverse.com^
-||drebz4f.shop^
-||drfvtgbyk.xyz^
-||dsdklnks.com^
-||dshapv.xyz^
-||dsqzk.cn^
-||dstbekdf.xyz^
-||dstbunkfw.xyz^
 ||dstmsz.click^
-||dt243100.com^
-||dtckvpc.cn^
-||dtfyhdghsd.online^
-||dtnaximya.360doc.cn^
-||dtrcw.cc^
-||duyixpy.top^
-||duyvtanrheje.xyz^
-||dvbnmikxh.xyz^
-||dvenkbn.icu^
-||dvnqhdmze.xyz^
-||dvnsdo.com^
-||dvv9dkv.site^
 ||dwibjkdsn.com^
 ||dwuupq.com^
-||dwyngjb.icu^
-||dxlxjvmo.icu^
-||dxwsty.cn^
 ||dxzky.love^
 ||dyeperd.icu^
-||dygtulfe.icu^
-||dyhnbgtsl.xyz^
-||dzfzfv.xyz^
-||dzkwj0y.xyz^
 ||e5nnk.com^
-||eamqbaqzaewwq.top^
-||ebscb0l.xyz^
 ||ebten.xyz^
-||ebuqxsjq.com^
-||eccki.cn^
-||ecoefh.com^
-||ectyet.top^
-||ecwmvlhy.com^
-||ed.gumoda.top^
 ||edg-n2.top^
 ||edgelib.net^
-||edong.link^
-||edoshbw.top^
-||edssnet.changchunets.com^
-||eduizioq.com^
-||eedudwr.cn^
-||eejwvwoo.xyz^
-||eers0cy.com^
-||effectivehealthy.cn^
 ||efusc.com^
-||efvsyhbf.xyz^
 ||eghyahl.cn^
-||egipsbvlgn.xyz^
-||egrent.cn^
-||egsxdp.cn^
-||ehfjup.xyz^
-||ehk.trenhdg.com^
-||eiadf.xyz^
-||eifyeldw.top^
-||eignky.xyz^
-||eileenjaney.com^
-||eiykmtb.cn^
-||ejolul.xyz^
-||elegant-creator.com^
 ||elinvarpayola.com^
-||elsmom.xyz^
-||elsynmlw.fun^
-||eltdeh.top^
-||embnvut.com^
-||emilyz.top^
-||ems.youku.com^
 ||endlesshandbaglinked.com^
-||enennsa.gushiwen.cn^
-||enhad.xyz^
-||entsnotesq.fun^
-||eo.chaungpin.top^
-||eo.dongdm.cn^
 ||epaes.com.cn^
-||epoid.xyz^
-||epoun.top^
-||epxlt.xyz^
 ||eqlidke.cn^
-||ercnrxa.cn^
-||erfskhnpter.xyz^
-||erjiyouhuiquan.com^
-||erlirscid.com^
 ||ert.pengwenli.top^
-||ertgbme.com^
-||erty0yx.com^
-||esanciw.top^
-||esgher.fun^
-||esgher.site^
-||eslbahw.top^
-||estcruden.biz^
-||etienlw.top^
-||etlanaberez.fun^
 ||etregh.fun^
 ||etrvfx.xyz^
 ||euitx.cn^
@@ -10192,7 +9818,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2045 条
+! 📊 本区规则：2025 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -10773,32 +10399,20 @@
 ||dnyzbp.cn^
 ||docs.c-ctrip.com^
 ||domobcdn.com^
-||donchen501.cn^
-||doubanio.top^
 ||down.apps.sina.cn^
 ||dp.im.weibo.cn^
 ||dpbolvw.net^
-||dpjzzgw.cn^
 ||dq06u9lt5akr2.cloudfront.net^
 ||drbdlx.cn^
 ||dreemdmbabys.oss-cn-guangzhou.aliyuncs.com^
-||drenling.vip^
 ||dsbjdeh.cn^
-||dsbt7.com^
 ||dslenggui.com^
 ||dtscout.com^
-||dtsxn.cn^
-||duanyanglun.net^
 ||duier.top^
 ||duodunj.com^
 ||duodutek.com^
-||duxingangtiaoban.com^
-||duyewnf.icu^
 ||dv.amtwcvh.cn^
-||dv.taolingjing.com^
-||dvclw.cn^
 ||dvtednm.cn^
-||dvzk66.cn^
 ||dw-reader.meizu.com^
 ||dwfjtz.xyz^
 ||dwin1.com^
@@ -10811,29 +10425,21 @@
 ||eabids.com^
 ||eblnzoq.cn^
 ||eccbb.com^
-||ecudsc.cn^
 ||edge.api.flagsmith.com^
 ||edge.fullstory.com^
 ||edge.wshttpdns.com^
 ||edimob.com^
-||eexlgyn.cn^
 ||efangcdn.com^
-||eheb8.cn^
 ||ejieban.com^
 ||ekdky.cn^
 ||electric-shop.yaoguo.com^
 ||elevatorpartsbuy.com^
-||elopatchwork.com^
 ||email.getresponse.com^
 ||email.mailgun.net^
 ||emjcd.com^
 ||endowmentoverhangutmost.com^
 ||enl2.96845.com^
-||eo.jinzpeng.cn^
 ||eoyqzzk.cn^
-||eplwgq.cn^
-||eqghuu.com^
-||eqqi.cn^
 ||eraaoec.cn^
 ||err.ifengcloud.ifeng.com^
 ||etahub.com^
@@ -12243,7 +11849,7 @@
 ! ==============================================
 ! 📋 规则来源：茯苓
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：387 条
+! 📊 本区规则：378 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -12394,15 +12000,6 @@
 ||dhfkw.renq.ufyij.cn^
 ||dmaoaikufn2.com^
 ||dnweq5z5g.com^
-||ds4x53xfg4f53gh453h.top^
-||e54.e5449949.vip^
-||e5m2gp.sujev.cn^
-||eeerr1119.zucow.com^
-||eff.005www11w.top^
-||eff14.914-991.icu^
-||ent.djlacgc.top^
-||ent.lpvbupak.shop^
-||erwdesf.com^
 ||f3.1cecn.icu^
 ||f5eecd2.vfyrehthw.top^
 ||f93kls.uuu671.top^
@@ -12636,7 +12233,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：4608 条
+! 📊 本区规则：4607 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||06hkgn0jl3.com^
@@ -14223,7 +13820,6 @@
 ||doubleclick.com^
 ||doubleclick.net^
 ||doublejump.top^
-||doubleverify.cn^
 ||doubleverify.com^
 ||down.paperyy.com^
 ||download.adsage.com^
@@ -17250,7 +16846,7 @@
 ! ==============================================
 ! 📋 规则来源：mphin
 ! 🔗 原始地址：https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt
-! 📊 本区规则：79 条
+! 📊 本区规则：73 条
 ! ==============================================
 ||1377a.xyz^
 ||180zhengkkl.com^
@@ -17282,12 +16878,6 @@
 ||bk23de3dgd.cc^
 ||czd367.com^
 ||dimcxt191r.cn^
-||dsawdsc.com^
-||dshasdzxc.com^
-||dshtyubnjgvmb.com^
-||dy47.live^
-||dysohvv.com^
-||e61auf6t8.cc^
 ||evdbcnk.cn^
 ||f7853.com^
 ||fi11av37.com^
@@ -17498,7 +17088,7 @@
 ! ==============================================
 ! 📋 规则来源：周木木
 ! 🔗 原始地址：https://gitee.com/zjqz/ad-guard-home-dns/raw/master/black-list
-! 📊 本区规则：51 条
+! 📊 本区规则：49 条
 ! ==============================================
 ||1hzopx6nz7.adobe.io^
 ||2ftem87osk.adobe.io^
@@ -17517,10 +17107,8 @@
 ||crs.cr.adobe.com^
 ||dftveb.xn--6krw8b915a62m.com^
 ||dragonparking.com^
-||dui.suiji.red^
 ||dxyeyf6ecy.adobe.io^
 ||dyzt55url8.adobe.io^
-||ergodicitytech.com^
 ||f.8fenxiang.com^
 ||guzg78logz.adobe.io^
 ||gw8gfjbso5.adobe.io^
@@ -17555,7 +17143,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：43 条
+! 📊 本区规则：42 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
@@ -17567,7 +17155,6 @@
 ||apps.iad.apple.com^
 ||cdn.inads.cn^
 ||cn.gdt.qq.com^
-||display-apps-ui-soak.iad.apple.com^
 ||dsp-api-cn.metricslinks.com^
 ||fmiphone-apple.com^
 ||g.fancyapi.com^
