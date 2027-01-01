@@ -7,23 +7,14 @@ audit_rules.py — 规则合并前的自动审计（语法错误 / 规则错误 
   - 语法错误：明显不符合 AdGuard/ABP/hosts 语法的行（全角符号、BOM、残缺规则等）
   - 规则错误：单标签域名、直接封禁公共后缀（如 ||com^、||com.cn^）等
   - 死域名  ：多解析器 DoH 交叉验证（A/AAAA 均 NXDOMAIN）的新增/轮转域名
-  - AI 误杀 ：通过 Magpie 公网网关把域名交给大模型分类，判定为「正常服务 + 高置信」的封禁规则
+  - AI 误杀 ：默认只检查本次新增域名，判定为「正常服务 + 高置信」的封禁规则
 
 所有被判定有问题的原始规则行会整行追加到 data/rules/error.txt，
 merge.py 会按整行精确剔除（黑名单/白名单同时生效）。
+同时把本次新剔除的规则写入 data/audit/removed-YYYY-MM-DD.log，并自动清理 30 天前日志。
 
-环境变量（均可在 workflow 中调整）：
-  MAGPIE_API_KEY     Magpie 调用密钥（未设置则跳过 AI 检测）
-  MAGPIE_API_BASE    默认 http://magpie.916899380.xyz:34250/v1
-  MAGPIE_MODEL       默认 auto/qwen3.8-flash
-  AUDIT_AI           1/0 是否启用 AI 误杀检测（默认 1）
-  AUDIT_AI_SLICE     每次从存量规则轮转抽检的域名数（默认 150，0=关闭）
-  AUDIT_AI_MAX       每次 AI 检测的域名上限（默认 400，防止异常时消耗过多额度）
-  AUDIT_DEAD         1/0 是否启用死域名检测（默认 1）
-  AUDIT_DEAD_SLICE   每次从存量规则轮转抽检的域名数（默认 1000，0=关闭）
-  AUDIT_DEAD_MAX     每次死域名检测的域名上限（默认 2000）
-  AUDIT_FULL         1=全量模式（忽略轮转切片，直接检查全部域名）
-  AUDIT_DRY          1=只生成报告不写 error.txt
+AI 开关：data/rules/ai_audit_switch.txt（on=启用 / off=关闭，改完保存即生效）。
+活动记录：data/audit/removed-YYYY-MM-DD.log 与 tmp/audit-report.md（上传为 artifact）。
 """
 import os
 import re
@@ -42,6 +33,8 @@ TMP_DIR = os.path.join(REPO_ROOT, "tmp")
 ERROR_FILE = os.path.join(REPO_ROOT, "data", "rules", "error.txt")
 REPORT_FILE = os.path.join(TMP_DIR, "audit-report.md")
 SRC_INDEX = os.path.join(TMP_DIR, "src_index")
+AI_SWITCH_FILE = os.path.join(REPO_ROOT, "data", "rules", "ai_audit_switch.txt")
+AUDIT_DIR = os.path.join(REPO_ROOT, "data", "audit")
 
 BEIJING_TZ = datetime.timezone(datetime.timedelta(hours=8))
 
@@ -51,7 +44,7 @@ MAGPIE_MODEL = os.environ.get("MAGPIE_MODEL", "auto/qwen3.8-flash").strip()
 MAGPIE_MODEL_FALLBACK = "auto/glm-5.3-flash"
 
 AUDIT_AI = os.environ.get("AUDIT_AI", "1") != "0"
-AUDIT_AI_SLICE = int(os.environ.get("AUDIT_AI_SLICE", "150") or "0")
+AUDIT_AI_SLICE = int(os.environ.get("AUDIT_AI_SLICE", "0") or "0")
 AUDIT_AI_MAX = int(os.environ.get("AUDIT_AI_MAX", "400") or "0")
 AUDIT_DEAD = os.environ.get("AUDIT_DEAD", "1") != "0"
 AUDIT_DEAD_SLICE = int(os.environ.get("AUDIT_DEAD_SLICE", "1000") or "0")
@@ -59,6 +52,7 @@ AUDIT_DEAD_MAX = int(os.environ.get("AUDIT_DEAD_MAX", "2000") or "0")
 AUDIT_FULL = os.environ.get("AUDIT_FULL", "0") == "1"
 AUDIT_DEAD_MIN = int(os.environ.get("AUDIT_DEAD_MIN", "3") or "3")
 AUDIT_DRY = os.environ.get("AUDIT_DRY", "0") == "1"
+AUDIT_LOG_DAYS = int(os.environ.get("AUDIT_LOG_DAYS", "30") or "30")
 
 # 常见公共后缀（直接封禁整条后缀属于严重规则错误）
 PUBLIC_SUFFIXES = {
@@ -120,6 +114,65 @@ def load_src_index():
             if len(parts) >= 2:
                 mapping[parts[0]] = parts[1]
     return mapping
+
+
+def ai_switch_on():
+    """读取仓库内 AI 开关文件 data/rules/ai_audit_switch.txt（on=启用 / off=关闭）。"""
+    try:
+        if os.path.exists(AI_SWITCH_FILE):
+            with open(AI_SWITCH_FILE, "r", encoding="utf-8-sig", errors="replace") as f:
+                for line in f:
+                    t = line.strip().lower()
+                    if not t or t.startswith("#"):
+                        continue
+                    return t not in ("off", "0", "false", "no", "关", "关闭")
+    except Exception:  # noqa: BLE001
+        pass
+    return True
+
+
+def append_removed_log(new_lines, remove_lines):
+    """把本次新剔除的规则写入 data/audit/removed-YYYY-MM-DD.log。"""
+    try:
+        os.makedirs(AUDIT_DIR, exist_ok=True)
+        day = datetime.datetime.now(BEIJING_TZ).strftime("%Y-%m-%d")
+        path = os.path.join(AUDIT_DIR, f"removed-{day}.log")
+        is_new = not os.path.exists(path)
+        with open(path, "a", encoding="utf-8") as f:
+            if is_new:
+                f.write(f"# 666 规则剔除日志 {day}\n")
+                f.write("# 时间（北京时间）\t规则行\t原因\n")
+            ts = now_str()
+            for line in new_lines:
+                reason = str(remove_lines.get(line, "")).replace("\t", " ").replace("\n", " ")
+                f.write(f"{ts}\t{line}\t{reason}\n")
+        log(f"剔除日志已写入 {path}（新增 {len(new_lines)} 条）")
+    except Exception as e:  # noqa: BLE001
+        log(f"写剔除日志失败: {e}")
+
+
+def cleanup_old_logs():
+    """删除超过保留天数（默认 30 天）的 removed-*.log。"""
+    if not os.path.isdir(AUDIT_DIR):
+        return
+    cutoff = datetime.date.today() - datetime.timedelta(days=AUDIT_LOG_DAYS)
+    removed = 0
+    for name in os.listdir(AUDIT_DIR):
+        m = re.match(r"^removed-(\d{4}-\d{2}-\d{2})\.log$", name)
+        if not m:
+            continue
+        try:
+            day = datetime.date.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if day < cutoff:
+            try:
+                os.remove(os.path.join(AUDIT_DIR, name))
+                removed += 1
+            except OSError:
+                pass
+    if removed:
+        log(f"已清理过期剔除日志 {removed} 个（保留 {AUDIT_LOG_DAYS} 天）")
 
 
 def validate_rule(s):
@@ -617,9 +670,12 @@ def main():
         else:
             log("可用 DoH 解析器不足 2 个，跳过死域名检测")
 
-    # 2) AI 误杀检测（新增域名优先 + 存量轮转抽样）
+    # 2) AI 误杀检测（默认只检查新增域名，避免存量轮转消耗额度过高）
+    ai_enabled = AUDIT_AI and ai_switch_on()
+    if AUDIT_AI and not ai_enabled:
+        log("AI 开关文件为 off，跳过 AI 误杀检测")
     ai_domains = []
-    if AUDIT_AI:
+    if ai_enabled:
         candidates = [d for d in all_domains if "*" not in d and "?" not in d and "." in d]
         if AUDIT_FULL:
             ai_domains = candidates
@@ -637,7 +693,7 @@ def main():
                 keep += [d for d in ai_domains if d not in new_set][:remain]
             ai_domains = keep
         ai_domains = sorted(set(ai_domains))
-    misblock, ai_meta = run_ai_check(ai_domains) if AUDIT_AI else ({}, {"checked": 0})
+    misblock, ai_meta = run_ai_check(ai_domains) if ai_enabled else ({}, {"checked": 0})
 
     # 3) 汇总需要剔除的原始规则行
     remove_lines = {}  # line -> reason
@@ -668,7 +724,7 @@ def main():
 
     log(f"本次需剔除规则 {len(remove_lines)} 条，其中新增写入 error.txt {len(new_error_lines)} 条")
 
-    # 4) 写入 error.txt
+    # 4) 写入 error.txt 与每日剔除日志
     if new_error_lines and not AUDIT_DRY:
         with open(ERROR_FILE, "a", encoding="utf-8") as f:
             # 确保文件末尾有换行
@@ -676,6 +732,10 @@ def main():
             for line in new_error_lines:
                 f.write(line + "\n")
         log(f"已追加 {len(new_error_lines)} 条到 error.txt")
+        append_removed_log(new_error_lines, remove_lines)
+
+    if not AUDIT_DRY:
+        cleanup_old_logs()
 
     # 5) 生成报告
     elapsed = time.time() - begin
@@ -692,6 +752,9 @@ def main():
     lines.append(f"- AI 判定严重误杀：{len(misblock)} 个")
     lines.append(f"- 本次剔除规则总数：{len(remove_lines)}，"
                  f"新写入 error.txt：{len(new_error_lines)}")
+    lines.append(f"- AI 检测开关：{'启用' if ai_enabled else '关闭'}，"
+                 f"模式：{'仅新增域名' if AUDIT_AI_SLICE <= 0 and not AUDIT_FULL else '新增+存量轮转/全量'}")
+    lines.append(f"- 剔除日志：data/audit/removed-YYYY-MM-DD.log（自动清理 {AUDIT_LOG_DAYS} 天前的日志）")
     lines.append(f"- 提示：非本地 IP 的 hosts 映射行 {stats['hosts_other_ip']} 条、"
                  f"顶级域通配规则 {stats['wildcard_tld']} 条（仅提示，未自动删除）")
     lines.append(f"- 总耗时：{elapsed:.1f}s\n")
