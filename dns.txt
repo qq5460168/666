@@ -2,28 +2,28 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-02 03:19:04（北京时间）
-! Total count: 17201
+! Last Updated: 2027-01-02 12:14:01（北京时间）
+! Total count: 16846
 
 ! ────────────── 来源汇总 ──────────────
-!      7085 条  补充(Who520)
-!      2566 条  大萌主
-!      2023 条  本地补充(data/rules/adblock.txt)
-!       378 条  茯苓
-!      4602 条  5460
-!        73 条  mphin
-!       154 条  秋风规则
+!      6967 条  补充(Who520)
+!      2400 条  大萌主
+!      2001 条  本地补充(data/rules/adblock.txt)
+!       336 条  茯苓
+!      4600 条  5460
+!        72 条  mphin
+!       153 条  秋风规则
 !        49 条  周木木
-!        38 条  晴雅
+!        36 条  晴雅
 !       129 条  DD
-!       102 条  AdRules DNS Filter
+!       101 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
 
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：7085 条
+! 📊 本区规则：6967 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -6350,64 +6350,36 @@
 ||vip.cainiaofx.com^
 ||vip.hyz86.com^
 ||vip.id528.com^
-||vip.jindu179.com^
 ||vip.mall044.com^
 ||vip.media8.cn^
-||vip.pinghuhome.com^
 ||vip.qqxwf.com^
 ||vip.zhuba8.com^
 ||vipads.cn^
-||vista.tgbus.com^
-||vista.tgbusdata.cn^
 ||visualscience.external.bbc.co.uk^
-||vj.x-ssp.com^
 ||vj0.42422277.com^
-||vjcyehtqm9.me^
-||vl8c4g7tmo.me^
-||vmzqwz.cn^
-||vn543.com^
-||vns800600.net^
 ||voiceads.com^
 ||voicefive.com^
-||voila.refr.adgtw.orangeads.fr^
-||vol.lflili.com^
 ||vpon.com^
-||vps.inte.sogou.com^
 ||vs.funshion.com^
-||vs19.gzcu.u3.ucweb.com^
 ||vsnoon.com^
-||vt.bjhdonline.com^
-||vtale.org^
 ||vupload.duowan.com^
-||vvlog.moviebox.baofeng.com^
 ||vvv.ieduw.com^
-||vvvulqn7.com^
 ||vwkhdi.cn^
-||vwws6.net^
-||vz-cdn.contentabc.com^
-||vz-cdn.trafficjunky.net^
 ||w.bobocn.cn^
 ||w.cube3d.cn^
 ||w.gdown.baidu.com^
-||w.homes.yahoo.net^
-||w.jscsd.cn^
 ||w.m.taobao.com^
 ||w.punchbox.org^
 ||w.sharethis.com^
 ||w.waacorp.com^
-||w.werpig.com^
-||w.x.baidu.com^
 ||w.xiaopiaoyou.com^
 ||w.yamaidei.cn^
 ||w.yinyuehu.cn^
-||w.ymapp.com^
 ||w1.diaoyou.com^
 ||w2528.com^
 ||w3.yinyuehu.cn^
 ||w3989.com^
-||w5sac788c1.360doc.cn^
 ||w6061.move7.com^
-||w65p.com^
 ||w88.go.com^
 ||wallet.advcash.com^
 ||wan.2345.com^
@@ -6416,39 +6388,21 @@
 ||wan.youku.com^
 ||wancai.com^
 ||wanfeng1.com^
-||wangdaizao.com^
 ||wangdq.com^
-||wangmeng.sogou.com^
-||wangsufast.com^
 ||wanproxy.127.net^
 ||wantaico.com^
-||wantfour.com^
-||wap.114so.cn^
 ||wap.138lm.com^
-||wap.bytdzsw.com^
-||wap.cmgame.com^
-||wap.moad.cn^
 ||wap.tanwan.com^
-||wap.txwdn.com^
 ||wap.wooboo.com.cn^
 ||wap001.bytravel.cn^
-||wap3.ucweb.com^
 ||wapadv.com^
 ||wappv.zol.com.cn^
 ||waps.cn^
-||wapscdn.wapx.cn^
-||wapssl.ff113300.com^
 ||wapx.cn^
 ||wapx.com^
 ||wax.weibo.com^
-||wax.weibo.com.cn^
-||wazero.online^
 ||wbwl.houyi.baofeng.net^
 ||wd-edge.sharethis.com^
-||wda.ydt.com.cn^
-||wdgsl.com^
-||wds.inte.sogoucdn.com^
-||wdzsb.com.cn^
 ||we.tm^
 ||weareqy.com^
 ||web.900.la^
@@ -6459,137 +6413,74 @@
 ||web.sogou.com^
 ||webd.home.news.cn^
 ||webdissector.com^
-||webkooo.com^
-||weblb-wg.gslb.spotify.com^
 ||webmaster.extabit.com^
 ||webp2p.letv.com^
-||websd8.com^
 ||webstat.ws.126.net^
 ||webterren.com^
 ||webtrends.yccdn.com^
 ||wedolook.com^
 ||weibomingzi.com^
-||weiguizhizuo.com^
-||weiqiqu.cn^
 ||weishi.baidu.com^
-||weixiangzu.cn^
 ||weixin.renrenying.com^
-||weixinvip.ren^
-||weld.iefsf.com^
 ||weld.uunice.com^
 ||weld830.uunice.com^
-||weldc1.021ye.com^
-||werpig.com^
-||weyyae.com^
-||wgie.0z5jn.cn^
-||wgnlz.com^
-||wgnmp.com^
 ||whafwl.com^
 ||whalecloud.com^
-||whcrdz.com^
 ||whistleout.s3.amazonaws.com^
 ||whn.star-media.cn^
-||whpxy.com^
-||whu.cwpush.com^
 ||whytoss.com^
 ||widget.criteo.com^
-||widget.crowdignite.com^
 ||widget.directory.dailycommercial.com^
-||widget.kelkoo.com^
 ||widget.raaze.com^
 ||widget.searchschoolsnetwork.com^
-||widget.shopstyle.com.au^
 ||widget.solarquotes.com.au^
 ||widgets.amung.us^
 ||widgets.comcontent.net^
-||widgets.realestate.com.au^
-||widnd.dajiadou6.com^
-||wifiapi01.51y5.net^
 ||wifiapi02.51y5.net^
-||wifijia.net^
-||wifishow.ggsafe.com^
-||wikigifth.com^
 ||winads.cn^
-||winasdaq.com^
 ||winbaicai.com^
-||windcdna.com^
-||wine-api.net^
 ||winlinebet.ru^
-||winvestern.com.cn^
 ||wip3.adobe.com^
-||wisepush.video.baidu.com^
 ||wixstatic.com^
 ||wiyun.com^
-||wjguc.com^
 ||wka8.com^
-||wkanc.com^
-||wl.51taifu.com^
 ||wl.eastlady.cn^
 ||wl.houyi.baofeng.net^
 ||wlkpa.cn^
 ||wlneteller.adsrv.eacdn.com^
 ||wlpinnaclesports.eacdn.com^
 ||wm.20150.net^
-||wm.69shi.cn^
 ||wm.baidu.com^
 ||wm.lrswl.com^
 ||wm.mipcdn.com^
-||wmcdn.qtmojo.cn^
 ||wo.iuni.com.cn^
-||wo685.com^
-||woaizhongguo.cdn111222.com^
-||wodhid.com^
 ||wole.us^
-||womenbaby.com^
 ||womenwan.com^
 ||wooboo.com.cn^
 ||woopra.com^
 ||wootric.com^
 ||worldh5.gamehz.cn^
 ||wowanalytics.co.uk^
-||wowips.com^
 ||wpadmngr.com^
 ||wpc.32df9.rhocdn.net^
 ||wpncdn.com^
-||wpwdf.com^
 ||wqmobile.com^
-||wqqsa.puzihua.com^
-||wqsph.net^
-||wrvdmh.cn^
 ||ws.ksmobile.net^
 ||ws.progrss.yahoo.com^
-||ws1.datouniao.com^
 ||ws2.cootekservice.com^
-||ws2.datouniao.com^
-||ws341.com^
-||ws7j.com^
 ||wsgblw.com^
-||wshufa.com^
-||wsoe.kwiago.com^
-||wsp.marketgid.com^
-||wss.haoyundmn.com^
-||wstztt.com^
-||wtcpm.com^
-||wth.lenovomm.com^
-||wtpn.twenga.co.uk^
-||wtpn.twenga.de^
-||wtrace.cmgame.com^
 ||wu65.com^
 ||wudang05.com^
-||wuliao.epro.sogou.com^
 ||wuliao.ganji.cn^
 ||wuliao.juqingba.cn^
 ||wumii.cn^
 ||wumii.com^
-||wuqdebjfhjas.bid^
-||wuwho.cn^
 ||ww.xiaopiaoyou.com^
 ||ww10.onetad.com^
 ||ww101.onetad.com^
 ||ww11.onetad.com^
 ||ww12.onetad.com^
 ||ww13.onetad.com^
-||ww202.keyyou.net^
 ||ww202.onetad.com^
 ||ww251.smartadserver.com^
 ||ww34.onetad.com^
@@ -6599,22 +6490,13 @@
 ||ww366.onetad.com^
 ||ww78.onetad.com^
 ||ww8.onetad.com^
-||ww881.smartadserver.com^
 ||ww9.onetad.com^
-||wwis-dubc1-vip60.adobe.com^
 ||wwv.onetad.com^
-||www-777563.com^
 ||www.avple.video^
 ||www2.xinmin.cn^
 ||www6.smartadserver.com^
 ||www8.xitek.com^
-||www9.effectivemeasure.net^
 ||www9.enet.com.cn^
-||www91.intel.com^
-||wwwokzyzy.com^
-||wwww.495495.com^
-||wwww.551144.com^
-||wwww.640640.com^
 ||wwww.649649.com^
 ||wx.houyi.baofeng.net^
 ||wx.paigu.com^
@@ -7114,7 +6996,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：2566 条
+! 📊 本区规则：2400 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -9134,193 +9016,27 @@
 ||vidwkd.com^
 ||viewyentreat.guru^
 ||vijnhyru.xyz^
-||viplp.top^
-||viroffyy.com^
 ||vizacasa.xyz^
-||vkjqbb.xyz^
-||vkjsnvk.com^
-||vktztp.xyz^
 ||vlujojf.icu^
-||vmbzhfh.cn^
-||vmdlxj.xyz^
-||vnfjsus.xyz^
-||vnfsbl.xyz^
-||vokmhydy.xyz^
-||vokwlch.xyz^
-||volgreal.com^
-||vpubmi.com^
-||vreephay.com^
-||vrlvnz.xyz^
-||vswswlz.icu^
-||vtvnnl.xyz^
-||vucve6is.icu^
-||vueegqt.xyz^
-||vugjyr.icu^
-||vuhidf.cn^
-||vulrxr.xyz^
-||vuyibsm.icu^
-||vv.nettierbrakier.com^
-||vvdzucs.cn^
-||vvfht.fun^
 ||vvwuqxp.icu^
-||vvxhth.xyz^
-||vwfppr.xyz^
-||vwtjvd.xyz^
-||vxcewh.cn^
-||vxhtxt.xyz^
-||vxinzheng.xyz^
-||vyreat.icu^
-||vzeuvcdi.icu^
-||vzttq.brfvyrrp.com^
 ||vzvvifw.cn^
-||w.bnlg.fun^
-||w41.i7x3.fun^
-||wagzqhq.cn^
-||waizongguan.net^
-||wangxialin.top^
-||wangyq.ltd^
-||wap.gxzhshop.com^
-||wap2.laogu.wang^
-||wasaidailian.com^
-||wazveqv.xyz^
 ||wbesryx.cn^
-||wbupbv.com^
-||wbvfj.xyz^
-||wcdc5.com^
-||wcehko.juankh.com^
-||wcv68kw.com^
-||wddsva0.com^
-||wdswgjn.cn^
-||wdzwd.xyz^
-||websitequan.com^
-||wedvmr.xyz^
-||wefoidnknsl.net^
 ||weitietl.com^
 ||weixin.qq.huigun.top^
-||wenjinsai.top^
-||wenluoxi.com^
-||werois.com^
 ||wesat.cn^
 ||wewubuwgz.com^
-||wfndponfd.com^
-||wgoeisdnlk.com^
 ||wgwt5p8.com^
-||whe0nqk.icu^
-||wiczcu.xyz^
-||winniephc.com^
 ||wipbbok.com^
-||wipew.com^
-||wkrcbszi.xyz^
-||wlgxaij.cn^
-||wlsyuule.cam^
-||wmqfey.com^
-||wn80drk.shop^
 ||wnzle.com^
-||wof.matchkj.com^
-||wogukcd.xyz^
-||wohewodejxp.top^
-||wonderhsjnsd.com^
-||worjeklmq.com^
-||worlderva.com^
-||wpoarjokzgi.com^
-||wqdro6us.icu^
-||wqnggnse.fun^
-||wrpsouf.cn^
-||wrth.cn^
-||wschao.xyz^
-||wsdfame.com^
-||wshlcgj.com^
-||wslbahe.top^
-||wsnew.cn^
-||wtiaw.top^
-||wtienle.top^
 ||wukongtongji.com^
-||wuplexv.cn^
 ||wuqwruavhah.in^
-||wvyqks.xyz^
-||wwggnaw.xyz^
-||wwgqqq.com^
-||wwkh9ku.xyz^
-||www.200ps.com^
-||www.3aym.cn^
-||www.abblm.com^
-||www.ad5lm.net^
-||www.afmykaa.com^
-||www.anbdd19.xyz^
-||www.baidumanager.club^
-||www.bibilm.com^
-||www.bjjabc.com^
 ||www.bjjxsb.net^
-||www.bl2030.com^
-||www.dahe6f.com^
-||www.dayangfa.com^
-||www.dgtauto.com^
-||www.diyuxa.com^
-||www.dknindsl.com^
-||www.doca182.com^
-||www.geodeep.org^
-||www.govchengdu.cn^
-||www.govguangxi.cn^
-||www.govguilin.cn^
-||www.govguiyang.cn^
-||www.govhangzhou.cn^
-||www.govhebie.cn^
-||www.govjieyang.cn^
-||www.govlihu.cn^
-||www.govshenzhen.cn^
-||www.govxian.cn^
-||www.govxinjing.cn^
-||www.govyunfu.cn^
-||www.govyunnan.cn^
-||www.govzhajian.cn^
-||www.hiweha.com^
-||www.hlgglm.com^
-||www.ibgdd67.top^
-||www.ilaohuyou.xyz^
-||www.jacklm1.com^
-||www.jacklm3.com^
-||www.kcc4445.top^
-||www.kowqd3.top^
-||www.kowqd9.top^
-||www.kukulm.com^
-||www.lm661.com^
-||www.lmlmvip.com^
-||www.mdfsbn.com^
-||www.mitao17.com^
-||www.moneyziyouwm.com^
-||www.pcuois.com^
-||www.pksanb.com^
 ||www.ppslsa.com^
-||www.qinlinghe.com^
-||www.qkixi.com^
-||www.qlspx.com^
-||www.qsixi.com^
-||www.qwupoq.com^
-||www.rdezbie.com^
-||www.renrenhaigou.com^
-||www.seainan333.com^
-||www.seinse27.com^
-||www.sioccu.com^
-||www.soviewo.com^
 ||www.t5wm.cc^
-||www.tctakoh.com^
-||www.tfaftemail.com^
 ||www.uerlqe.com^
-||www.ufndsm.com^
-||www.valadygators.com^
-||www.vbnm888.com^
-||www.vmsal.vip^
-||www.wqddq.com^
-||www.wqetqi.vip^
-||www.xiewje.com^
 ||www.xingpingmaoyi.cn^
-||www.xiuxiu4.one^
 ||www.yuyue008.cn^
-||www.ywquyq.com^
-||www.zbinview.com^
-||www.zhangjiyi.top^
 ||www.zhaohainan.cn^
-||wwxufo.com^
 ||wx.uc.downcdn.top^
 ||wxddid.cn^
 ||wxdqgmr.cn^
@@ -9686,7 +9402,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2023 条
+! 📊 本区规则：2001 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -11418,7 +11134,6 @@
 ||vipxyajs.data.kuiniuca.com^
 ||vlgkotr.cn^
 ||vmgikpw.com^
-||vnvmif.cn^
 ||voiceads.cn^
 ||volces.com^
 ||volcsiriusbd.com^
@@ -11427,29 +11142,20 @@
 ||vortex.data.microsoft.com^
 ||vpsgu.cn^
 ||vqoorz.cn^
-||vqyzdzcg.shop^
 ||vrr.name^
 ||vtqccm.com^
 ||vujzkkz.cn^
 ||vwo.com^
-||vxhsj.cn^
-||vyye.cn^
 ||wap.bntxt.com^
-||wdpkx.cn^
-||webmine.cz^
 ||webminepool.com^
 ||webminerpool.com^
 ||webnappy.com^
 ||webvisor.com^
 ||wegowan.com^
 ||weifengtianxia.com^
-||weiyaonuo.co^
 ||weizhenwx.com^
 ||wejianzhan.com^
 ||wensixuetang.com^
-||wewlkq.com^
-||whwxxny.com^
-||whyfate.cn^
 ||widow5blackfr.com^
 ||wificheck.cn^
 ||wkanx.com^
@@ -11458,25 +11164,20 @@
 ||wlog.ksapisrv.com^
 ||wmlog.meituan.com^
 ||wmxke.com^
-||wn68din.cn^
 ||wo1990.com^
 ||wowreality.info^
-||wpcihg.com^
 ||wpwpquse.cn^
 ||wqdwork.com^
 ||wqshui.com^
 ||wrapper-api.sp-prod.net^
 ||ws-na.amazon-adsystem.com^
-||wsacjdg.cn^
 ||wsyhn.com^
 ||wubizigeng.com^
 ||wuliao.jingyanben.com^
 ||wup.imtt.qq.com^
-||wuuorz.cn^
 ||www.16m.cc^
 ||www.517xx.com^
 ||www.99tianxin.com^
-||www.abcdlm.com^
 ||www.antailianmeng.com^
 ||www.awin1.com^
 ||www.ceseasons.com^
@@ -11488,17 +11189,14 @@
 ||www.jianpian.vip^
 ||www.jipinyouwu.com^
 ||www.jmine.cn^
-||www.kanglingjiu.com^
 ||www.leibish.com^
 ||www.livemz.com^
 ||www.lookit.tw^
-||www.lthwsj.com^
 ||www.mqhzdl.com^
 ||www.opgame.me^
 ||www.ostlon.com^
 ||www.q4ee.top^
 ||www.qqads.com^
-||www.repyua.com^
 ||www.s184.com^
 ||www.smtlm.cc^
 ||www.ttyyuuoo.com^
@@ -11506,15 +11204,11 @@
 ||www.werwzd1.com^
 ||www.wndlkj.com^
 ||www.wowostar.cn^
-||www.wyxcb6.top^
-||www.xaqsl.com^
 ||www.xihufe.com^
 ||www.xjwrq.com^
 ||www.xpdyqax.cn^
 ||www.ynxjf.com^
-||www.youzonggw.com^
 ||www.yueyuego.com^
-||www.yymh1113.com^
 ||www3.smartadserver.com^
 ||wxcjgg.cn^
 ||wximg.wxs.qq.com^
@@ -11715,7 +11409,7 @@
 ! ==============================================
 ! 📋 规则来源：茯苓
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：378 条
+! 📊 本区规则：336 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -12006,59 +11700,17 @@
 ||v27rdv-oswguv4f0j2t-007.pmwgmg.cn^
 ||vds82e.sejqb.com^
 ||video.mnaspm.com^
-||vj9cq8.mpyisx.cn^
-||vm0c.tbl1444klf.cc^
 ||wbrb.japaneast.cloudapp.azure.com^
-||web.g6ra.live^
 ||web3.0.page.live18.club^
-||wed1.fxqzaoa.cn^
-||wed12.fxqzaoa.cn^
 ||wnymfqnrzp6.com^
 ||wpy.jsak634.vip^
 ||wrx.lesson99.com^
-||wuk.91c0218.top^
-||ww-7o1-0h.os.23v7m9.cc^
-||ww.wcav495.vip^
-||www.002st.top^
-||www.150amqtkk.top^
-||www.150ixesut.top^
-||www.199221.top^
-||www.35609731.xyz^
 ||www.437944.xyz^
-||www.a50xf.com^
 ||www.aitongji.vip^
-||www.btebgl.xyz^
-||www.dbhsgxh.com^
-||www.djijrsh270.vip^
-||www.gg86639.vip^
-||www.hovcu4.top^
-||www.hxkyuwr1040.vip^
 ||www.ikesepsckslp.cn^
-||www.iwttbz.xyz^
-||www.jtlopk.xyz^
-||www.kca8531.cc^
-||www.kdu4127.cc^
-||www.kp12a.top^
-||www.ky6895.com^
-||www.leslfm.top^
-||www.liwbei.cn^
-||www.lkdgip.xyz^
-||www.mnogri.xyz^
-||www.nleljf.xyz^
-||www.ocfgaa.xyz^
-||www.ompkcy255.vip^
 ||www.pufren.xyz^
-||www.qd3bcdn1130.top^
-||www.qhmxwux.com^
-||www.qqssvyk368.vip^
-||www.realpr.xyz^
-||www.v6hfl4.top^
-||www.vexd8.com^
-||www.wcnwvz.xyz^
 ||www.xhslg84.vip^
 ||www.xhsyt90.cc^
-||www.xybnim.xyz^
-||www.yinghua005.sbs^
 ||wyd628.pevdwb.cn^
 ||xbax.dt64g8m.pro^
 ||xc105.kpmbl.cn^
@@ -12099,7 +11751,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：4602 条
+! 📊 本区规则：4600 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||06hkgn0jl3.com^
@@ -16333,7 +15985,6 @@
 ||vpic-cover.puui.qpic.cn^
 ||vpic.video.qq.com^
 ||vptosc3zro.com^
-||vqq.admaster.com.cn^
 ||vr.gdt.qq.com^
 ||vres.kkys5.com^
 ||vres.kkys6.com^
@@ -16377,7 +16028,6 @@
 ||wanchuweilai.com^
 ||wangmeng.baidu.com^
 ||wanyol.com^
-||wap.mpush.qq.com^
 ||wapwbclick.mobile.sina.cn^
 ||watch.advertising.speed.cdn.vip.xunlei.com^
 ||watson.live.com^
@@ -16707,7 +16357,7 @@
 ! ==============================================
 ! 📋 规则来源：mphin
 ! 🔗 原始地址：https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt
-! 📊 本区规则：73 条
+! 📊 本区规则：72 条
 ! ==============================================
 ||1377a.xyz^
 ||180zhengkkl.com^
@@ -16775,7 +16425,6 @@
 ||tczyt8.cn^
 ||tyrwtm.com^
 ||vidsmoon.online^
-||vta3vy85f.cc^
 ||wxebdv2te.vip^
 ||xutmnla.cn^
 ||yhfophk.com^
@@ -16786,7 +16435,7 @@
 ! ==============================================
 ! 📋 规则来源：秋风规则
 ! 🔗 原始地址：https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! 📊 本区规则：154 条
+! 📊 本区规则：153 条
 ! ==============================================
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -16934,7 +16583,6 @@
 ||v.adintl.cn^
 ||vd6.l.qq.com^
 ||vs.biz.weibo.com^
-||w1.askwai.com^
 ||wbapp.uve.weibo.com^
 ||wxaintpcos.wxqcloud.qq.com.cn^
 ||xadsmartget.adgain.cn^
@@ -17001,7 +16649,7 @@
 ! ==============================================
 ! 📋 规则来源：晴雅
 ! 🔗 原始地址：https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
-! 📊 本区规则：38 条
+! 📊 本区规则：36 条
 ! ==============================================
 ||activity.inads.cn^
 ||ad-monitor.huya.com^
@@ -17037,8 +16685,6 @@
 ||view-apple.com^
 ||wallpaper-1258344696.file.myqcloud.com^
 ||whjzjx.cn^
-||www.fmiphone-apple.com^
-||www.view-apple.com^
 ||xiaoshuo.km.com^
 ||zhcm.gocdna.cn^
 
@@ -17180,7 +16826,7 @@
 ! ==============================================
 ! 📋 规则来源：AdRules DNS Filter
 ! 🔗 原始地址：https://raw.githubusercontent.com/Cats-Team/dns-filter/main/abp.txt
-! 📊 本区规则：102 条
+! 📊 本区规则：101 条
 ! ==============================================
 ||ad.10010.com^
 ||ad.daum.net^
@@ -17281,7 +16927,6 @@
 ||union.360.cn^
 ||unityads.unitychina.cn^
 ||uyunad.com^
-||webstat.kuwo.cn^
 ||xhcdn.com^
 ||ys-log-upload-os.hoyoverse.com^
 
