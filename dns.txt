@@ -2,20 +2,20 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2027-01-02 12:14:01（北京时间）
-! Total count: 16846
+! Last Updated: 2027-01-03 01:45:56（北京时间）
+! Total count: 16458
 
 ! ────────────── 来源汇总 ──────────────
-!      6967 条  补充(Who520)
-!      2400 条  大萌主
-!      2001 条  本地补充(data/rules/adblock.txt)
-!       336 条  茯苓
-!      4600 条  5460
-!        72 条  mphin
+!      6819 条  补充(Who520)
+!      2213 条  大萌主
+!      1975 条  本地补充(data/rules/adblock.txt)
+!       317 条  茯苓
+!      4597 条  5460
+!        70 条  mphin
 !       153 条  秋风规则
-!        49 条  周木木
+!        48 条  周木木
 !        36 条  晴雅
-!       129 条  DD
+!       127 条  DD
 !       101 条  AdRules DNS Filter
 !         2 条  liwenjie119
 ! ────────────────────────────────────────
@@ -23,7 +23,7 @@
 ! ==============================================
 ! 📋 规则来源：补充(Who520)
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/Who520/refs/heads/main/Other%20rules/Replenish.txt#补充
-! 📊 本区规则：6967 条
+! 📊 本区规则：6819 条
 ! ==============================================
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
@@ -2834,25 +2834,15 @@
 ||gamecenter.iqiyi.com^
 ||gamex.mobile.youku.com^
 ||ganjituiguang.ganji.com^
-||gao.ynet.com^
 ||gateway.fortunelounge.com^
 ||gateways.s3.amazonaws.com^
-||gc.keefung-zs.com^
-||gcapi.sy.kugou.com^
 ||gcdn.2mdn.net^
 ||gclick.cn^
-||gcs1.cn^
-||gd.cnhange.cn^
 ||gd.jqgc.com^
-||gd.vodtw.com^
 ||gdbly.com^
-||gdgy56.com^
-||gdskywings.com^
-||gdsqwy.org^
 ||gdyn.cnn.com^
 ||ge95.com^
 ||geili.co^
-||geiyujieda.com^
 ||gentags.com^
 ||geo.cliphunter.com^
 ||geo.connexionsecure.com^
@@ -2864,84 +2854,46 @@
 ||geobanner.alt.com^
 ||geobanner.friendfinder.com^
 ||geobanner.passion.com^
-||geobanner.socialflirt.com^
 ||geoshopping.nzherald.co.nz^
-||geryi.com^
-||get.thefile.me^
 ||get3.adobe.com^
-||getnormalizedurl.com^
-||gewuwen.com^
 ||gf108.com^
-||gf1352.com^
 ||gfd80.com^
-||gfh.ahfzly.com^
 ||gfx.infomine.com^
-||gg.0598yu.com^
-||gg.5173.com^
 ||gg.51cto.com^
-||gg.amblrgg.live^
 ||gg.anqu.com^
 ||gg.blueidea.com^
 ||gg.cs090.com^
-||gg.dsxdn.com^
 ||gg.gao7.com^
 ||gg.haianw.com^
 ||gg.huangye88.com^
 ||gg.jkmeishi.com^
-||gg.jtertp.com^
 ||gg.meitu.com^
-||gg.ptfish.com^
 ||gg.sonhoo.com^
-||gg.stargame.com^
-||gg.uuu9.com^
 ||gg.vidown.cn^
 ||gg.xywy.com^
-||gg.yxdown.com^
 ||gg.zhongyao1.com^
-||gg0376.com^
 ||gg1.yszyz.com^
-||gg2.51cto.com^
-||gg2.dss9927.com^
-||gg3.51cto.com^
 ||gg570.com^
 ||gg86.pinggu.org^
 ||gg8888.cnfol.com^
 ||ggb.douguo.com^
 ||ggcode.2345.com^
-||ggdoubi.com^
-||ggg.zj.com^
 ||ggle.lywf.me^
 ||ggmm777.com^
-||ggmmqq.com^
-||ggr.yxdown.com^
 ||ggs.myzaker.com^
-||ggsfq.com^
 ||ggw.gusuwang.com^
 ||ggw.watertu.com^
 ||ggxt.net^
-||gi.xi.gxabj.com^
-||gif.lu.sogoucdn.com^
 ||gimg.baidu.com^
 ||gimg.bitauto.com^
 ||giocdn.com^
 ||girlcc.cc^
-||gj500.com^
-||gjghy.com^
-||gjreg.code.weddingeeos.com^
-||glasszz.com^
 ||gload.adhood.com^
-||global.msads.net^
 ||global.ymtracking.com^
-||gm682.com^
 ||gma1.com^
-||gmota.g188.net^
 ||gmtdmp.mookie1.com^
 ||go-mpulse.net^
-||go.gogolm.xyz^
-||go.gotourl.xyz^
-||go.gotourls.bid^
 ||go.hangzhou.com.cn^
-||go.onclasrv.com^
 ||go.util.zlibs.com^
 ||go2cloud.org^
 ||godloveme.cn^
@@ -2950,73 +2902,38 @@
 ||good.ta80.com^
 ||googlecommerce.com^
 ||googletagservices.com^
-||goolpter.com^
-||gopig.io^
 ||gosquared.com^
-||goto.sogou.com^
 ||goto.www.iciba.com^
 ||gotourl.xyz^
-||goufanli100.com^
-||goupaoerdai.com^
 ||gouwubang.com^
 ||gouzhibao.cn^
 ||govgift.com^
 ||govids.net^
 ||gp.jstv.com^
-||gpydym.cn^
-||gqswg.com^
 ||grand.ele.me^
 ||green.erne.co^
-||greenhouseglobal.cn^
-||greenxfs.down.123ch.cn^
 ||gridsum.com^
 ||gridsumdissector.cn^
-||groupa.onlylady.com^
 ||growingio.com^
 ||gs307.com^
-||gscxs.cn^
-||gso0.com^
 ||gstat.bitauto.com^
 ||gt.yy.com^
 ||gt4ec.net^
 ||gtags.net^
 ||gtmucs.cn^
-||gu.qlogo.cn^
 ||guang.lesports.com^
 ||guang.sdsgwy.com^
 ||guangzhuiyuan.com^
-||guangzizai.com^
-||guanjia.baidu.com^
-||guduopu.com^
-||guess.h.qhimg.com^
-||guestworld.tripod.lycos.com^
-||gug.ku6cdn.com^
 ||gugulonger.cn^
-||guidashu.com^
 ||guitarpro.cc^
 ||gum.criteo.com^
 ||guohead.com^
-||guoshennet.com^
-||gw630.com^
 ||gwp.xiaojukeji.com^
-||gx38.cn^
 ||gxdhgb.com^
-||gxe.husky.sogou.com^
-||gyca9f.dahuangcheng.cn^
-||gydag.com^
-||gyrtg.com^
-||gz.hxdaka.com^
-||gz00005.top^
 ||gzktpf.com^
 ||gzlykj.cn^
-||gzmjnx.cn^
-||gzqudou.com^
-||gzxnlk.com^
 ||h.canmg.cn^
 ||h.holder.com.ua^
-||h.irs01.com^
-||h.laojiayoufang.com^
-||h.msn.com^
 ||h.pcd.autohome.com.cn^
 ||h.sora.yoyi.com.cn^
 ||h01.hotrank.com.tw^
@@ -3024,67 +2941,33 @@
 ||h2.18sd.cn^
 ||h5.holalauncher.com^
 ||h5.jiumaster.com^
-||h5.pk1179.com^
-||h5.super-dreamers.com^
 ||h5.taihao.cc^
-||h8.bec.com^
-||h9377c.com^
-||haitaoad.nosdn.127.net^
-||haiwai-ic.ksosoft.com^
-||haiwengji.net^
-||haiyunpush.com^
 ||haloapps.com^
-||hanju18.net^
-||hao.7654.com^
 ||hao.qquu8.com^
 ||hao.tiandi.com^
 ||hao.uc.cn^
 ||hao123.xywy.com^
-||hao123rt.com^
 ||hao549.com^
 ||hao61.net^
 ||hao916.com^
 ||hao934.com^
 ||haoghost.com^
-||haohaowan8.com^
-||haolew.com^
 ||haoshengtoys.com^
-||haoyuntj.com^
 ||hapic1.jhkxwl.com^
 ||hascosafety.com^
 ||hats.haibao.cn^
-||hbalx.cn^
 ||hbdt.luomi.com^
 ||hbhuatie.com^
 ||hblinwei.com^
-||hbngfy.com^
-||hbssjd.cn^
-||hbyyzm.com^
-||hc.baidu.com^
 ||hcadv.video.ums.uc.cn^
 ||hccms.com.cn^
-||hcreditx.com^
-||hd.jiedaibao.com^
-||hd.ylddq.com^
 ||hda.maxli.cn^
-||hdad.baike.com^
-||hdb.maxli.cn^
 ||hdggcdn.bayimob.com^
-||hdhkwl.com^
 ||he2d.com^
 ||health1.12584.cn^
-||heavenmedia.v3g4s.com^
 ||hechaocheng.cn^
-||heefwozhlxgz.com^
-||hefan365.com^
-||heib10.top^
-||heib12.top^
-||heimo.rrsdl.com^
 ||hejban.youwatch.org^
-||hejingroup.cn^
-||help.baotangwang.cn^
 ||help.yunaq.com^
-||hesxz.com^
 ||heyzap.com^
 ||hfjuki.com^
 ||hfsteel.net^
@@ -3094,70 +2977,39 @@
 ||hg89078.com^
 ||hgame.com^
 ||hh6666.com^
-||hhlian.com^
 ||hhly88.com^
-||hhppyt.com^
-||hhqda.pop.t5yx.cn^
-||hi686.com^
 ||hi760.com^
 ||hi9377.com^
-||hiad.myweb.hinet.net^
 ||hiad.vmall.com^
 ||higame123.com^
 ||hilltopads.net^
-||himandy.com^
 ||hipersushiads.com^
-||hit.webcentre.lycos.co.uk^
 ||hitlog2.chosun.com^
 ||hitslink.com^
 ||hivecn.cn^
-||hivedata.cc^
-||hjc1990.com^
-||hk-cdn.effectivemeasure.net^
-||hk.jtsh123.com^
 ||hk9600.com^
-||hkfuy.com^
-||hl.kuzu.com^
-||hl.quw18.com^
 ||hl2rcv.adobe.com^
-||hldwmly.com^
 ||hlrcv.stage.adobe.com^
-||hmp33.com^
 ||hmttoly.com^
 ||hmyangshengji.com^
 ||hnasd.com^
 ||hnctsm.com^
-||hndiyikj.com^
 ||hnol.net^
-||hnxxjn.com^
 ||hnyny.com^
 ||hoisin.coocaa.com^
 ||hoisin.coocaatv.com^
 ||home520.com^
-||hoplink.ksosoft.com^
 ||hosting.miarroba.info^
 ||hot-mob.com^
 ||hot.m.shouji.360tpcdn.com^
 ||hotjar.io^
 ||hotrank.com.tw^
-||houdaolj.com^
 ||houtai.2345.com^
-||houyi.baofeng.net^
 ||houyi.logger.baofeng.com^
-||hp.smiler-ad.com^
-||hpqxznpb.bid^
-||hqgjcm.com^
-||hr41.cn^
 ||hr44.com^
 ||hs-analytics.net^
 ||hs.qhupdate.com^
-||hslyqs.com^
-||ht.www.sogou.com^
-||htfmbt.com^
-||htjsk.com^
-||html.350.com^
 ||html.sunday8.com^
-||html.yuntzs.com^
 ||huahuaka.com^
 ||huashengtai.net^
 ||huashuowork.com^
@@ -6996,7 +6848,7 @@
 ! ==============================================
 ! 📋 规则来源：大萌主
 ! 🔗 原始地址：https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-! 📊 本区规则：2400 条
+! 📊 本区规则：2213 条
 ! ==============================================
 ||000123456789.online^
 ||000123456789.site^
@@ -7770,209 +7622,22 @@
 ||gaipuzui.com^
 ||gaiqgs.xyz^
 ||gaoyuhu.top^
-||gbrtyhnsc.xyz^
 ||gcbflvx.cn^
-||gcqciiqk.com^
-||gdjme27.com^
-||gdoibwfvjqf.com^
-||gdzshoes.com^
-||geiod.xyz^
-||gepvgv.icu^
-||gfbdb1.com^
-||gfrzzzx.cn^
-||ggdfrl.com^
-||ggdrfh5.com^
-||ggdumze.cn^
-||gghmef7.com^
-||ggo10131lq.com^
-||ghland.site^
-||gifcdncn.trafficmanager.net^
-||gjh9v.tianshilv.cn^
-||gjipd.xyz^
-||gjkame6.com^
-||gkjmev3.com^
-||gknybkl.cn^
-||glczys.xyz^
-||glhdan.site^
-||glixaing.com^
 ||gloaphoo.net^
-||globalapi.ad.xiaomi.com^
-||glpca.com^
-||gmicu.cn^
-||gndmnrh.cn^
-||gnqxd.cn^
-||gnrnws.cn^
 ||go.xlivrdr.com^
-||go2click.online^
-||godni.xyz^
-||goeyxwhp.site^
 ||gohgn02111la.com^
-||goikbnjksdf.com^
-||goingsranchange.com^
-||gongyong002.xyz^
-||gougou88.xyz^
-||govhechi.cn^
-||govlaibing.cn^
-||govliuzhou.cn^
-||govxinjiang.cn^
-||goxob6wo.icu^
-||grduswfx.com^
-||greatnumeric.com^
 ||greentrafsa.com^
-||greenxcx.com^
-||grjasq.com^
-||gshsne.xyz^
 ||gsnlc.cn^
-||gsp0.kj-gov.cn^
-||gtlpaj.com^
-||gtoyouin.biz^
-||gtpxvpi.cn^
 ||gtuavqu.icu^
-||guanggao28.xyz^
-||guangzhengtwentynine.top^
-||gubgonx.cn^
-||guiliangtechnology.com^
 ||guizhouxinsheng.com^
-||gujkj.cn^
-||guke.name^
-||guohexinxiang.com^
-||guqsqfmi.com^
-||gushi.network^
-||gvbhae0.com^
-||gw1jvhs.com^
-||gwertyuadf.com^
-||gwg51.com^
 ||gwmrb.cn^
 ||gxlsjt.com^
-||gyhgcgj.xyz^
-||gyjinchuang.vip^
-||gyq3bew.icu^
-||gysn001.com^
-||gyutmrp.com^
-||gzsjym.xyz^
-||h1v3fa.com^
-||h2ji5.xyz^
-||h4b0srs.cn^
-||h5.dzgsdswh5.xyz^
-||h731.icu^
-||hacde1.icu^
-||hacde10.icu^
-||hacde3.icu^
-||hacde5.icu^
-||hacde6.icu^
-||hadesleta.com^
-||haffo70.com^
-||hahusa.top^
-||haihongzg.com^
-||hailfi.top^
-||haise10.top^
-||handerfix.com^
-||hanwdsii.com^
-||haokuaixiu.site^
-||haoy1.top^
-||haoyongdm.com^
-||haoyundm.com^
-||haoyundmtaotao.com^
-||hasdser.com^
-||hasgde.site^
-||hauqou.top^
-||hbandier.com^
-||hbrmickt.com^
 ||hbv.tobeacon.cn^
-||hcbmg.cn^
-||hcdjy.xyz^
-||hciea.xyz^
-||hcvegu.com^
-||hdfdsdaw.com^
-||hdpdrandpd.xyz^
-||hdvkl.cn^
-||hdwiey.com^
-||hdxjtl.xyz^
 ||hdypw.com^
 ||hdzb6.cc^
-||hebstsmgs.com^
-||hefei668.com^
-||hefrpv.xyz^
-||hegk01a.top^
-||hegk02a.top^
-||hegk03a.top^
-||hegk05a.top^
-||hegk06a.top^
-||hegk09a.top^
-||heioa.xyz^
-||henanqiuzhige.com^
-||heshun365.cn^
-||hesramfi.com^
-||hezhib.top^
-||hezlqmwm.com^
-||hfawdgz.cn^
-||hfctx.cn^
-||hfjk3wa.com^
-||hfk7j.top^
-||hflwgg.xyz^
-||hgehse.site^
-||hgf8hck.com^
-||hghjks2.com^
-||hgiaef.site^
-||hgiafe.site^
-||hgjjk45.com^
-||hh0212.cc^
-||hh6820123.com^
-||hh9uv6tq.com^
-||hhff111222.com^
-||hifyeldu.top^
-||higefa.site^
-||hikin.online^
-||hikykhz.icu^
-||hiooq0417.com^
 ||hiqua.xyz^
-||hjbqnwb.com^
-||hjgkr0g.xyz^
-||hjkiguy.com^
-||hjtedf.xyz^
-||hkctmldg.icu^
-||hkk456.cc^
-||hkscldggm.xyz^
-||hladalliance.com^
-||hlalliances.com^
-||hlbbn6ii.icu^
 ||hlegsdh.icu^
-||hlnr9q.icu^
-||hlzyb.cn^
-||hmcubp.top^
-||hmjhnkas.com^
-||hnbhrt.xyz^
-||hncadh.com^
-||hndfw.com.cn^
-||hndhas.com^
-||hnlphr.cn^
-||hnzzff.club^
-||hohmaryt.com^
 ||hollg8023.745c.cn^
-||holor0701.cn^
-||holor0804.cn^
-||holor857.cn^
-||hongmao39.top^
-||hpcwwd.com^
-||hpg786n.cn^
-||hpgmkbt.icu^
-||hpvl2kb.icu^
-||hpvwdkn.cn^
-||hqbuoh.com^
-||hqdlhgx.cn^
-||hqgearb.icu^
-||hqzcths.cn^
-||hrngmf.com^
-||hsadeg.site^
-||hsdawz.com^
-||hsfbpp.xyz^
-||hslbahu.top^
-||hssapp.shop^
-||hstbrt.xyz^
-||hswfj.cn^
-||hthivr.xyz^
-||htienlu.top^
-||htseca.top^
 ||httpsjs.com^
 ||htvixv.xyz^
 ||huaweinnd.top^
@@ -9402,7 +9067,7 @@
 ! ==============================================
 ! 📋 规则来源：本地补充(data/rules/adblock.txt)
 ! 🔗 原始地址：本地文件
-! 📊 本区规则：2001 条
+! 📊 本区规则：1975 条
 ! ==============================================
 ||000aaap2023.com^
 ||020kqy.com^
@@ -10112,11 +9777,8 @@
 ||games95.com^
 ||gaomingbo.com^
 ||gbcnvip15.com^
-||gbjluf.cn^
-||gbsp002.com^
 ||gc.zgo.at^
 ||gdeslon.ru^
-||gdls114.com^
 ||gdsoq.com^
 ||gdxlks.cn^
 ||gentags.net^
@@ -10131,7 +9793,6 @@
 ||gg3a.cc^
 ||gggipl.com^
 ||ghghgf.xuexiwa.com^
-||ghsnhjk.cn^
 ||glwxw.net^
 ||gmxvmvptfm.com^
 ||gn5m0bnwzvkndnoygn.com^
@@ -10145,20 +9806,13 @@
 ||goukaize.top^
 ||govkunming.cn^
 ||gpxxbyf.cn^
-||gqdfgyz.cn^
-||gqtbt.cn^
 ||grandcomms.cn^
 ||graph.facebook.com^
 ||gridsumdissector.com^
-||gscatk.cn^
-||gsjzlssws.com^
-||gsxbxvd.cn^
 ||gtcqbnu.cn^
-||gtrztm.cn^
 ||guanceyun.autohome.com.cn^
 ||guzsjdl.cn^
 ||gwrpceo.cn^
-||gxbnp.cn^
 ||gxgbvmg.cn^
 ||gxhzv.cn^
 ||gxxie.com^
@@ -10167,8 +9821,6 @@
 ||gypowdr.com^
 ||gyqifa.com^
 ||gz-hongxin.com^
-||gzasiatech.net^
-||gzfzcj.cn^
 ||gzjunbo.net^
 ||gzqvd.cn^
 ||h.baminw.cn^
@@ -10177,11 +9829,9 @@
 ||h5log-api-dualstack.mihoyo.com^
 ||h5retry.kugou.com^
 ||h6cp.icu^
-||hackeraa.xyz^
 ||haejkmm.cn^
 ||haili-spitzer.com^
 ||hairoak.com^
-||haiwanli.com^
 ||haizhlink.com^
 ||haohaohao17.xyz^
 ||haohuisheng555.cn^
@@ -10190,29 +9840,21 @@
 ||hashforcash.us^
 ||hashing.win^
 ||hbkunye.com^
-||hbqabbg.cn^
 ||hbxhnqj.cn^
 ||hbzhenquan.cn^
 ||hbzshoes.com^
-||hcbmq.cn^
 ||healthdata.dbankcloud.cn^
 ||heapanalytics.com^
 ||hefei64.com^
-||hfbqet.cn^
 ||hffxc.com^
-||hfqdipw.cn^
 ||hgjxp.cn^
-||hgke8.cn^
 ||hgkzl.cn^
 ||hglm.com^
-||hgpbhuj.cn^
 ||hhttm.top^
 ||hickeyhsu.top^
 ||hioak.cn^
 ||histats.com^
 ||hjpqt.cn^
-||hkkeafj.cn^
-||hljxmt.com^
 ||hmjs.cnmo-img.com.cn^
 ||hnfnjn.xyz^
 ||hnlczgjx.com^
@@ -10221,14 +9863,11 @@
 ||hnshamu.com^
 ||hntezhi.com^
 ||hnxxt.net^
-||holvxfq.com^
 ||homeborn.cn^
 ||hongfachn.com^
-||hongteng.xyz^
 ||hopefullyapricot.com^
 ||hotjar.com^
 ||hpiekt.cn^
-||hqnpwzu.cn^
 ||hsrgnac.cn^
 ||hsyfcenter.com^
 ||htjrlm.com^
@@ -11409,7 +11048,7 @@
 ! ==============================================
 ! 📋 规则来源：茯苓
 ! 🔗 原始地址：https://raw.githubusercontent.com/Kuroba-Sayuki/FuLing-AdRules/Develop/FuLingRules/FuLingBlockList.txt
-! 📊 本区规则：336 条
+! 📊 本区规则：317 条
 ! ==============================================
 ||02539717.com^
 ||08241fb.hpa163.nl^
@@ -11573,28 +11212,9 @@
 ||g105ryj105.cfd^
 ||g7h69h29cx.com^
 ||gahhs029.top^
-||gaszfc.moo39829.net^
-||gd102.rdcyr.cn^
-||geuvus.icu^
-||gfwhs006.top^
-||gilaa038.top^
 ||gjt6z9wga.com^
-||gmtrf6.vip^
-||gpanaiagcsnvtggh.cwt3.xyz^
-||gsvxs062.top^
-||gtu.thacreks.com^
-||gu627mo8.33slthiy.vip^
 ||gxck8pbkcv.ricci-liu.com^
-||hchh.capmvb.net^
-||henanpenqitu.com^
-||herrrv.com^
-||hfisngksng.com^
-||hikaybqcp5tz169.cc^
-||hkgryazmc.pubend81372.vip^
 ||hkl.xiuseab222.vip^
-||hkw27.icu^
-||hp6v2.iep53.vip^
-||htcqlpsfhl4.xyz^
 ||izq.lwaed633.vip^
 ||j3818xx.cc^
 ||j6u8vwfmbj-1311321840.cos-website.ap-nanjing.myqcloud.com^
@@ -11751,7 +11371,7 @@
 ! ==============================================
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：4600 条
+! 📊 本区规则：4597 条
 ! ==============================================
 ||04101115zzqzzq.metalnews.cn^
 ||06hkgn0jl3.com^
@@ -13598,7 +13218,6 @@
 ||gecko5-lq.zijieapi.com^
 ||gecko5.zijieapi.com^
 ||gemini.yahoo.com^
-||gen.alicdn.com^
 ||genretrucklooksvalueframe.net^
 ||geo.vortex.data.microsoft.com.akadns.net^
 ||geo.yahoo.com^
@@ -13607,7 +13226,6 @@
 ||getads.tianad.cn^
 ||getui.cn^
 ||getui.com^
-||gg.kugou.com^
 ||ggc.cmvideo.cn^
 ||ggeu.ditiehunlian.com^
 ||ggic.cmvideo.cn^
@@ -13625,7 +13243,6 @@
 ||gjapplog.uc.cn^
 ||gjtrack.uc.cn^
 ||gjtrack.ucweb.com^
-||gkk.aaocc.cn^
 ||gla3sr9r1m.com^
 ||glores2.taisantech.com^
 ||glz2qv7q4.com^
@@ -16357,7 +15974,7 @@
 ! ==============================================
 ! 📋 规则来源：mphin
 ! 🔗 原始地址：https://raw.githubusercontent.com/mphin/AdGuardHomeRules/main/Blacklist.txt
-! 📊 本区规则：72 条
+! 📊 本区规则：70 条
 ! ==============================================
 ||1377a.xyz^
 ||180zhengkkl.com^
@@ -16396,8 +16013,6 @@
 ||fullvids.space^
 ||fz7erebwy.vip^
 ||g6afvmg48.cc^
-||h21n.top^
-||hao45.click^
 ||jfm522.com^
 ||lohdnyz.cn^
 ||lp011.click^
@@ -16594,7 +16209,7 @@
 ! ==============================================
 ! 📋 规则来源：周木木
 ! 🔗 原始地址：https://gitee.com/zjqz/ad-guard-home-dns/raw/master/black-list
-! 📊 本区规则：49 条
+! 📊 本区规则：48 条
 ! ==============================================
 ||1hzopx6nz7.adobe.io^
 ||2ftem87osk.adobe.io^
@@ -16617,7 +16232,6 @@
 ||dyzt55url8.adobe.io^
 ||f.8fenxiang.com^
 ||guzg78logz.adobe.io^
-||gw8gfjbso5.adobe.io^
 ||hn.bfvvs.com^
 ||ic.adobe.io^
 ||lambda.raidrive.com^
@@ -16691,7 +16305,7 @@
 ! ==============================================
 ! 📋 规则来源：DD
 ! 🔗 原始地址：https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt
-! 📊 本区规则：129 条
+! 📊 本区规则：127 条
 ! ==============================================
 ||ad-api.adn-plus.com.cn^
 ||ad-drs-ipv6.52qumao.com^
@@ -16756,8 +16370,6 @@
 ||ecombdpage.com^
 ||entry-su1.ubixioe.com^
 ||event.dashisx.com^
-||googleads.g.doubleclick.nes^
-||hlryzsqo.icu^
 ||jinritemai.com^
 ||luckysf.net^
 ||market-ad.oss-accelerate.aliyuncs.com^
